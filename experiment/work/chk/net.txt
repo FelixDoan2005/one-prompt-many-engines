@@ -1,0 +1,7 @@
+  float -382.2 quantised -382 label -472
+  float -509.2 quantised -509 label -646
+  float -45.9 quantised -46 label -176
+  float 50.4 quantised 50 label 72
+  float 908.8 quantised 908 label 1400
+4096 positions: mean error 0.58 cp, worst relative error 0.056, mean |label| 306, mean |output| 259
+19100 incremental comparisons identical, 0 failures

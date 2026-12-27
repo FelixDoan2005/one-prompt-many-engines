@@ -1,0 +1,1 @@
+./work/match.sh k4_vs_k1 work/bin/k4.exe work/bin/k1.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

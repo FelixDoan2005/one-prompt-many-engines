@@ -1,0 +1,1 @@
+./work/train.sh h_dec10 none -- --data work/data/g0 work/data/g1 --wdl 0.12 --l1 512 --epochs 7 --decay 0.1

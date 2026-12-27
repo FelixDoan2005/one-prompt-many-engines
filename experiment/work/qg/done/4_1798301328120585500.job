@@ -1,0 +1,1 @@
+./work/train.sh q_n1_25 none -- --data work/data/g2n1 --limit 2500000 --epochs 24 --arch deep --l1 768 --wdl 0.12 --lr 0.002

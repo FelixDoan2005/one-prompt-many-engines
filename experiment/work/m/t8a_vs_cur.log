@@ -1,0 +1,15 @@
+games 400 W/D/L 90/249/61 pairs [4 35 96 58 7] elo +25.2 [+5.6, +45.1] LOS 99.4% faults A 0 B 0 92s
+games 800 W/D/L 171/496/133 pairs [7 83 189 107 14] elo +16.5 [+2.5, +30.6] LOS 99.0% faults A 0 B 0 183s
+games 1200 W/D/L 275/712/213 pairs [15 128 262 170 25] elo +18.0 [+5.9, +30.1] LOS 99.8% faults A 0 B 0 276s
+FAULT t8a.exe: engine stopped responding in r1bqkbnr/pp3ppp/2n5/2p1p3/3pP3/5NP1/PPPPNP1P/R1BQKB1R w KQkq - 0 6
+FAULT t8a.exe: engine stopped responding in r1bqkb1r/1pp2ppp/p1n1pn2/3p4/3P1B2/P1N1P3/1PP2PPP/R2QKBNR w KQkq - 0 6
+FAULT t8a.exe: engine stopped responding in r1bqk1nr/pp4pp/2nbpp2/2pp4/P4N2/2P3P1/NP1PPP1P/R1BQKB1R w KQkq - 0 8
+FAULT t8a.exe: engine stopped responding in rnbqk1nr/ppppbppp/4p3/8/3P4/2P2NP1/PP2PP1P/RNBQKB1R b KQkq - 0 4
+FAULT t8a.exe: engine stopped responding in r2qkb1r/pp1bpp1p/n2p1np1/2p5/2P5/2NP1NP1/PP1BPP1P/R2QKB1R w KQkq - 0 7
+FAULT t8a.exe: engine stopped responding in r1bqkbnr/ppp1pp1p/2np2p1/8/3P4/P4N2/1PP1PPPP/RNBQKB1R w KQkq - 0 4
+FAULT t8a.exe: engine stopped responding in r1bqkb1r/pp1n1ppp/2pp1n2/8/3pP3/2N5/PPPQBPPP/R1B1K1NR w KQkq - 0 7
+FAULT t8a.exe: engine stopped responding in rnbqkb1r/1p1ppppp/p4n2/2p5/4P3/2N2NP1/PPPP1P1P/R1BQKB1R b KQkq - 0 4
+FAULT t8a.exe: engine stopped responding in r1bqkbnr/1p1p1ppp/p1n1p3/4P3/7Q/2N2N2/PPP2PPP/R1B1KB1R w KQkq - 0 8
+FAULT spsa8.exe: engine stopped responding in rnbqkb1r/2pppp1p/1p3np1/8/3P4/8/PP2PPPP/RNBQKBNR w KQkq - 0 5
+FAULT t8a.exe: engine stopped responding in rnbqkb1r/pp1n1ppp/2p1p3/3pP3/P2P4/2N5/1PP1NPPP/R1BQKB1R b KQkq - 0 6
+FAULT spsa8.exe: engine stopped responding in r2qk2r/1ppbppbp/2n2np1/p2p4/3P4/PPN1PN2/2P1BPPP/R1BQK2R w KQkq - 0 8

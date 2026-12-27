@@ -1,0 +1,9 @@
+Requested {'Hash': 32, 'Threads': 1} at depth 6. Verify the effective settings.
+PASS quiet mate in two | d1c1
+PASS quiet mate in two (reversed) | d8c8
+PASS quiet mate in three | f2b6
+PASS quiet mate in three (reversed) | f7b3
+PASS only defence to immediate mate | g1c5
+PASS only defence to immediate mate (reversed) | g8c4
+0 failures in 6 public search cases.
+exit 0

@@ -1,0 +1,25 @@
+61s games 1786 positions 166068 (2737/s) nodes/s 15.8M W/D/L 598/549/639
+121s games 4328 positions 397450 (3283/s) nodes/s 18.9M W/D/L 1444/1333/1551
+181s games 6880 positions 635519 (3506/s) nodes/s 20.2M W/D/L 2224/2174/2482
+242s games 9534 positions 880542 (3640/s) nodes/s 21.0M W/D/L 3070/2984/3480
+302s games 12005 positions 1107561 (3662/s) nodes/s 21.1M W/D/L 3870/3741/4394
+363s games 12920 positions 1193530 (3285/s) nodes/s 19.0M W/D/L 4163/4048/4709
+424s games 15305 positions 1416432 (3343/s) nodes/s 19.3M W/D/L 4919/4790/5596
+484s games 17668 positions 1634460 (3376/s) nodes/s 19.5M W/D/L 5659/5543/6466
+544s games 19857 positions 1835578 (3371/s) nodes/s 19.5M W/D/L 6369/6224/7264
+605s games 22050 positions 2038552 (3370/s) nodes/s 19.5M W/D/L 7073/6893/8084
+665s games 24497 positions 2264297 (3404/s) nodes/s 19.7M W/D/L 7857/7635/9005
+725s games 26698 positions 2465857 (3399/s) nodes/s 19.6M W/D/L 8549/8315/9834
+786s games 29170 positions 2693785 (3428/s) nodes/s 19.8M W/D/L 9326/9097/10747
+846s games 31578 positions 2921029 (3452/s) nodes/s 19.9M W/D/L 10084/9841/11653
+906s games 33852 positions 3131676 (3455/s) nodes/s 20.0M W/D/L 10806/10572/12474
+967s games 36216 positions 3352412 (3467/s) nodes/s 20.0M W/D/L 11519/11311/13386
+1027s games 38577 positions 3573118 (3479/s) nodes/s 20.1M W/D/L 12268/12084/14225
+1087s games 40111 positions 3717125 (3418/s) nodes/s 19.7M W/D/L 12766/12571/14774
+1148s games 42088 positions 3902412 (3400/s) nodes/s 19.6M W/D/L 13387/13209/15492
+1208s games 44469 positions 4117476 (3408/s) nodes/s 19.7M W/D/L 14141/13887/16441
+1268s games 46835 positions 4335407 (3418/s) nodes/s 19.7M W/D/L 14861/14652/17322
+1329s games 49090 positions 4541812 (3418/s) nodes/s 19.7M W/D/L 15593/15370/18127
+1389s games 51425 positions 4756685 (3424/s) nodes/s 19.8M W/D/L 16350/16132/18943
+1449s games 53725 positions 4970998 (3430/s) nodes/s 19.8M W/D/L 17049/16872/19804
+done 1501s games 55724 positions 5158185 nodes/s 19.8M

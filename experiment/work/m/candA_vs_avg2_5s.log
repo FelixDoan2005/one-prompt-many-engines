@@ -1,0 +1,6 @@
+games 48 W/D/L 8/33/7 pairs [0 4 15 5 0] elo +7.2 [-35.3, +50.0] LOS 63.1% faults A 0 B 0 128s
+games 96 W/D/L 18/66/12 pairs [0 8 27 12 1] elo +21.7 [-12.5, +56.4] LOS 89.3% faults A 0 B 0 233s
+games 144 W/D/L 23/105/16 pairs [0 11 44 16 1] elo +16.9 [-9.2, +43.1] LOS 89.8% faults A 0 B 0 362s
+FINAL games 144 W/D/L 23/105/16 pairs [0 11 44 16 1] elo +16.9 [-9.2, +43.1] LOS 89.8% faults A 0 B 0 362s
+lowest clock seen: A 178 ms, B 162 ms
+endings: draw adjudication=79 fifty moves=2 threefold repetition=24 win adjudication=39

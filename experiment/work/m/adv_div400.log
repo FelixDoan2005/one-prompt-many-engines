@@ -1,0 +1,7 @@
+games 400 W/D/L 180/43/177 pairs [0 9 179 12 0] elo +2.6 [-5.2, +10.4] LOS 74.4% faults A 0 B 0 23s
+games 800 W/D/L 362/84/354 pairs [0 14 364 22 0] elo +3.5 [-1.6, +8.6] LOS 90.9% faults A 0 B 0 41s
+games 1200 W/D/L 542/123/535 pairs [0 24 545 31 0] elo +2.0 [-2.2, +6.2] LOS 82.8% faults A 0 B 0 60s
+games 1600 W/D/L 720/165/715 pairs [0 34 727 39 0] elo +1.1 [-2.5, +4.7] LOS 72.1% faults A 0 B 0 79s
+games 2000 W/D/L 900/200/900 pairs [1 46 905 48 0] elo -0.0 [-3.4, +3.4] LOS 50.0% faults A 0 B 0 97s
+FINAL games 2000 W/D/L 900/200/900 pairs [1 46 905 48 0] elo -0.0 [-3.4, +3.4] LOS 50.0% faults A 0 B 0 97s
+endings: checkmate=1800 fifty moves=61 insufficient materia=63 stalemate=10 threefold repetition=66

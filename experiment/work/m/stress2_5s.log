@@ -1,0 +1,7 @@
+games 24 W/D/L 1/16/7 pairs [1 4 7 0 0] elo -88.7 [-160.9, -23.4] LOS 0.4% faults A 0 B 0 37s
+games 48 W/D/L 4/30/14 pairs [1 10 11 2 0] elo -73.5 [-126.5, -23.6] LOS 0.2% faults A 0 B 0 74s
+FAULT dev10.exe: time forfeit by 5.953000 ms in rnbqkbnr/pp1p1ppp/8/2p5/4p3/1NP5/PP1PPPPP/RNBQKB1R b KQkq - 0 4
+games 72 W/D/L 8/45/19 pairs [1 14 17 3 1] elo -53.5 [-99.7, -9.1] LOS 0.9% faults A 1 B 0 109s
+FINAL games 72 W/D/L 8/45/19 pairs [1 14 17 3 1] elo -53.5 [-99.7, -9.1] LOS 0.9% faults A 1 B 0 109s
+lowest clock seen: A -5 ms, B 3 ms
+endings: checkmate=1 draw adjudication=30 fifty moves=1 insufficient materia=2 threefold repetition=12 time forfeit by 5.95=1 win adjudication=25

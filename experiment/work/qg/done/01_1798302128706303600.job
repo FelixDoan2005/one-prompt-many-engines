@@ -1,0 +1,1 @@
+timeout 3000 ./work/venv/Scripts/python.exe work/train_new.py --out work/nets/a_st2 --data work/data/g0 work/data/g1 work/data/g2n1 work/data/g2n2 --arch deep --l1 768 --states 2 --wdl 0.12 --lr 0.002 --epochs 8 > work/nets/a_st2.log 2>&1

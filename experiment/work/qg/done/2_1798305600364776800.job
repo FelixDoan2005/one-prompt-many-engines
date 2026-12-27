@@ -1,0 +1,1 @@
+timeout 3000 ./work/venv/Scripts/python.exe work/train_new3.py --out work/nets/x_aside --data work/data/g3a --valid work/data/val3 --extras 2 --l1 768 --epochs 10 --arch deep --wdl 0.12 --lr 0.002 > work/nets/x_aside.log 2>&1

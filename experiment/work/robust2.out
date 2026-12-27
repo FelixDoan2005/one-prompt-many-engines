@@ -1,0 +1,4 @@
+full: FINAL games 168 W/D/L 49/69/50 pairs [5 19 37 18 5] elo -2.1 [-37.8, +33.6] LOS 45.5% faults A 0 B 0 104s lowest clock seen: A 45 ms, B 23 ms faults listed 0
+portable: FINAL games 32 W/D/L 9/14/9 pairs [0 1 14 1 0] elo -0.0 [-30.2, +30.2] LOS 50.0% faults A 0 B 0 66s lowest clock seen: A 178 ms, B 178 ms faults listed 0
+1s: FINAL games 200 W/D/L 54/84/62 pairs [5 23 49 21 2] elo -13.9 [-42.9, +14.9] LOS 17.2% faults A 0 B 0 54s lowest clock seen: A 26 ms, B 28 ms faults listed 0
+DONE

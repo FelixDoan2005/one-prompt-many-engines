@@ -1,0 +1,1 @@
+./work/match.sh y_a50 work/bin/y_a50.exe work/bin/y_w12.exe --nodes 10000 --pairs 450 --concurrency 8 --cpus 0,2,4,6,8,10,12,14 --report 10000

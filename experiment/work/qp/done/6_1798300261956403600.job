@@ -1,0 +1,1 @@
+./work/match.sh ttfree8 work/bin/var_ttfree8.exe work/bin/var_b6.exe --nodes 10000 --pairs 600 --concurrency 16 --cpus 0-15 --report 10000

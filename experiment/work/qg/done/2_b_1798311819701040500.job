@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/k4 --data work/data/u work/data/g4 work/data/g4a work/data/g5 work/data/g6 --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --samples 320 --resume work/nets/v5a.pt --lr 0.001 --l3 64 --kb 4 > work/nets/k4.log 2>&1
+bash work/after.sh k4 work/bin/k1.exe &

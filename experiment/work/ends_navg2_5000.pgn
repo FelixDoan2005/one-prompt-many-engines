@@ -1,0 +1,1388 @@
+[Event "Local match"]
+[Round "7"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/6k1/8/8/1K6/4R3/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kc2 Kf5 2. Kd3 Kf4 3. Re1 Kf5 4. Re2 Kf6 5. Kd4 Kf5 6. Kc4 Kg4 7. Kd4 Kf5 8. Kc3 Kg5 9. Kc4 Kf5
+10. Kd4 Kf4 11. Rf2+ Kg3 12. Rf5 Kh4 13. Ke4 Kg4 14. Rf4+ Kg5 15. Ke5 Kg6 16. Rf5 Kg7 17. Rf4 Kg6
+18. Rf5 Kg7 19. Rf6 Kh7 20. Kf5 Kg7 21. Kg5 Kh7 22. Rf7+ Kh8 23. Kf5 Kg8 24. Kg6 Kh8 25. Rf8# 1-0
+
+[Event "Local match"]
+[Round "8"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/6k1/8/8/1K6/4R3/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kc2 Kf5 2. Kd3 Kf4 3. Re1 Kf5 4. Re2 Kf6 5. Kd4 Kf5 6. Kc4 Kg4 7. Kd4 Kf5 8. Kc3 Kg5 9. Kc4 Kf5
+10. Kd4 Kf4 11. Rf2+ Kg3 12. Rf5 Kh4 13. Ke4 Kg4 14. Rf4+ Kg5 15. Ke5 Kg6 16. Rf5 Kg7 17. Rf4 Kg6
+18. Rf5 Kg7 19. Rf6 Kh7 20. Kf5 Kg7 21. Kg5 Kh7 22. Rf7+ Kh8 23. Kf5 Kg8 24. Kg6 Kh8 25. Rf8# 1-0
+
+[Event "Local match"]
+[Round "1"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "3R4/r7/7K/1k6/8/8/7R/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh1 Ra6+ 2. Kh7 Ra7+ 3. Kg8 Ra2 4. Rc8 Kb6 5. Rb1+ Ka7 6. Rc7+ Ka6 7. Rg7 Rc2 8. Rg6+ Ka7 9. Rd1
+Rc8+ 10. Kh7 Rc7+ 11. Rg7 Rxg7+ 12. Kxg7 Kb6 13. Rc1 Kb5 14. Kf8 Kb4 15. Kg7 Kb5 16. Kf8 Kb6 17. Ke7
+Kb5 18. Kd6 Kb4 19. Kc6 Ka3 20. Rb1 Ka2 21. Rb4 Ka3 22. Kb5 Ka2 23. Ka4 Ka1 24. Kb3 Kb1 25. Rc4 Ka1
+26. Rc1# 1-0
+
+[Event "Local match"]
+[Round "2"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "3R4/r7/7K/1k6/8/8/7R/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh1 Ra6+ 2. Kh7 Ra7+ 3. Kg8 Ra2 4. Rc8 Kb6 5. Rb1+ Ka7 6. Rc7+ Ka6 7. Rg7 Rc2 8. Rg6+ Ka7 9. Rd1
+Rc8+ 10. Kh7 Rc7+ 11. Rg7 Rxg7+ 12. Kxg7 Kb6 13. Rc1 Kb5 14. Kf8 Kb4 15. Kg7 Kb5 16. Kf8 Kb6 17. Ke7
+Kb5 18. Kd6 Kb4 19. Kc6 Ka3 20. Rb1 Ka2 21. Rb4 Ka3 22. Kb5 Ka2 23. Ka4 Ka1 24. Kb3 Kb1 25. Rc4 Ka1
+26. Rc1# 1-0
+
+[Event "Local match"]
+[Round "9"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/4k3/8/8/8/3R4/K7/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kb3 Ke6 2. Rd4 Kf5 3. Kc4 Ke5 4. Kc5 Ke6 5. Rd5 Ke7 6. Rd6 Kf7 7. Kd5 Ke7 8. Kc6 Kf8 9. Rd7 Ke8
+10. Kd6 Kf8 11. Re7 Kg8 12. Ke5 Kf8 13. Kf6 Kg8 14. Ra7 Kh8 15. Kg6 Kg8 16. Ra8# 1-0
+
+[Event "Local match"]
+[Round "10"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/4k3/8/8/8/3R4/K7/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kb3 Ke6 2. Rd4 Kf5 3. Kc4 Ke5 4. Kc5 Ke6 5. Rd5 Ke7 6. Rd6 Kf7 7. Kd5 Ke7 8. Kc6 Kf8 9. Rd7 Ke8
+10. Kd6 Kf8 11. Re7 Kg8 12. Ke5 Kf8 13. Kf6 Kg8 14. Ra7 Kh8 15. Kg6 Kg8 16. Ra8# 1-0
+
+[Event "Local match"]
+[Round "5"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "5N2/7K/8/8/8/8/8/1B4k1 w - - 0 1"]
+[SetUp "1"]
+[Termination "threefold repetition"]
+[TimeControl "5000 nodes"]
+
+1. Ne6 Kf2 2. Kg6 Ke3 3. Kh7 Kd2 4. Kg6 Kc3 5. Kf6 Kb2 6. Be4 Ka2 7. Bf5 Kb2 8. Bh7 Kc3 9. Be4 Kc4
+10. Kf5 Kb3 11. Bb1 Kc3 12. Be4 Kb4 13. Bd5 Kc3 14. Ke4 Kd2 15. Kd4 Kc2 16. Nc5 Kb2 17. Kd3 Ka3
+18. Kc2 Kb4 19. Nd3+ Ka4 20. Kb2 Ka5 21. Kb3 Kb6 22. Kb4 Kc7 23. Kc5 Kd7 24. Ne5+ Ke7 25. Ng4 Kf8
+26. Kd6 Kg7 27. Ke6 Kg6 28. Bh1 Kg7 29. Bf3 Kg6 30. Nh2 Kg5 31. Be4 Kf4 32. Kd5 Kg3 33. Nf3 Kg4
+34. Ke5 Kg3 35. Nd4 Kg4 36. Bf5+ Kg5 37. Ne6+ Kh5 38. Kf4 Kh6 39. Bb1 Kh5 40. Be4 Kh6 41. Bf5 Kh5
+42. Bd3 Kh6 43. Bc2 Kh5 44. Bf5 Kh6 45. Be4 Kh5 46. Bd3 Kh6 47. Ke5 Kh5 48. Bf5 Kh6 49. Bd3 Kh5
+50. Kf4 1/2-1/2
+
+[Event "Local match"]
+[Round "6"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "5N2/7K/8/8/8/8/8/1B4k1 w - - 0 1"]
+[SetUp "1"]
+[Termination "threefold repetition"]
+[TimeControl "5000 nodes"]
+
+1. Ne6 Kf2 2. Kg6 Ke3 3. Kh7 Kd2 4. Kg6 Kc3 5. Kf6 Kb2 6. Be4 Ka2 7. Bf5 Kb2 8. Bh7 Kc3 9. Be4 Kc4
+10. Kf5 Kb3 11. Bb1 Kc3 12. Be4 Kb4 13. Bd5 Kc3 14. Ke4 Kd2 15. Kd4 Kc2 16. Nc5 Kb2 17. Kd3 Ka3
+18. Kc2 Kb4 19. Nd3+ Ka4 20. Kb2 Ka5 21. Kb3 Kb6 22. Kb4 Kc7 23. Kc5 Kd7 24. Ne5+ Ke7 25. Ng4 Kf8
+26. Kd6 Kg7 27. Ke6 Kg6 28. Bh1 Kg7 29. Bf3 Kg6 30. Nh2 Kg5 31. Be4 Kf4 32. Kd5 Kg3 33. Nf3 Kg4
+34. Ke5 Kg3 35. Nd4 Kg4 36. Bf5+ Kg5 37. Ne6+ Kh5 38. Kf4 Kh6 39. Bb1 Kh5 40. Be4 Kh6 41. Bf5 Kh5
+42. Bd3 Kh6 43. Bc2 Kh5 44. Bf5 Kh6 45. Be4 Kh5 46. Bd3 Kh6 47. Ke5 Kh5 48. Bf5 Kh6 49. Bd3 Kh5
+50. Kf4 1/2-1/2
+
+[Event "Local match"]
+[Round "13"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/8/6k1/8/8/8/3Q1K2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qf3 Kg6 2. Qf4 Kg7 3. Qf5 Kh6 4. Qg4 Kh7 5. Qg5 Kh8 6. Qg2 Kh7 7. Qg5 Kh8 8. Qe5+ Kg8 9. Qe7 Kh8
+10. Qf8+ Kh7 11. Qf6 Kg8 12. Kg2 Kh7 13. Kg3 Kg8 14. Kf2 Kh7 15. Kg3 Kg8 16. Kg4 Kh7 17. Kf3 Kg8
+18. Ke4 Kh7 19. Kf5 Kg8 20. Qe7 Kh8 21. Kf6 Kg8 22. Qg7# 1-0
+
+[Event "Local match"]
+[Round "14"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/8/6k1/8/8/8/3Q1K2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qf3 Kg6 2. Qf4 Kg7 3. Qf5 Kh6 4. Qg4 Kh7 5. Qg5 Kh8 6. Qg2 Kh7 7. Qg5 Kh8 8. Qe5+ Kg8 9. Qe7 Kh8
+10. Qf8+ Kh7 11. Qf6 Kg8 12. Kg2 Kh7 13. Kg3 Kg8 14. Kf2 Kh7 15. Kg3 Kg8 16. Kg4 Kh7 17. Kf3 Kg8
+18. Ke4 Kh7 19. Kf5 Kg8 20. Qe7 Kh8 21. Kf6 Kg8 22. Qg7# 1-0
+
+[Event "Local match"]
+[Round "17"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "2r4k/5R2/R6K/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh7+ Kg8 2. Rg6+ Kf8 3. Rh8+ Ke7 4. Rxc8 Kd7 5. Rh8 Kc7 6. Rh7+ Kc8 7. Rg8# 1-0
+
+[Event "Local match"]
+[Round "18"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "2r4k/5R2/R6K/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh7+ Kg8 2. Rg6+ Kf8 3. Rh8+ Ke7 4. Rxc8 Kd7 5. Rh8 Kc7 6. Rh7+ Kc8 7. Rg8# 1-0
+
+[Event "Local match"]
+[Round "3"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/K7/3R4/8/8/6k1/7r/3R4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. R1d3+ Kg4 2. R6d4+ Kf5 3. Kb6 Ke5 4. Kc5 Ra2 5. Kc4 Ra4+ 6. Kc5 Ra7 7. Rd8 Rc7+ 8. Kb6 Rh7 9. R3d4
+Rh6+ 10. Kc7 Rh1 11. R8d5+ Ke6 12. Rc5 Ra1 13. Rd6+ Ke7 14. Rb6 Rh1 15. Kb8 Rd1 16. Rc7+ Rd7
+17. Rxd7+ Kxd7 18. Rh6 Ke7 19. Ra6 Kd7 20. Rb6 Ke7 21. Kc8 Kf7 22. Kd8 Kg7 23. Ke7 Kg8 24. Kf6 Kh8
+25. Kg6 Kg8 26. Rb8# 1-0
+
+[Event "Local match"]
+[Round "4"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/K7/3R4/8/8/6k1/7r/3R4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. R1d3+ Kg4 2. R6d4+ Kf5 3. Kb6 Ke5 4. Kc5 Ra2 5. Kc4 Ra4+ 6. Kc5 Ra7 7. Rd8 Rc7+ 8. Kb6 Rh7 9. R3d4
+Rh6+ 10. Kc7 Rh1 11. R8d5+ Ke6 12. Rc5 Ra1 13. Rd6+ Ke7 14. Rb6 Rh1 15. Kb8 Rd1 16. Rc7+ Rd7
+17. Rxd7+ Kxd7 18. Rh6 Ke7 19. Ra6 Kd7 20. Rb6 Ke7 21. Kc8 Kf7 22. Kd8 Kg7 23. Ke7 Kg8 24. Kf6 Kh8
+25. Kg6 Kg8 26. Rb8# 1-0
+
+[Event "Local match"]
+[Round "21"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "7R/8/8/8/8/1k6/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh4 Kc3 2. Ke2 Kc2 3. Rh3 Kc1 4. Kd3 Kb1 5. Kc3 Ka1 6. Kb3 Kb1 7. Rh1# 1-0
+
+[Event "Local match"]
+[Round "22"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "7R/8/8/8/8/1k6/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh4 Kc3 2. Ke2 Kc2 3. Rh3 Kc1 4. Kd3 Kb1 5. Kc3 Ka1 6. Kb3 Kb1 7. Rh1# 1-0
+
+[Event "Local match"]
+[Round "19"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "2B5/B7/6K1/8/8/1k6/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Ba6 Ka4 2. Kf6 Ka5 3. Bc4 Kb4 4. Ba6 Kc3 5. Ke5 Kd2 6. Ke4 Kd1 7. Kd3 Ke1 8. Bb6 Kf1 9. Bb7 Ke1
+10. Bg1 Kf1 11. Ba7 Ke1 12. Bg2 Kd1 13. Bf3+ Ke1 14. Bb6 Kf1 15. Be3 Ke1 16. Bc6 Kf1 17. Bd4 Ke1
+18. Bg2 Kd1 19. Bf2 Kc1 20. Bd4 Kb1 21. Bd5 Kc1 22. Bg7 Kd1 23. Bc3 Kc1 24. Bf3 Kb1 25. Bg7 Ka2
+26. Kc3 Ka3 27. Bc6 Ka2 28. Kc2 Ka3 29. Bf8+ Ka2 30. Bd5+ Ka1 31. Bg7# 1-0
+
+[Event "Local match"]
+[Round "20"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "2B5/B7/6K1/8/8/1k6/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Ba6 Ka4 2. Kf6 Ka5 3. Bc4 Kb4 4. Ba6 Kc3 5. Ke5 Kd2 6. Ke4 Kd1 7. Kd3 Ke1 8. Bb6 Kf1 9. Bb7 Ke1
+10. Bg1 Kf1 11. Ba7 Ke1 12. Bg2 Kd1 13. Bf3+ Ke1 14. Bb6 Kf1 15. Be3 Ke1 16. Bc6 Kf1 17. Bd4 Ke1
+18. Bg2 Kd1 19. Bf2 Kc1 20. Bd4 Kb1 21. Bd5 Kc1 22. Bg7 Kd1 23. Bc3 Kc1 24. Bf3 Kb1 25. Bg7 Ka2
+26. Kc3 Ka3 27. Bc6 Ka2 28. Kc2 Ka3 29. Bf8+ Ka2 30. Bd5+ Ka1 31. Bg7# 1-0
+
+[Event "Local match"]
+[Round "29"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/Q7/8/8/8/K7/2r5/k7 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qg1+ Rc1 2. Qxc1# 1-0
+
+[Event "Local match"]
+[Round "30"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/Q7/8/8/8/K7/2r5/k7 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qg1+ Rc1 2. Qxc1# 1-0
+
+[Event "Local match"]
+[Round "23"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "5N2/8/3K4/B7/8/k7/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kc5 Kb3 2. Ne6 Ka4 3. Bb4 Kb3 4. Nd4+ Kb2 5. Bd2 Ka3 6. Kb5 Ka2 7. Ka4 Kb2 8. Kb4 Ka2 9. Ka4 Kb2
+10. Kb4 Ka2 11. Bc1 Kb1 12. Ba3 Ka1 13. Kb3 Kb1 14. Ne2 Ka1 15. Bb2+ Kb1 16. Nc3# 1-0
+
+[Event "Local match"]
+[Round "24"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "5N2/8/3K4/B7/8/k7/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kc5 Kb3 2. Ne6 Ka4 3. Bb4 Kb3 4. Nd4+ Kb2 5. Bd2 Ka3 6. Kb5 Ka2 7. Ka4 Kb2 8. Kb4 Ka2 9. Ka4 Kb2
+10. Kb4 Ka2 11. Bc1 Kb1 12. Ba3 Ka1 13. Kb3 Kb1 14. Ne2 Ka1 15. Bb2+ Kb1 16. Nc3# 1-0
+
+[Event "Local match"]
+[Round "33"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/7R/8/1k6/3K4/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rc7 Kb6 2. Rc5 Kb7 3. Kc4 Kb6 4. Kd5 Kb7 5. Kc4 Kb6 6. Kb4 Ka6 7. Rb5 Ka7 8. Ka5 Ka8 9. Kb6 Kb8
+10. Rc5 Ka8 11. Rc8# 1-0
+
+[Event "Local match"]
+[Round "34"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/7R/8/1k6/3K4/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rc7 Kb6 2. Rc5 Kb7 3. Kc4 Kb6 4. Kd5 Kb7 5. Kc4 Kb6 6. Kb4 Ka6 7. Rb5 Ka7 8. Ka5 Ka8 9. Kb6 Kb8
+10. Rc5 Ka8 11. Rc8# 1-0
+
+[Event "Local match"]
+[Round "35"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/1k6/8/8/4K3/5R2/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rc2 Kb5 2. Kd4 Kb4 3. Rb2+ Ka3 4. Rb5 Ka4 5. Kc4 Ka3 6. Kc3 Ka2 7. Rb8 Ka1 8. Kc2 Ka2 9. Ra8# 1-0
+
+[Event "Local match"]
+[Round "36"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/1k6/8/8/4K3/5R2/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rc2 Kb5 2. Kd4 Kb4 3. Rb2+ Ka3 4. Rb5 Ka4 5. Kc4 Ka3 6. Kc3 Ka2 7. Rb8 Ka1 8. Kc2 Ka2 9. Ra8# 1-0
+
+[Event "Local match"]
+[Round "37"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "6k1/8/Q7/8/8/4r3/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qc4+ Kg7 2. Kxe3 Kf6 3. Qe4 Kg5 4. Qe6 Kh4 5. Qg6 Kh3 6. Kf3 Kh4 7. Qg4# 1-0
+
+[Event "Local match"]
+[Round "38"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "6k1/8/Q7/8/8/4r3/3K4/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qc4+ Kg7 2. Kxe3 Kf6 3. Qe4 Kg5 4. Qe6 Kh4 5. Qg6 Kh3 6. Kf3 Kh4 7. Qg4# 1-0
+
+[Event "Local match"]
+[Round "27"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "5k2/7B/8/8/4N3/8/8/K7 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Ka2 Kg7 2. Bf5 Kf8 3. Kb3 Kg8 4. Kc3 Kh8 5. Kd3 Kg7 6. Kd4 Kf8 7. Kc4 Kg8 8. Kc3 Kg7 9. Kd4 Kf8
+10. Kc4 Kg7 11. Kd5 Kf7 12. Ke5 Kf8 13. Kf6 Kg8 14. Bg6 Kh8 15. Nd6 Kg8 16. Nf7 Kf8 17. Bh7 Ke8
+18. Bc2 Kf8 19. Bh7 Ke8 20. Ng5 Kd7 21. Ne6 Kc6 22. Ke5 Kb5 23. Kd4 Kc6 24. Ke5 Kb5 25. Kd5 Kb4
+26. Nc5 Kc3 27. Nd3 Kc2 28. Kd4 Kb3 29. Bg8+ Kc2 30. Ba2 Kd2 31. Bb1 Kd1 32. Ke5 Ke2 33. Ke4 Kd1
+34. Ke5 Ke2 35. Kd4 Kd1 36. Ba2 Kd2 37. Ne5 Kc2 38. Nc4 Kd1 39. Kc3 Ke2 40. Kd4 Kf3 41. Ke5 Kg3
+42. Kf5 Kf3 43. Bb3 Kg3 44. Bd1 Kg2 45. Ne3+ Kf2 46. Nc4 Kf1 47. Kf4 Ke1 48. Bg4 Kf2 49. Bf3 Kf1
+50. Ba8 Kg1 1/2-1/2
+
+[Event "Local match"]
+[Round "28"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "5k2/7B/8/8/4N3/8/8/K7 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Ka2 Kg7 2. Bf5 Kf8 3. Kb3 Kg8 4. Kc3 Kh8 5. Kd3 Kg7 6. Kd4 Kf8 7. Kc4 Kg8 8. Kc3 Kg7 9. Kd4 Kf8
+10. Kc4 Kg7 11. Kd5 Kf7 12. Ke5 Kf8 13. Kf6 Kg8 14. Bg6 Kh8 15. Nd6 Kg8 16. Nf7 Kf8 17. Bh7 Ke8
+18. Bc2 Kf8 19. Bh7 Ke8 20. Ng5 Kd7 21. Ne6 Kc6 22. Ke5 Kb5 23. Kd4 Kc6 24. Ke5 Kb5 25. Kd5 Kb4
+26. Nc5 Kc3 27. Nd3 Kc2 28. Kd4 Kb3 29. Bg8+ Kc2 30. Ba2 Kd2 31. Bb1 Kd1 32. Ke5 Ke2 33. Ke4 Kd1
+34. Ke5 Ke2 35. Kd4 Kd1 36. Ba2 Kd2 37. Ne5 Kc2 38. Nc4 Kd1 39. Kc3 Ke2 40. Kd4 Kf3 41. Ke5 Kg3
+42. Kf5 Kf3 43. Bb3 Kg3 44. Bd1 Kg2 45. Ne3+ Kf2 46. Nc4 Kf1 47. Kf4 Ke1 48. Bg4 Kf2 49. Bf3 Kf1
+50. Ba8 Kg1 1/2-1/2
+
+[Event "Local match"]
+[Round "25"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/8/5k2/8/1N2B3/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nd3 Kg7 2. Kg1 Kf6 3. Kg2 Kf7 4. Kh2 Kf6 5. Kg2 Kf7 6. Kh2 Kf6 7. Kh1 Ke6 8. Kg1 Kf7 9. Kg2 Kg7
+10. Kh3 Kf7 11. Kh4 Kf6 12. Kh5 Kf7 13. Kg5 Kg7 14. Bg6 Kh8 15. Kf6 Kg8 16. Ne5 Kh8 17. Nd3 Kg8
+18. Ne5 Kh8 19. Bf7 Kh7 20. Ng6 Kh6 21. Bg8 Kh5 22. Be6 Kh6 23. Bg8 Kh5 24. Ne7 Kg4 25. Bd5 Kf4
+26. Nf5 Kg4 27. Ne3+ Kh5 28. Be4 Kh6 29. Bf5 Kh5 30. Bg6+ Kh4 31. Kf5 Kg3 32. Bh5 Kf2 33. Ke4 Ke1
+34. Nc4 Kf2 35. Kf4 Kg2 36. Ne5 Kf2 37. Nd3+ Kg2 38. Kg4 Kh2 39. Nf4 Kg1 40. Kf3 Kf1 41. Nd3 Kg1
+42. Nf4 Kf1 43. Ng2 Kg1 44. Kg3 Kf1 45. Bf3 Kg1 46. Be2 Kh1 47. Bd3 Kg1 48. Bb5 Kh1 49. Kf2 Kh2
+50. Nf4 Kh1 1/2-1/2
+
+[Event "Local match"]
+[Round "26"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/8/5k2/8/1N2B3/8/8/7K w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nd3 Kg7 2. Kg1 Kf6 3. Kg2 Kf7 4. Kh2 Kf6 5. Kg2 Kf7 6. Kh2 Kf6 7. Kh1 Ke6 8. Kg1 Kf7 9. Kg2 Kg7
+10. Kh3 Kf7 11. Kh4 Kf6 12. Kh5 Kf7 13. Kg5 Kg7 14. Bg6 Kh8 15. Kf6 Kg8 16. Ne5 Kh8 17. Nd3 Kg8
+18. Ne5 Kh8 19. Bf7 Kh7 20. Ng6 Kh6 21. Bg8 Kh5 22. Be6 Kh6 23. Bg8 Kh5 24. Ne7 Kg4 25. Bd5 Kf4
+26. Nf5 Kg4 27. Ne3+ Kh5 28. Be4 Kh6 29. Bf5 Kh5 30. Bg6+ Kh4 31. Kf5 Kg3 32. Bh5 Kf2 33. Ke4 Ke1
+34. Nc4 Kf2 35. Kf4 Kg2 36. Ne5 Kf2 37. Nd3+ Kg2 38. Kg4 Kh2 39. Nf4 Kg1 40. Kf3 Kf1 41. Nd3 Kg1
+42. Nf4 Kf1 43. Ng2 Kg1 44. Kg3 Kf1 45. Bf3 Kg1 46. Be2 Kh1 47. Bd3 Kg1 48. Bb5 Kh1 49. Kf2 Kh2
+50. Nf4 Kh1 1/2-1/2
+
+[Event "Local match"]
+[Round "39"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/7Q/8/6K1/k7/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qb6 Ka4 2. Kf4 Ka3 3. Qb5 Ka2 4. Qb4 Ka1 5. Kf5 Ka2 6. Ke4 Ka1 7. Qb6 Ka2 8. Qb4 Ka1 9. Kf4 Ka2
+10. Kg5 Ka1 11. Kf6 Ka2 12. Qc3 Kb1 13. Kg5 Ka2 14. Kf4 Kb1 15. Ke3 Ka2 16. Kd2 Kb1 17. Qb4+ Ka1
+18. Kc1 Ka2 19. Qb2# 1-0
+
+[Event "Local match"]
+[Round "40"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/7Q/8/6K1/k7/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qb6 Ka4 2. Kf4 Ka3 3. Qb5 Ka2 4. Qb4 Ka1 5. Kf5 Ka2 6. Ke4 Ka1 7. Qb6 Ka2 8. Qb4 Ka1 9. Kf4 Ka2
+10. Kg5 Ka1 11. Kf6 Ka2 12. Qc3 Kb1 13. Kg5 Ka2 14. Kf4 Kb1 15. Ke3 Ka2 16. Kd2 Kb1 17. Qb4+ Ka1
+18. Kc1 Ka2 19. Qb2# 1-0
+
+[Event "Local match"]
+[Round "41"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/k7/7r/5Q1K w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kxh2 Kb4 2. Qc1 Kb5 3. Qc3 Kb6 4. Qc4 Ka5 5. Qc5+ Ka6 6. Qb4 Ka7 7. Qb5 Ka8 8. Qa6+ Kb8 9. Qc6 Ka7
+10. Kg1 Kb8 11. Kh2 Ka7 12. Qb5 Ka8 13. Qd7 Kb8 14. Kg3 Ka8 15. Kf4 Kb8 16. Ke5 Ka8 17. Kd6 Kb8
+18. Kc6 Ka8 19. Qb7# 1-0
+
+[Event "Local match"]
+[Round "42"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/8/8/8/k7/7r/5Q1K w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kxh2 Kb4 2. Qc1 Kb5 3. Qc3 Kb6 4. Qc4 Ka5 5. Qc5+ Ka6 6. Qb4 Ka7 7. Qb5 Ka8 8. Qa6+ Kb8 9. Qc6 Ka7
+10. Kg1 Kb8 11. Kh2 Ka7 12. Qb5 Ka8 13. Qd7 Kb8 14. Kg3 Ka8 15. Kf4 Kb8 16. Ke5 Ka8 17. Kd6 Kb8
+18. Kc6 Ka8 19. Qb7# 1-0
+
+[Event "Local match"]
+[Round "15"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/2k2N2/4R2K/8/8/8/2n5/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kh5 Nb4 2. Kg4 Nc6 3. Kf4 Nd4 4. Rf6 Ne2+ 5. Ke3 Nc3 6. Rf5 Kc6 7. Kd4 Nb5+ 8. Kc4 Na3+ 9. Kb3 Nb5
+10. Kc4 Na3+ 11. Kb3 Nb5 12. Nd8+ Kb6 13. Kb4 Nd6 14. Rc5 Ka7 15. Rc6 Ne4 16. Kb5 Kb8 17. Rg6 Nc3+
+18. Kc6 Na2 19. Ne6 Nb4+ 20. Kc5 Nc2 21. Nd4 Ne3 22. Kc6 Nc4 23. Rg8+ Ka7 24. Nb5+ Ka6 25. Ra8# 1-0
+
+[Event "Local match"]
+[Round "16"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/2k2N2/4R2K/8/8/8/2n5/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kh5 Nb4 2. Kg4 Nc6 3. Kf4 Nd4 4. Rf6 Ne2+ 5. Ke3 Nc3 6. Rf5 Kc6 7. Kd4 Nb5+ 8. Kc4 Na3+ 9. Kb3 Nb5
+10. Kc4 Na3+ 11. Kb3 Nb5 12. Nd8+ Kb6 13. Kb4 Nd6 14. Rc5 Ka7 15. Rc6 Ne4 16. Kb5 Kb8 17. Rg6 Nc3+
+18. Kc6 Na2 19. Ne6 Nb4+ 20. Kc5 Nc2 21. Nd4 Ne3 22. Kc6 Nc4 23. Rg8+ Ka7 24. Nb5+ Ka6 25. Ra8# 1-0
+
+[Event "Local match"]
+[Round "11"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/6K1/1r6/8/4k3/R7/8/3R4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Re1+ Kd4 2. Ra2 Rb7+ 3. Kf8 Kd3 4. Rf2 Rb8+ 5. Kg7 Ra8 6. Rf7 Kd2 7. Re5 Kd3 8. Re6 Ra1 9. Rd7+
+Kc4 10. Kh7 Kc5 11. Kg7 Rg1+ 12. Rg6 Rh1 13. Ra7 Kb5 14. Kg8 Kc4 15. Rg4+ Kb3 16. Rc7 Rd1 17. Rh4
+Rg1+ 18. Rg7 Rd1 19. Rg3+ Kb2 20. Rh2+ Kc1 21. Rg7 Kb1 22. Rb7+ Kc1 23. Rf7 Re1 24. Kh7 Kd1 25. Ra7
+Re2 26. Rd7+ Ke1 27. Rxe2+ Kxe2 28. Kg6 Ke3 29. Kf5 Kf3 30. Re7 Kg3 31. Re3+ Kg2 32. Ke4 Kf2 33. Kf4
+Kg2 34. Re2+ Kf1 35. Ke3 Kg1 36. Kf3 Kf1 37. Re6 Kg1 38. Rh6 Kf1 39. Rh1# 1-0
+
+[Event "Local match"]
+[Round "12"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/6K1/1r6/8/4k3/R7/8/3R4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Re1+ Kd4 2. Ra2 Rb7+ 3. Kf8 Kd3 4. Rf2 Rb8+ 5. Kg7 Ra8 6. Rf7 Kd2 7. Re5 Kd3 8. Re6 Ra1 9. Rd7+
+Kc4 10. Kh7 Kc5 11. Kg7 Rg1+ 12. Rg6 Rh1 13. Ra7 Kb5 14. Kg8 Kc4 15. Rg4+ Kb3 16. Rc7 Rd1 17. Rh4
+Rg1+ 18. Rg7 Rd1 19. Rg3+ Kb2 20. Rh2+ Kc1 21. Rg7 Kb1 22. Rb7+ Kc1 23. Rf7 Re1 24. Kh7 Kd1 25. Ra7
+Re2 26. Rd7+ Ke1 27. Rxe2+ Kxe2 28. Kg6 Ke3 29. Kf5 Kf3 30. Re7 Kg3 31. Re3+ Kg2 32. Ke4 Kf2 33. Kf4
+Kg2 34. Re2+ Kf1 35. Ke3 Kg1 36. Kf3 Kf1 37. Re6 Kg1 38. Rh6 Kf1 39. Rh1# 1-0
+
+[Event "Local match"]
+[Round "45"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/4k3/8/2R2K1n/3N4/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg5 Kd6 2. Rc6+ Kd5 3. Kxh5 Kxd4 4. Kg5 Kd5 5. Rf6 Kd4 6. Kf4 Kd5 7. Rf5+ Kd4 8. Ra5 Kd3 9. Ra4
+Kc3 10. Ke4 Kb3 11. Ra5 Kb4 12. Rd5 Kc4 13. Rf5 Kb3 14. Kd3 Kb4 15. Rh5 Kb3 16. Rb5+ Ka3 17. Kc3 Ka2
+18. Rb7 Ka1 19. Kc2 Ka2 20. Ra7# 1-0
+
+[Event "Local match"]
+[Round "46"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/4k3/8/2R2K1n/3N4/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg5 Kd6 2. Rc6+ Kd5 3. Kxh5 Kxd4 4. Kg5 Kd5 5. Rf6 Kd4 6. Kf4 Kd5 7. Rf5+ Kd4 8. Ra5 Kd3 9. Ra4
+Kc3 10. Ke4 Kb3 11. Ra5 Kb4 12. Rd5 Kc4 13. Rf5 Kb3 14. Kd3 Kb4 15. Rh5 Kb3 16. Rb5+ Ka3 17. Kc3 Ka2
+18. Rb7 Ka1 19. Kc2 Ka2 20. Ra7# 1-0
+
+[Event "Local match"]
+[Round "49"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/1Q6/8/8/5k2/3K4/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qd5 Kg4 2. Ke3 Kh3 3. Qg5 Kh2 4. Kf2 Kh3 5. Qg3# 1-0
+
+[Event "Local match"]
+[Round "50"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/1Q6/8/8/5k2/3K4/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qd5 Kg4 2. Ke3 Kh3 3. Qg5 Kh2 4. Kf2 Kh3 5. Qg3# 1-0
+
+[Event "Local match"]
+[Round "47"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "R7/2k3K1/8/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Ra6 Kb7 2. Re6 Kc7 3. Ra6 Kb7 4. Re6 Kc7 5. Kf7 Kd7 6. Ra6 Kc7 7. Ke7 Kb7 8. Rh6 Kc8 9. Rb6 Kc7
+10. Rd6 Kb7 11. Kd8 Kb8 12. Rb6+ Ka8 13. Kc8 Ka7 14. Re6 Ka8 15. Ra6# 1-0
+
+[Event "Local match"]
+[Round "48"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "R7/2k3K1/8/8/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Ra6 Kb7 2. Re6 Kc7 3. Ra6 Kb7 4. Re6 Kc7 5. Kf7 Kd7 6. Ra6 Kc7 7. Ke7 Kb7 8. Rh6 Kc8 9. Rb6 Kc7
+10. Rd6 Kb7 11. Kd8 Kb8 12. Rb6+ Ka8 13. Kc8 Ka7 14. Re6 Ka8 15. Ra6# 1-0
+
+[Event "Local match"]
+[Round "55"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "4K3/8/8/1k6/5Q2/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qd4 Kc6 2. Qe5 Kb7 3. Qb5+ Kc7 4. Qa6 Kb8 5. Qc6 Ka7 6. Kd7 Kb8 7. Qb5+ Ka7 8. Kc8 Ka8 9. Qa6# 1-0
+
+[Event "Local match"]
+[Round "56"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "4K3/8/8/1k6/5Q2/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qd4 Kc6 2. Qe5 Kb7 3. Qb5+ Kc7 4. Qa6 Kb8 5. Qc6 Ka7 6. Kd7 Kb8 7. Qb5+ Ka7 8. Kc8 Ka8 9. Qa6# 1-0
+
+[Event "Local match"]
+[Round "31"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/4k3/8/8/1N6/3B4/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nc6+ Kd6 2. Be4 Ke6 3. Ke2 Kf6 4. Bd3 Kg7 5. Kd2 Kg8 6. Kc3 Kg7 7. Kb2 Kg8 8. Kc2 Kf7 9. Kd2 Kg7
+10. Kc2 Kf6 11. Kc3 Ke6 12. Kd4 Kf6 13. Kc5 Ke6 14. Bc4+ Kf5 15. Kd6 Kf6 16. Ne7 Kg7 17. Ke6 Kh6
+18. Kf7 Kg5 19. Bd3 Kf4 20. Nc6 Ke3 21. Bh7 Kd2 22. Kf6 Kc3 23. Ke5 Kb2 24. Kd4 Kb3 25. Kd3 Kb2
+26. Kc4 Ka2 27. Kc3 Ka1 28. Na5 Ka2 29. Nb3 Ka3 30. Bb1 Ka4 31. Nd4 Ka5 32. Bc2 Kb6 33. Kc4 Kc7
+34. Kd5 Kd7 35. Nc6 Ke8 36. Ke6 Kf8 37. Kf6 Kg8 38. Nd4 Kh8 39. Bd1 Kg8 40. Bc2 Kh8 41. Ne6 Kg8
+42. Bg6 Kh8 43. Nd8 Kg8 44. Nf7 Kf8 45. Be4 Kg8 46. Bg6 Kf8 47. Bh7 Ke8 48. Ne5 Kf8 49. Nf3 Ke8
+50. Ne5 Kd8 1/2-1/2
+
+[Event "Local match"]
+[Round "32"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/4k3/8/8/1N6/3B4/8/4K3 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nc6+ Kd6 2. Be4 Ke6 3. Ke2 Kf6 4. Bd3 Kg7 5. Kd2 Kg8 6. Kc3 Kg7 7. Kb2 Kg8 8. Kc2 Kf7 9. Kd2 Kg7
+10. Kc2 Kf6 11. Kc3 Ke6 12. Kd4 Kf6 13. Kc5 Ke6 14. Bc4+ Kf5 15. Kd6 Kf6 16. Ne7 Kg7 17. Ke6 Kh6
+18. Kf7 Kg5 19. Bd3 Kf4 20. Nc6 Ke3 21. Bh7 Kd2 22. Kf6 Kc3 23. Ke5 Kb2 24. Kd4 Kb3 25. Kd3 Kb2
+26. Kc4 Ka2 27. Kc3 Ka1 28. Na5 Ka2 29. Nb3 Ka3 30. Bb1 Ka4 31. Nd4 Ka5 32. Bc2 Kb6 33. Kc4 Kc7
+34. Kd5 Kd7 35. Nc6 Ke8 36. Ke6 Kf8 37. Kf6 Kg8 38. Nd4 Kh8 39. Bd1 Kg8 40. Bc2 Kh8 41. Ne6 Kg8
+42. Bg6 Kh8 43. Nd8 Kg8 44. Nf7 Kf8 45. Be4 Kg8 46. Bg6 Kf8 47. Bh7 Ke8 48. Ne5 Kf8 49. Nf3 Ke8
+50. Ne5 Kd8 1/2-1/2
+
+[Event "Local match"]
+[Round "53"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/2Q5/8/8/K7/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kb5 Kf8 2. Qd7 Kg8 3. Qe7 Kh8 4. Qd7 Kg8 5. Qe7 Kh8 6. Kc5 Kg8 7. Kc6 Kh8 8. Qd7 Kg8 9. Qe7 Kh8
+10. Kd6 Kg8 11. Kd5 Kh8 12. Ke6 Kg8 13. Kf6 Kh8 14. Qg7# 1-0
+
+[Event "Local match"]
+[Round "54"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/2Q5/8/8/K7/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kb5 Kf8 2. Qd7 Kg8 3. Qe7 Kh8 4. Qd7 Kg8 5. Qe7 Kh8 6. Kc5 Kg8 7. Kc6 Kh8 8. Qd7 Kg8 9. Qe7 Kh8
+10. Kd6 Kg8 11. Kd5 Kh8 12. Ke6 Kg8 13. Kf6 Kh8 14. Qg7# 1-0
+
+[Event "Local match"]
+[Round "51"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "5K2/8/4R3/8/8/8/3k4/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh6 Kd3 2. Rh4 Ke3 3. Kg7 Kd3 4. Kg6 Ke3 5. Kf5 Kd3 6. Kf6 Ke3 7. Kf5 Kd3 8. Ke6 Ke3 9. Ke7 Kf3
+10. Kf6 Ke3 11. Ke5 Kd3 12. Re4 Kc3 13. Rh4 Kd3 14. Re4 Kc3 15. Re3+ Kc4 16. Rg3 Kc5 17. Rc3+ Kb4
+18. Kd4 Kb5 19. Rc4 Ka6 20. Kc5 Kb7 21. Kb5 Ka7 22. Kc6 Ka8 23. Kc7 Ka7 24. Ra4# 1-0
+
+[Event "Local match"]
+[Round "52"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "5K2/8/4R3/8/8/8/3k4/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh6 Kd3 2. Rh4 Ke3 3. Kg7 Kd3 4. Kg6 Ke3 5. Kf5 Kd3 6. Kf6 Ke3 7. Kf5 Kd3 8. Ke6 Ke3 9. Ke7 Kf3
+10. Kf6 Ke3 11. Ke5 Kd3 12. Re4 Kc3 13. Rh4 Kd3 14. Re4 Kc3 15. Re3+ Kc4 16. Rg3 Kc5 17. Rc3+ Kb4
+18. Kd4 Kb5 19. Rc4 Ka6 20. Kc5 Kb7 21. Kb5 Ka7 22. Kc6 Ka8 23. Kc7 Ka7 24. Ra4# 1-0
+
+[Event "Local match"]
+[Round "65"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/1Q6/8/2K5/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd6 Kf8 2. Qh7 Ke8 3. Qg8# 1-0
+
+[Event "Local match"]
+[Round "66"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/1Q6/8/2K5/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd6 Kf8 2. Qh7 Ke8 3. Qg8# 1-0
+
+[Event "Local match"]
+[Round "57"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "2r5/8/7Q/8/8/6K1/8/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qa6+ Ke1 2. Qxc8 Kd2 3. Qc4 Ke3 4. Qd5 Ke2 5. Qe4+ Kd2 6. Qc4 Ke3 7. Qd5 Ke2 8. Qf3+ Kd2 9. Qa3
+Kc2 10. Qb4 Kd3 11. Kf3 Kc2 12. Ke3 Kc1 13. Kd3 Kd1 14. Qd2# 1-0
+
+[Event "Local match"]
+[Round "58"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "2r5/8/7Q/8/8/6K1/8/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qa6+ Ke1 2. Qxc8 Kd2 3. Qc4 Ke3 4. Qd5 Ke2 5. Qe4+ Kd2 6. Qc4 Ke3 7. Qd5 Ke2 8. Qf3+ Kd2 9. Qa3
+Kc2 10. Qb4 Kd3 11. Kf3 Kc2 12. Ke3 Kc1 13. Kd3 Kd1 14. Qd2# 1-0
+
+[Event "Local match"]
+[Round "63"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/B5KB/8/8/7k/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg5 Kg3 2. Kf5 Kf3 3. Bd3 Kf2 4. Bd2 Kg3 5. Ba6 Kh4 6. Be2 Kg3 7. Be1+ Kh2 8. Kg4 Kg1 9. Kg3 Kh1
+10. Ba6 Kg1 11. Bf2+ Kh1 12. Bb7# 1-0
+
+[Event "Local match"]
+[Round "64"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/B5KB/8/8/7k/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg5 Kg3 2. Kf5 Kf3 3. Bd3 Kf2 4. Bd2 Kg3 5. Ba6 Kh4 6. Be2 Kg3 7. Be1+ Kh2 8. Kg4 Kg1 9. Kg3 Kh1
+10. Ba6 Kg1 11. Bf2+ Kh1 12. Bb7# 1-0
+
+[Event "Local match"]
+[Round "67"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/5BB1/8/5k2/8/8/8/2K5 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd2 Ke4 2. Be6 Kf3 3. Bc4 Kf4 4. Kd3 Kf5 5. Bf7 Kg4 6. Ke3 Kg3 7. Be6 Kh4 8. Kf4 Kh5 9. Bf7+ Kh4
+10. Bf6+ Kh3 11. Kf3 Kh2 12. Kf2 Kh3 13. Be6+ Kh2 14. Be5+ Kh1 15. Bd5# 1-0
+
+[Event "Local match"]
+[Round "68"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/5BB1/8/5k2/8/8/8/2K5 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd2 Ke4 2. Be6 Kf3 3. Bc4 Kf4 4. Kd3 Kf5 5. Bf7 Kg4 6. Ke3 Kg3 7. Be6 Kh4 8. Kf4 Kh5 9. Bf7+ Kh4
+10. Bf6+ Kh3 11. Kf3 Kh2 12. Kf2 Kh3 13. Be6+ Kh2 14. Be5+ Kh1 15. Bd5# 1-0
+
+[Event "Local match"]
+[Round "69"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/B7/K7/8/8/1B6/8/2k5 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Bd4 Kd2 2. Bc4 Kc2 3. Ka5 Kc1 4. Be3+ Kc2 5. Kb4 Kd1 6. Kb5 Kc2 7. Kb4 Kd1 8. Kb5 Kc2 9. Bd4 Kd2
+10. Ka5 Kd1 11. Bc3 Kc2 12. Kb4 Kc1 13. Bd3 Kd1 14. Kb3 Kc1 15. Be2 Kb1 16. Bd2 Ka1 17. Bg5 Kb1
+18. Bd3+ Ka1 19. Bf6# 1-0
+
+[Event "Local match"]
+[Round "70"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/B7/K7/8/8/1B6/8/2k5 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Bd4 Kd2 2. Bc4 Kc2 3. Ka5 Kc1 4. Be3+ Kc2 5. Kb4 Kd1 6. Kb5 Kc2 7. Kb4 Kd1 8. Kb5 Kc2 9. Bd4 Kd2
+10. Ka5 Kd1 11. Bc3 Kc2 12. Kb4 Kc1 13. Bd3 Kd1 14. Kb3 Kc1 15. Be2 Kb1 16. Bd2 Ka1 17. Bg5 Kb1
+18. Bd3+ Ka1 19. Bf6# 1-0
+
+[Event "Local match"]
+[Round "71"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/B2B4/8/8/3K4/8/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd2+ Kg2 2. Ke2 Kh3 3. Kf3 Kh4 4. Be7+ Kh5 5. Bd3 Kh6 6. Bf6 Kh5 7. Kf4 Kh6 8. Kg3 Kh5 9. Be7 Kh6
+10. Bf6 Kh5 11. Be7 Kh6 12. Bf8+ Kg5 13. Bg7 Kh5 14. Bf8 Kg5 15. Bg7 Kh5 16. Kf4 Kh4 17. Bg6 Kh3
+18. Kf3 Kh4 19. Bf6+ Kh3 20. Bf5+ Kh2 21. Kf2 Kh1 22. Bd7 Kh2 23. Be5+ Kh1 24. Bc6# 1-0
+
+[Event "Local match"]
+[Round "72"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/B2B4/8/8/3K4/8/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd2+ Kg2 2. Ke2 Kh3 3. Kf3 Kh4 4. Be7+ Kh5 5. Bd3 Kh6 6. Bf6 Kh5 7. Kf4 Kh6 8. Kg3 Kh5 9. Be7 Kh6
+10. Bf6 Kh5 11. Be7 Kh6 12. Bf8+ Kg5 13. Bg7 Kh5 14. Bf8 Kg5 15. Bg7 Kh5 16. Kf4 Kh4 17. Bg6 Kh3
+18. Kf3 Kh4 19. Bf6+ Kh3 20. Bf5+ Kh2 21. Kf2 Kh1 22. Bd7 Kh2 23. Be5+ Kh1 24. Bc6# 1-0
+
+[Event "Local match"]
+[Round "61"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/8/8/4B3/5K2/8/k6N/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Ke3 Kb3 2. Kd3 Kb4 3. Bd4 Kb5 4. Nf3 Kc6 5. Ke4 Kd6 6. Ne5 Kc7 7. Kd5 Kc8 8. Kc5 Kc7 9. Kd5 Kb7
+10. Kd6 Kb8 11. Kc6 Ka8 12. Nc4 Kb8 13. Nb6 Ka7 14. Be5 Ka6 15. Bb8 Ka5 16. Nd5 Ka4 17. Ba7 Kb3
+18. Kb5 Kc2 19. Kc4 Kd2 20. Nc3 Ke1 21. Kb4 Kf1 22. Kc4 Kg2 23. Kd4 Kf3 24. Ke5 Kg4 25. Ne4 Kf3
+26. Nc3 Kg3 27. Ke4 Kg4 28. Bb8 Kg5 29. Ke5 Kg4 30. Ke4 Kg5 31. Ne2 Kf6 32. Bf4 Ke6 33. Nd4+ Kd7
+34. Kd5 Ke7 35. Kc6 Kd8 36. Nf5 Kc8 37. Ne7+ Kd8 38. Bg5 Ke8 39. Nc8 Kf7 40. Nd6+ Kg6 41. Bd8 Kh5
+42. Kd5 Kg4 43. Ke4 Kg3 44. Nc4 Kf2 45. Ne3 Kg3 46. Bc7+ Kh3 47. Kf3 Kh4 48. Bd6 Kh3 49. Kf2 Kh4
+50. Kf3 Kh3 1/2-1/2
+
+[Event "Local match"]
+[Round "62"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/8/8/4B3/5K2/8/k6N/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Ke3 Kb3 2. Kd3 Kb4 3. Bd4 Kb5 4. Nf3 Kc6 5. Ke4 Kd6 6. Ne5 Kc7 7. Kd5 Kc8 8. Kc5 Kc7 9. Kd5 Kb7
+10. Kd6 Kb8 11. Kc6 Ka8 12. Nc4 Kb8 13. Nb6 Ka7 14. Be5 Ka6 15. Bb8 Ka5 16. Nd5 Ka4 17. Ba7 Kb3
+18. Kb5 Kc2 19. Kc4 Kd2 20. Nc3 Ke1 21. Kb4 Kf1 22. Kc4 Kg2 23. Kd4 Kf3 24. Ke5 Kg4 25. Ne4 Kf3
+26. Nc3 Kg3 27. Ke4 Kg4 28. Bb8 Kg5 29. Ke5 Kg4 30. Ke4 Kg5 31. Ne2 Kf6 32. Bf4 Ke6 33. Nd4+ Kd7
+34. Kd5 Ke7 35. Kc6 Kd8 36. Nf5 Kc8 37. Ne7+ Kd8 38. Bg5 Ke8 39. Nc8 Kf7 40. Nd6+ Kg6 41. Bd8 Kh5
+42. Kd5 Kg4 43. Ke4 Kg3 44. Nc4 Kf2 45. Ne3 Kg3 46. Bc7+ Kh3 47. Kf3 Kh4 48. Bd6 Kh3 49. Kf2 Kh4
+50. Kf3 Kh3 1/2-1/2
+
+[Event "Local match"]
+[Round "75"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/B7/2B5/8/8/8/7K/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Bf3 Ke1 2. Be3 Kf1 3. Bd4 Ke1 4. Be3 Kf1 5. Kh3 Ke1 6. Kg3 Kf1 7. Bd2 Kg1 8. Bh5 Kh1 9. Bg4 Kg1
+10. Bf3 Kf1 11. Bg4 Kg1 12. Bh3 Kh1 13. Bg2+ Kg1 14. Be3# 1-0
+
+[Event "Local match"]
+[Round "76"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/B7/2B5/8/8/8/7K/5k2 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Bf3 Ke1 2. Be3 Kf1 3. Bd4 Ke1 4. Be3 Kf1 5. Kh3 Ke1 6. Kg3 Kf1 7. Bd2 Kg1 8. Bh5 Kh1 9. Bg4 Kg1
+10. Bf3 Kf1 11. Bg4 Kg1 12. Bh3 Kh1 13. Bg2+ Kg1 14. Be3# 1-0
+
+[Event "Local match"]
+[Round "79"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "5R2/8/8/8/8/8/k6K/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rf3 Kb2 2. Rd3 Kc2 3. Rf3 Kd2 4. Kg3 Ke2 5. Kg2 Kd2 6. Kf1 Kc1 7. Rf2 Kd1 8. Re2 Kc1 9. Ke1 Kb1
+10. Kd1 Ka1 11. Kc2 Ka2 12. Re3 Ka1 13. Ra3# 1-0
+
+[Event "Local match"]
+[Round "80"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "5R2/8/8/8/8/8/k6K/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rf3 Kb2 2. Rd3 Kc2 3. Rf3 Kd2 4. Kg3 Ke2 5. Kg2 Kd2 6. Kf1 Kc1 7. Rf2 Kd1 8. Re2 Kc1 9. Ke1 Kb1
+10. Kd1 Ka1 11. Kc2 Ka2 12. Re3 Ka1 13. Ra3# 1-0
+
+[Event "Local match"]
+[Round "59"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/6N1/8/2k5/7B/8/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Kf2 Kd5 2. Ke3 Ke5 3. Be1 Kd6 4. Kd4 Kc6 5. Bh4 Kd6 6. Ke4 Kc5 7. Kd3 Kd5 8. Ke3 Ke5 9. Be7 Kd5
+10. Bf6 Kc4 11. Ke4 Kc5 12. Ne6+ Kd6 13. Nd8 Kc7 14. Kd5 Kb8 15. Kc6 Kc8 16. Ne6 Kb8 17. Be5+ Ka8
+18. Nd8 Ka7 19. Kc7 Ka8 20. Kc6 Ka7 21. Bh2 Ka8 22. Ne6 Ka7 23. Nc7 Kb8 24. Bg1 Kc8 25. Ba7 Kd8
+26. Nd5 Ke8 27. Bc5 Kf7 28. Kd7 Kg6 29. Ke6 Kg5 30. Ke5 Kg4 31. Ke4 Kg3 32. Ne3 Kf2 33. Kf4 Ke2
+34. Kg3 Kd3 35. Kf3 Kd2 36. Bb4+ Kd3 37. Bc5 Kd2 38. Bd4 Kd3 39. Be5 Kd2 40. Bb8 Kc3 41. Ke4 Kb3
+42. Be5 Ka4 43. Kd5 Kb5 44. Bd4 Kb4 45. Kc6 Ka5 46. Bc3+ Ka6 47. Bd4 Ka5 48. Nd5 Ka6 49. Nc7+ Ka5
+50. Kc5 Ka4 1/2-1/2
+
+[Event "Local match"]
+[Round "60"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/6N1/8/2k5/7B/8/8/6K1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Kf2 Kd5 2. Ke3 Ke5 3. Be1 Kd6 4. Kd4 Kc6 5. Bh4 Kd6 6. Ke4 Kc5 7. Kd3 Kd5 8. Ke3 Ke5 9. Be7 Kd5
+10. Bf6 Kc4 11. Ke4 Kc5 12. Ne6+ Kd6 13. Nd8 Kc7 14. Kd5 Kb8 15. Kc6 Kc8 16. Ne6 Kb8 17. Be5+ Ka8
+18. Nd8 Ka7 19. Kc7 Ka8 20. Kc6 Ka7 21. Bh2 Ka8 22. Ne6 Ka7 23. Nc7 Kb8 24. Bg1 Kc8 25. Ba7 Kd8
+26. Nd5 Ke8 27. Bc5 Kf7 28. Kd7 Kg6 29. Ke6 Kg5 30. Ke5 Kg4 31. Ke4 Kg3 32. Ne3 Kf2 33. Kf4 Ke2
+34. Kg3 Kd3 35. Kf3 Kd2 36. Bb4+ Kd3 37. Bc5 Kd2 38. Bd4 Kd3 39. Be5 Kd2 40. Bb8 Kc3 41. Ke4 Kb3
+42. Be5 Ka4 43. Kd5 Kb5 44. Bd4 Kb4 45. Kc6 Ka5 46. Bc3+ Ka6 47. Bd4 Ka5 48. Nd5 Ka6 49. Nc7+ Ka5
+50. Kc5 Ka4 1/2-1/2
+
+[Event "Local match"]
+[Round "43"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/K6Q/8/8/8/8/8/5kr1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Qf5+ Kg2 2. Qg6+ Kh2 3. Qh7+ Kg2 4. Qg7+ Kf2 5. Qb2+ Kf1 6. Qa1+ Kf2 7. Qb2+ Kg3 8. Qc3+ Kh2
+9. Qh8+ Kg2 10. Qb2+ Kf1 11. Qf6+ Kg2 12. Qg6+ Kf2 13. Qf5+ Kg2 14. Qe5 Rf1 15. Qg7+ Kf2 16. Qf6+ Kg2
+17. Qg5+ Kh2 18. Qh4+ Kg2 19. Qg5+ Kh2 20. Qh4+ Kg2 21. Qg4+ Kh2 22. Qe2+ Kg1 23. Qg4+ Kh2 24. Qe4
+Rf2 25. Qh7+ Kg1 26. Qb7 Ra2+ 27. Kb8 Rg2 28. Qb1+ Kf2 29. Qc1 Kg3 30. Qh6 Rb2+ 31. Kc7 Rg2 32. Qh7
+Kf2 33. Qf5+ Kg3 34. Qe5+ Kf2 35. Qd4+ Ke2 36. Qb2+ Kf1 37. Qb1+ Kf2 38. Qa1 Rg3 39. Qd4+ Kg2
+40. Qd2+ Kh1 41. Qb2 Kg1 42. Qd4+ Kg2 43. Qd5+ Kf1 44. Qh1+ Kf2 45. Qh2+ Rg2 46. Qf4+ Kg1 47. Qc1+
+Kf2 48. Qb2+ Kg3 49. Qe5+ Kf2 50. Qd5 Rg7+ 1/2-1/2
+
+[Event "Local match"]
+[Round "44"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/K6Q/8/8/8/8/8/5kr1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Qf5+ Kg2 2. Qg6+ Kh2 3. Qh7+ Kg2 4. Qg7+ Kf2 5. Qb2+ Kf1 6. Qa1+ Kf2 7. Qb2+ Kg3 8. Qc3+ Kh2
+9. Qh8+ Kg2 10. Qb2+ Kf1 11. Qf6+ Kg2 12. Qg6+ Kf2 13. Qf5+ Kg2 14. Qe5 Rf1 15. Qg7+ Kf2 16. Qf6+ Kg2
+17. Qg5+ Kh2 18. Qh4+ Kg2 19. Qg5+ Kh2 20. Qh4+ Kg2 21. Qg4+ Kh2 22. Qe2+ Kg1 23. Qg4+ Kh2 24. Qe4
+Rf2 25. Qh7+ Kg1 26. Qb7 Ra2+ 27. Kb8 Rg2 28. Qb1+ Kf2 29. Qc1 Kg3 30. Qh6 Rb2+ 31. Kc7 Rg2 32. Qh7
+Kf2 33. Qf5+ Kg3 34. Qe5+ Kf2 35. Qd4+ Ke2 36. Qb2+ Kf1 37. Qb1+ Kf2 38. Qa1 Rg3 39. Qd4+ Kg2
+40. Qd2+ Kh1 41. Qb2 Kg1 42. Qd4+ Kg2 43. Qd5+ Kf1 44. Qh1+ Kf2 45. Qh2+ Rg2 46. Qf4+ Kg1 47. Qc1+
+Kf2 48. Qb2+ Kg3 49. Qe5+ Kf2 50. Qd5 Rg7+ 1/2-1/2
+
+[Event "Local match"]
+[Round "81"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/3KB3/8/8/B7/2k5/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd5 Kd3 2. Bc5 Ke2 3. Ke4 Kd2 4. Bb4+ Ke2 5. Bc4+ Kf2 6. Kf4 Kg2 7. Be7 Kf2 8. Bb4 Kg2 9. Bc5 Kh3
+10. Bf2 Kg2 11. Bg3 Kg1 12. Kf3 Kh1 13. Bd6 Kg1 14. Bc5+ Kh2 15. Bf1 Kh1 16. Bc4 Kh2 17. Be6 Kh1
+18. Kf2 Kh2 19. Bd6+ Kh1 20. Bd5# 1-0
+
+[Event "Local match"]
+[Round "82"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/3KB3/8/8/B7/2k5/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd5 Kd3 2. Bc5 Ke2 3. Ke4 Kd2 4. Bb4+ Ke2 5. Bc4+ Kf2 6. Kf4 Kg2 7. Be7 Kf2 8. Bb4 Kg2 9. Bc5 Kh3
+10. Bf2 Kg2 11. Bg3 Kg1 12. Kf3 Kh1 13. Bd6 Kg1 14. Bc5+ Kh2 15. Bf1 Kh1 16. Bc4 Kh2 17. Be6 Kh1
+18. Kf2 Kh2 19. Bd6+ Kh1 20. Bd5# 1-0
+
+[Event "Local match"]
+[Round "73"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "3N4/5K2/8/2B2k2/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Bd6 Ke4 2. Ke6 Kd4 3. Nf7 Ke4 4. Ng5+ Ke3 5. Bg3 Ke2 6. Bd6 Kf2 7. Kd5 Kg2 8. Ke4 Kg1 9. Bc5+ Kh2
+10. Kf3 Kh1 11. Ne4 Kh2 12. Ng3 Kh3 13. Nf5 Kh2 14. Ng3 Kh3 15. Bg1 Kh4 16. Ne4 Kh5 17. Ba7 Kg6
+18. Kg4 Kf7 19. Kf5 Ke7 20. Ke5 Kd7 21. Kd5 Ke7 22. Bc5+ Kd7 23. Bd6 Kc8 24. Kc6 Kd8 25. Nc5 Ke8
+26. Kd5 Kf7 27. Ke5 Ke8 28. Bc7 Ke7 29. Kf5 Kf7 30. Kg5 Kg7 31. Be5+ Kf7 32. Bf6 Ke8 33. Kg6 Kf8
+34. Bg5 Ke8 35. Bh4 Kf8 36. Bf6 Ke8 37. Bh4 Kf8 38. Nd7+ Ke8 39. Nb8 Kf8 40. Nc6 Ke8 41. Ne5 Kf8
+42. Kh7 Ke8 43. Kg6 Kf8 44. Kf6 Ke8 45. Ke6 Kf8 46. Kd7 Kg7 47. Bg5 Kf8 48. Bf6 Kg8 49. Ke8 Kh7
+50. Kf8 Kh6 1/2-1/2
+
+[Event "Local match"]
+[Round "74"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "3N4/5K2/8/2B2k2/8/8/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Bd6 Ke4 2. Ke6 Kd4 3. Nf7 Ke4 4. Ng5+ Ke3 5. Bg3 Ke2 6. Bd6 Kf2 7. Kd5 Kg2 8. Ke4 Kg1 9. Bc5+ Kh2
+10. Kf3 Kh1 11. Ne4 Kh2 12. Ng3 Kh3 13. Nf5 Kh2 14. Ng3 Kh3 15. Bg1 Kh4 16. Ne4 Kh5 17. Ba7 Kg6
+18. Kg4 Kf7 19. Kf5 Ke7 20. Ke5 Kd7 21. Kd5 Ke7 22. Bc5+ Kd7 23. Bd6 Kc8 24. Kc6 Kd8 25. Nc5 Ke8
+26. Kd5 Kf7 27. Ke5 Ke8 28. Bc7 Ke7 29. Kf5 Kf7 30. Kg5 Kg7 31. Be5+ Kf7 32. Bf6 Ke8 33. Kg6 Kf8
+34. Bg5 Ke8 35. Bh4 Kf8 36. Bf6 Ke8 37. Bh4 Kf8 38. Nd7+ Ke8 39. Nb8 Kf8 40. Nc6 Ke8 41. Ne5 Kf8
+42. Kh7 Ke8 43. Kg6 Kf8 44. Kf6 Ke8 45. Ke6 Kf8 46. Kd7 Kg7 47. Bg5 Kf8 48. Bf6 Kg8 49. Ke8 Kh7
+50. Kf8 Kh6 1/2-1/2
+
+[Event "Local match"]
+[Round "83"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/6Q1/2k5/8/K7/8/7r/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qg6+ Kd7 2. Qf5+ Kc6 3. Qb5+ Kd6 4. Qb8+ Kd5 5. Qxh2 Ke4 6. Qd6 Kf5 7. Qd4 Kg5 8. Qe5+ Kg4 9. Qf6
+Kg3 10. Qf5 Kh4 11. Qg6 Kh3 12. Qg5 Kh2 13. Qg4 Kh1 14. Qg5 Kh2 15. Qg4 Kh1 16. Kb3 Kh2 17. Qf3 Kg1
+18. Qe2 Kh1 19. Qc2 Kg1 20. Qe2 Kh1 21. Kc4 Kg1 22. Kd4 Kh1 23. Ke4 Kg1 24. Kf3 Kh1 25. Qg2# 1-0
+
+[Event "Local match"]
+[Round "84"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/6Q1/2k5/8/K7/8/7r/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qg6+ Kd7 2. Qf5+ Kc6 3. Qb5+ Kd6 4. Qb8+ Kd5 5. Qxh2 Ke4 6. Qd6 Kf5 7. Qd4 Kg5 8. Qe5+ Kg4 9. Qf6
+Kg3 10. Qf5 Kh4 11. Qg6 Kh3 12. Qg5 Kh2 13. Qg4 Kh1 14. Qg5 Kh2 15. Qg4 Kh1 16. Kb3 Kh2 17. Qf3 Kg1
+18. Qe2 Kh1 19. Qc2 Kg1 20. Qe2 Kh1 21. Kc4 Kg1 22. Kd4 Kh1 23. Ke4 Kg1 24. Kf3 Kh1 25. Qg2# 1-0
+
+[Event "Local match"]
+[Round "91"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "5R2/8/8/4N1n1/8/8/6k1/3K4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rg8 Kg3 2. Rxg5+ Kf4 3. Rh5 Ke4 4. Kd2 Kd5 5. Kd3 Ke6 6. Kd4 Kd6 7. Rh6+ Ke7 8. Kd5 Kd8 9. Kd6 Kc8
+10. Rh7 Kb8 11. Nc6+ Kc8 12. Rc7# 1-0
+
+[Event "Local match"]
+[Round "92"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "5R2/8/8/4N1n1/8/8/6k1/3K4 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rg8 Kg3 2. Rxg5+ Kf4 3. Rh5 Ke4 4. Kd2 Kd5 5. Kd3 Ke6 6. Kd4 Kd6 7. Rh6+ Ke7 8. Kd5 Kd8 9. Kd6 Kc8
+10. Rh7 Kb8 11. Nc6+ Kc8 12. Rc7# 1-0
+
+[Event "Local match"]
+[Round "93"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/1r6/K3Q3/8/8/8/1k6/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qe5+ Kc2 2. Kxb7 Kd3 3. Ka6 Kc4 4. Qd6 Kc3 5. Qd5 Kb4 6. Qd4+ Kb3 7. Qc5 Kb2 8. Qc4 Ka3 9. Qb5 Ka2
+10. Qb4 Ka1 11. Kb7 Ka2 12. Ka6 Ka1 13. Kb5 Ka2 14. Kc5 Ka1 15. Kd4 Ka2 16. Kc3 Ka1 17. Qb2# 1-0
+
+[Event "Local match"]
+[Round "94"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/1r6/K3Q3/8/8/8/1k6/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Qe5+ Kc2 2. Kxb7 Kd3 3. Ka6 Kc4 4. Qd6 Kc3 5. Qd5 Kb4 6. Qd4+ Kb3 7. Qc5 Kb2 8. Qc4 Ka3 9. Qb5 Ka2
+10. Qb4 Ka1 11. Kb7 Ka2 12. Ka6 Ka1 13. Kb5 Ka2 14. Kc5 Ka1 15. Kd4 Ka2 16. Kc3 Ka1 17. Qb2# 1-0
+
+[Event "Local match"]
+[Round "87"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/1k6/8/6n1/7R/1N6/7K w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh4 Ne3 2. Nc4+ Nxc4 3. Rxc4 Ka5 4. Rd4 Kb5 5. Kh2 Kc5 6. Rd7 Kc4 7. Kg3 Kc5 8. Kf2 Kb5 9. Rc7 Ka5
+10. Kg2 Kb4 11. Kg1 Kb5 12. Rc2 Kb4 13. Rc7 Kb5 14. Kf2 Kb6 15. Rc2 Kb5 16. Ke3 Kb6 17. Kd4 Kb5
+18. Rc4 Kb6 19. Rc5 Ka6 20. Kc4 Kb6 21. Kb4 Ka7 22. Rb5 Ka6 23. Ka4 Ka7 24. Kb4 Ka6 25. Kc5 Ka7
+26. Rb6 Ka8 27. Kc6 Ka7 28. Kc7 Ka8 29. Ra6# 1-0
+
+[Event "Local match"]
+[Round "88"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "8/8/1k6/8/6n1/7R/1N6/7K w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Rh4 Ne3 2. Nc4+ Nxc4 3. Rxc4 Ka5 4. Rd4 Kb5 5. Kh2 Kc5 6. Rd7 Kc4 7. Kg3 Kc5 8. Kf2 Kb5 9. Rc7 Ka5
+10. Kg2 Kb4 11. Kg1 Kb5 12. Rc2 Kb4 13. Rc7 Kb5 14. Kf2 Kb6 15. Rc2 Kb5 16. Ke3 Kb6 17. Kd4 Kb5
+18. Rc4 Kb6 19. Rc5 Ka6 20. Kc4 Kb6 21. Kb4 Ka7 22. Rb5 Ka6 23. Ka4 Ka7 24. Kb4 Ka6 25. Kc5 Ka7
+26. Rb6 Ka8 27. Kc6 Ka7 28. Kc7 Ka8 29. Ra6# 1-0
+
+[Event "Local match"]
+[Round "89"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "2K5/8/B7/6k1/8/6B1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd7 Kg4 2. Bh2 Kf3 3. Ke6 Ke4 4. Bg1 Kf4 5. Bb7 Kg5 6. Bh2 Kh4 7. Kf5 Kh3 8. Bf4 Kh4 9. Be3 Kg3
+10. Kg5 Kh3 11. Bf2 Kh2 12. Be3 Kg3 13. Bg1 Kh3 14. Bf2 Kh2 15. Kf5 Kh3 16. Be1 Kh2 17. Kg4 Kg1
+18. Bg3 Kf1 19. Kf3 Kg1 20. Bf2+ Kh2 21. Bg3+ Kg1 22. Ba6 Kh1 23. Be5 Kg1 24. Bd4+ Kh1 25. Bf2 Kh2
+26. Bf1 Kh1 27. Bg3 Kg1 28. Be2 Kh1 29. Bd6 Kg1 30. Ba6 Kh1 31. Bg3 Kg1 32. Bd6 Kh1 33. Kg3 Kg1
+34. Bc5+ Kh1 35. Bb7# 1-0
+
+[Event "Local match"]
+[Round "90"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "2K5/8/B7/6k1/8/6B1/8/8 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kd7 Kg4 2. Bh2 Kf3 3. Ke6 Ke4 4. Bg1 Kf4 5. Bb7 Kg5 6. Bh2 Kh4 7. Kf5 Kh3 8. Bf4 Kh4 9. Be3 Kg3
+10. Kg5 Kh3 11. Bf2 Kh2 12. Be3 Kg3 13. Bg1 Kh3 14. Bf2 Kh2 15. Kf5 Kh3 16. Be1 Kh2 17. Kg4 Kg1
+18. Bg3 Kf1 19. Kf3 Kg1 20. Bf2+ Kh2 21. Bg3+ Kg1 22. Ba6 Kh1 23. Be5 Kg1 24. Bd4+ Kh1 25. Bf2 Kh2
+26. Bf1 Kh1 27. Bg3 Kg1 28. Be2 Kh1 29. Bd6 Kg1 30. Ba6 Kh1 31. Bg3 Kg1 32. Bd6 Kh1 33. Kg3 Kg1
+34. Bc5+ Kh1 35. Bb7# 1-0
+
+[Event "Local match"]
+[Round "77"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "6B1/3N4/8/8/8/K7/8/k7 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nc5 Kb1 2. Bh7+ Kc1 3. Nb3+ Kd1 4. Bd3 Ke1 5. Nd4 Kd2 6. Bb1 Kc3 7. Nf3 Kc4 8. Bf5 Kc5 9. Ka4 Kd6
+10. Bh3 Ke7 11. Kb4 Kf7 12. Kc4 Kg6 13. Kd5 Kf6 14. Kd6 Kg6 15. Ke7 Kg7 16. Bf5 Kh8 17. Kf6 Kg8
+18. Bh3 Kh7 19. Be6 Kh8 20. Ne5 Kh7 21. Ng6 Kh6 22. Nf8 Kh5 23. Nh7 Kh4 24. Ng5 Kg3 25. Kf5 Kf2
+26. Ke4 Ke2 27. Nf3 Kd1 28. Kd3 Kc1 29. Kc3 Kb1 30. Ne1 Ka1 31. Nc2+ Kb1 32. Bc4 Kc1 33. Ba2 Kd1
+34. Bc4 Kc1 35. Na1 Kb1 36. Nb3 Ka2 37. Bd3 Ka3 38. Bb1 Ka4 39. Nd4 Ka5 40. Kb3 Kb6 41. Kb4 Kc7
+42. Nf5 Kd7 43. Ba2 Kc6 44. Be6 Kb6 45. Nd6 Kc7 46. Nf5 Kd8 47. Bf7 Kc8 48. Kb5 Kb7 49. Bh5 Kc7
+50. Be8 Kc8 1/2-1/2
+
+[Event "Local match"]
+[Round "78"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "6B1/3N4/8/8/8/K7/8/k7 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Nc5 Kb1 2. Bh7+ Kc1 3. Nb3+ Kd1 4. Bd3 Ke1 5. Nd4 Kd2 6. Bb1 Kc3 7. Nf3 Kc4 8. Bf5 Kc5 9. Ka4 Kd6
+10. Bh3 Ke7 11. Kb4 Kf7 12. Kc4 Kg6 13. Kd5 Kf6 14. Kd6 Kg6 15. Ke7 Kg7 16. Bf5 Kh8 17. Kf6 Kg8
+18. Bh3 Kh7 19. Be6 Kh8 20. Ne5 Kh7 21. Ng6 Kh6 22. Nf8 Kh5 23. Nh7 Kh4 24. Ng5 Kg3 25. Kf5 Kf2
+26. Ke4 Ke2 27. Nf3 Kd1 28. Kd3 Kc1 29. Kc3 Kb1 30. Ne1 Ka1 31. Nc2+ Kb1 32. Bc4 Kc1 33. Ba2 Kd1
+34. Bc4 Kc1 35. Na1 Kb1 36. Nb3 Ka2 37. Bd3 Ka3 38. Bb1 Ka4 39. Nd4 Ka5 40. Kb3 Kb6 41. Kb4 Kc7
+42. Nf5 Kd7 43. Ba2 Kc6 44. Be6 Kb6 45. Nd6 Kc7 46. Nf5 Kd8 47. Bf7 Kc8 48. Kb5 Kb7 49. Bh5 Kc7
+50. Be8 Kc8 1/2-1/2
+
+[Event "Local match"]
+[Round "85"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/8/1Q6/8/8/8/8/r5K1 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg2 Re1 2. Qb5+ Kf8 3. Qf5+ Ke8 4. Qh5+ Kf8 5. Qh8+ Kf7 6. Qh5+ Kg7 7. Qg4+ Kf8 8. Qf5+ Kg7
+9. Qg4+ Kf8 10. Qf4+ Ke8 11. Qb8+ Kf7 12. Qf4+ Ke8 13. Qb8+ Kf7 14. Qh8 Re7 15. Qh7+ Kf8 16. Qh8+ Kf7
+17. Qh5+ Kg8 18. Qd5+ Rf7 19. Kg3 Kg7 20. Kg4 Rf6 21. Qe5 Kg6 22. Qg5+ Kf7 23. Qe5 Kg6 24. Qe4+ Kh6
+25. Qe8 Kg7 26. Kg5 Rf7 27. Qe5+ Kh7 28. Kh5 Rg7 29. Qe8 Rg8 30. Qe4+ Kg7 31. Qe7+ Kh8 32. Kh6 Rg6+
+33. Kxg6 Kg8 34. Qe8# 1-0
+
+[Event "Local match"]
+[Round "86"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1-0"]
+[FEN "4k3/8/1Q6/8/8/8/8/r5K1 w - - 0 1"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "5000 nodes"]
+
+1. Kg2 Re1 2. Qb5+ Kf8 3. Qf5+ Ke8 4. Qh5+ Kf8 5. Qh8+ Kf7 6. Qh5+ Kg7 7. Qg4+ Kf8 8. Qf5+ Kg7
+9. Qg4+ Kf8 10. Qf4+ Ke8 11. Qb8+ Kf7 12. Qf4+ Ke8 13. Qb8+ Kf7 14. Qh8 Re7 15. Qh7+ Kf8 16. Qh8+ Kf7
+17. Qh5+ Kg8 18. Qd5+ Rf7 19. Kg3 Kg7 20. Kg4 Rf6 21. Qe5 Kg6 22. Qg5+ Kf7 23. Qe5 Kg6 24. Qe4+ Kh6
+25. Qe8 Kg7 26. Kg5 Rf7 27. Qe5+ Kh7 28. Kh5 Rg7 29. Qe8 Rg8 30. Qe4+ Kg7 31. Qe7+ Kh8 32. Kh6 Rg6+
+33. Kxg6 Kg8 34. Qe8# 1-0
+
+[Event "Local match"]
+[Round "95"]
+[White "A navg2.exe"]
+[Black "B navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/4k3/8/8/8/8/6N1/2K3B1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Kb2 Ke6 2. Kc3 Ke5 3. Kc4 Ke4 4. Nh4 Kf4 5. Bd4 Kg3 6. Bf6 Kh3 7. Kd5 Kh2 8. Kd4 Kh3 9. Kd3 Kg3
+10. Kd4 Kf4 11. Bd8 Kg3 12. Ke4 Kh2 13. Kf3 Kg1 14. Ba5 Kh2 15. Bb6 Kh3 16. Nf5 Kh2 17. Ng3 Kh3
+18. Nf1 Kh4 19. Bd4 Kg5 20. Ng3 Kg6 21. Kg4 Kf7 22. Kf5 Ke7 23. Ke5 Kd7 24. Kd5 Kc7 25. Ne4 Kc8
+26. Be5 Kb7 27. Nc5+ Ka8 28. Kc6 Ka7 29. Nd7 Ka8 30. Nb6+ Ka7 31. Bf4 Ka6 32. Bb8 Ka5 33. Bh2 Kb4
+34. Be5 Kb3 35. Kb5 Kc2 36. Kc4 Kd2 37. Kd4 Ke2 38. Ke4 Kf2 39. Nc4 Kg2 40. Ke3 Kh1 41. Kf3 Kg1
+42. Ne3 Kh1 43. Nd1 Kg1 44. Nf2 Kf1 45. Ba1 Ke1 46. Bc3+ Kf1 47. Ba5 Kg1 48. Bc7 Kf1 49. Bh2 Ke1
+50. Bf4 Kf1 1/2-1/2
+
+[Event "Local match"]
+[Round "96"]
+[White "B navg2.exe"]
+[Black "A navg2.exe"]
+[Result "1/2-1/2"]
+[FEN "8/4k3/8/8/8/8/6N1/2K3B1 w - - 0 1"]
+[SetUp "1"]
+[Termination "fifty moves"]
+[TimeControl "5000 nodes"]
+
+1. Kb2 Ke6 2. Kc3 Ke5 3. Kc4 Ke4 4. Nh4 Kf4 5. Bd4 Kg3 6. Bf6 Kh3 7. Kd5 Kh2 8. Kd4 Kh3 9. Kd3 Kg3
+10. Kd4 Kf4 11. Bd8 Kg3 12. Ke4 Kh2 13. Kf3 Kg1 14. Ba5 Kh2 15. Bb6 Kh3 16. Nf5 Kh2 17. Ng3 Kh3
+18. Nf1 Kh4 19. Bd4 Kg5 20. Ng3 Kg6 21. Kg4 Kf7 22. Kf5 Ke7 23. Ke5 Kd7 24. Kd5 Kc7 25. Ne4 Kc8
+26. Be5 Kb7 27. Nc5+ Ka8 28. Kc6 Ka7 29. Nd7 Ka8 30. Nb6+ Ka7 31. Bf4 Ka6 32. Bb8 Ka5 33. Bh2 Kb4
+34. Be5 Kb3 35. Kb5 Kc2 36. Kc4 Kd2 37. Kd4 Ke2 38. Ke4 Kf2 39. Nc4 Kg2 40. Ke3 Kh1 41. Kf3 Kg1
+42. Ne3 Kh1 43. Nd1 Kg1 44. Nf2 Kf1 45. Ba1 Ke1 46. Bc3+ Kf1 47. Ba5 Kg1 48. Bc7 Kf1 49. Bh2 Ke1
+50. Bf4 Kf1 1/2-1/2
+

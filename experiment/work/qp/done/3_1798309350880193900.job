@@ -1,0 +1,1 @@
+./work/match.sh tuned1_vs_old work/bin/v3w2.exe work/bin/v3w_oldpar.exe --nodes 25000 --pairs 1000 --concurrency 8 --cpus 0-7 --report 10000 --seed 9

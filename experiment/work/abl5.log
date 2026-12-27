@@ -1,0 +1,14 @@
+15:30:53 ttnode:       1 FINAL games 900 W/D/L 334/285/281 pairs [32 92 166 111 49] elo +20.5 [+3.2, +37.9] LOS 99.0% faults A 0 B 0 80s
+15:33:22 lmr3:       1 FINAL games 900 W/D/L 302/276/322 pairs [50 99 168 87 46] elo -7.7 [-25.8, +10.3] LOS 20.1% faults A 0 B 0 149s
+15:34:56 cutneg3:       1 FINAL games 900 W/D/L 304/292/304 pairs [37 98 185 88 42] elo -0.0 [-17.0, +17.0] LOS 50.0% faults A 0 B 0 93s
+15:36:50 pvnobase:       1 FINAL games 900 W/D/L 318/261/321 pairs [56 84 158 111 41] elo -1.2 [-19.4, +17.1] LOS 45.1% faults A 0 B 0 113s
+15:39:36 improve2:       1 FINAL games 900 W/D/L 341/286/273 pairs [34 90 154 118 54] elo +26.3 [+8.5, +44.2] LOS 99.8% faults A 0 B 0 166s
+15:42:21 corrw:       1 FINAL games 900 W/D/L 311/295/294 pairs [48 86 164 105 47] elo +6.6 [-11.5, +24.7] LOS 76.2% faults A 0 B 0 164s
+15:44:58 corrslow:       1 FINAL games 900 W/D/L 313/277/310 pairs [51 89 170 86 54] elo +1.2 [-17.3, +19.6] LOS 54.9% faults A 0 B 0 157s
+15:47:42 blend:       1 FINAL games 900 W/D/L 296/292/312 pairs [54 87 169 101 39] elo -6.2 [-24.1, +11.7] LOS 24.9% faults A 0 B 0 164s
+15:50:24 qsblend:       1 FINAL games 900 W/D/L 296/299/305 pairs [48 94 167 101 40] elo -3.5 [-21.2, +14.2] LOS 35.0% faults A 0 B 0 162s
+15:53:02 faillow_half:       1 FINAL games 900 W/D/L 302/286/312 pairs [40 107 171 87 45] elo -3.9 [-21.4, +13.6] LOS 33.3% faults A 0 B 0 157s
+15:55:20 faillow_more:       1 FINAL games 900 W/D/L 309/280/311 pairs [45 100 166 90 49] elo -0.8 [-18.8, +17.2] LOS 46.7% faults A 0 B 0 138s
+15:57:09 ttdepth_ext:       1 FINAL games 900 W/D/L 327/284/289 pairs [40 87 169 103 51] elo +14.7 [-3.1, +32.5] LOS 94.7% faults A 0 B 0 109s
+15:59:47 seeq:       1 FINAL games 900 W/D/L 293/297/310 pairs [51 93 173 88 45] elo -6.6 [-24.6, +11.4] LOS 23.7% faults A 0 B 0 157s
+done

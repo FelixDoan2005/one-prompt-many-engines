@@ -1,0 +1,12 @@
+PASS attacks        0.02 s
+PASS perft          0.30 s
+PASS random games   1.18 s
+PASS rules          0.00 s
+PASS repetition     0.00 s
+PASS exchange       0.00 s
+PASS hash table     0.00 s
+PASS symmetry       0.17 s
+FAIL line 296: p.is_legal(r.best) && used <= ms + 5  movetime 20 took 38.8
+FAIL limits         0.48 s
+106086069 checks, 1 failures
+exit 1

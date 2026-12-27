@@ -1,0 +1,14 @@
+tests: 106086106 checks, 0 failures exit 0 
+plain: 144 checks, 0 failures exit 0 
+net: 19100 incremental comparisons identical, 0 failures exit 0 
+lab1: PASS UCI readiness, interruption and basic search smoke tests. Check timing separately. exit 0 
+lab2: PASS UCI readiness, interruption and basic search smoke tests. Check timing separately. exit 0 
+search: 0 failures in 6 public search cases. exit 0 
+uci: 0 failures exit 0 
+file unchanged 5ceacabbf1481da7a796c5a4e7cbaead44b0ef6e17d31dc8752191e0f43b2596
+folder <HOME>\AppData\Local\Temp\tmpyvss6ld9 | exit 0 | id name Larkspur 1.0 | True | bestmove c7c5 | files left: []
+  Game 11  0-1      CHECKMATE in 126 plies
+  Game 12  1-0      CHECKMATE in 73 plies
+  Candidate W/D/L 12/0/0, pair counts (0 to 2) [0, 0, 0, 0, 6]
+Exploratory only. Use fresh openings and a larger controlled match for strength claims.
+DONE

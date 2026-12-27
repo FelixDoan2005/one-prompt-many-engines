@@ -1,0 +1,33 @@
+{
+ "data": [
+  "work/data/g0",
+  "work/data/g1"
+ ],
+ "out": "work/nets/z_s512k4",
+ "arch": "single",
+ "l1": 512,
+ "l2": 16,
+ "l3": 32,
+ "kb": 4,
+ "ob": 8,
+ "epochs": 7.0,
+ "minutes": 0,
+ "batch": 16384,
+ "lr": 0.001,
+ "final_lr": 5e-06,
+ "wdl": 0.12,
+ "wdl_end": null,
+ "ahead": 0,
+ "keep": 0.95,
+ "scale": 200,
+ "power": 2.5,
+ "decay": 0.01,
+ "limit": 0,
+ "seed": 1,
+ "resume": "",
+ "valid": 0.0032196189276874065,
+ "max_hours": 3,
+ "full": false,
+ "positions": 20103168,
+ "seconds": 87.17065787315369
+}

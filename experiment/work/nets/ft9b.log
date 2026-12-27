@@ -1,0 +1,5 @@
+deep l1=768 kb=1 ob=8: 79.2M training positions, 54k validation, 12207 steps
+step 508 4% lr 3.98e-04 train 0.004375 valid 0.003912 0.65M/s 13s
+step 1016 8% lr 3.93e-04 train 0.004390 valid 0.003975 0.74M/s 23s
+step 1524 12% lr 3.85e-04 train 0.004403 valid 0.003944 0.77M/s 33s
+step 2032 17% lr 3.74e-04 train 0.004395 valid 0.003983 0.78M/s 42s

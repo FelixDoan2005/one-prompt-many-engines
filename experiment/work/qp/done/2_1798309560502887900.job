@@ -1,0 +1,1 @@
+./work/match.sh b_half_vs_b_base work/bin/b_half.exe work/bin/b_base.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

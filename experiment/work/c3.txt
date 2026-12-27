@@ -1,0 +1,9 @@
+Requested {'Hash': 32, 'Threads': 1} at depth 6. Verify the effective settings.
+PASS quiet mate in two | d1c1
+PASS quiet mate in two (reversed) | d8c8
+FAIL quiet mate in three | 8/8/8/8/k7/8/5Q2/2K5 w - - 0 1 | expected UCI mate 3, got PovScore(Cp(+1093), WHITE)
+FAIL quiet mate in three (reversed) | 2k5/5q2/8/K7/8/8/8/8 b - - 0 1 | expected UCI mate 3, got PovScore(Cp(+1091), BLACK)
+PASS only defence to immediate mate | g1c5
+PASS only defence to immediate mate (reversed) | g8c4
+2 failures in 6 public search cases.
+exit 1

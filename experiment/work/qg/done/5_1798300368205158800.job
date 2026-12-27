@@ -1,0 +1,1 @@
+./work/train.sh h_d768lr2 none -- --data work/data/g0 work/data/g1 --wdl 0.12 --epochs 7 --l1 768 --arch deep --lr 0.002

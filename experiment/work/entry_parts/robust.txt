@@ -1,0 +1,1 @@
+With two games per core at 5 s + 50 ms the released file lost none of 192 games on time. The build of 23:14Z, without the larger reserve, lost 7 of 312 games in that setup. A single unexpected pause of more than about 240 ms while the clock is low can still lose a game.

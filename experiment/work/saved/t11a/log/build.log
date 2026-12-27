@@ -1,0 +1,11 @@
+[1/11] Building CXX object CMakeFiles/lark_net.dir/src/net_data.cpp.obj
+[2/11] Building CXX object CMakeFiles/larkspur.dir/src/main.cpp.obj
+[3/11] Building CXX object CMakeFiles/test_net.dir/tests/test_net.cpp.obj
+[4/11] Building CXX object CMakeFiles/lark_base.dir/src/engine.cpp.obj
+[5/11] Building CXX object CMakeFiles/tests_plain.dir/tests/tests.cpp.obj
+[6/11] Building CXX object CMakeFiles/lark_avx2.dir/src/engine.cpp.obj
+[7/11] Linking CXX executable test_net.exe
+[8/11] Linking CXX executable tests_plain.exe
+[9/11] Linking CXX executable larkspur.exe
+[10/11] Building CXX object CMakeFiles/tests.dir/tests/tests.cpp.obj
+[11/11] Linking CXX executable tests.exe

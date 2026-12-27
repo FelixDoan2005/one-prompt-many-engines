@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/b_base --data work/data/u work/data/g4 --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --epochs 3 > work/nets/b_base.log 2>&1
+bash work/after.sh b_base none &

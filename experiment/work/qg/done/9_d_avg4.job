@@ -1,0 +1,1 @@
+timeout 300 ./work/venv/Scripts/python.exe tools/average.py work/nets/k3 work/nets/k2 work/nets/ft14b --valid work/data/vbest work/data/vnat --out work/nets/avg4 > work/nets/avg4.log 2>&1

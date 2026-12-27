@@ -1,0 +1,19 @@
+# Builds and caches
+build*/
+__pycache__/
+*.pyc
+*.o
+*.obj
+
+# Scratch space of the experiment (training data, temporary builds)
+/work/
+
+# Unredacted originals and all network checkpoints, kept on the author's disk only
+/local_archive/
+
+# New match games written to the repository root
+/*.pgn
+
+# Editor settings
+.vscode/
+.idea/

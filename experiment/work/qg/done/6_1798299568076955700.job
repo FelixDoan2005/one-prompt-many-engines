@@ -1,0 +1,1 @@
+./work/train.sh h_b8k none -- --data work/data/g0 work/data/g1 --wdl 0.12 --l1 512 --epochs 7 --batch 8192

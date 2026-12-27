@@ -1,0 +1,2 @@
+work/data/vbest: loss 0.002367 rank correlation 0.91082 over 53740 positions
+work/data/vnat: loss 0.002274 rank correlation 0.91589 over 109972 positions

@@ -1,0 +1,7 @@
+games 800 W/D/L 203/399/198 pairs [16 108 161 85 30] elo +2.2 [-14.4, +18.7] LOS 60.2% faults A 0 B 0 190s
+games 1600 W/D/L 423/774/403 pairs [37 206 314 186 57] elo +4.3 [-7.4, +16.1] LOS 76.5% faults A 0 B 0 383s
+FAULT navg7.exe: engine stopped responding in r1bqkb1r/pppp2pp/n3p2n/5p2/P1P5/N2PP3/1P3PPP/R1BQKBNR b KQkq - 0 5
+FAULT navg7.exe: engine stopped responding in rnbqkb1r/1ppppp1p/5np1/p7/4P3/P1N5/1PPP1PPP/R1BQKBNR w KQkq - 0 4
+FAULT navg7.exe: engine stopped responding in r1bqkb1r/ppp2ppp/5n2/3p4/5Pn1/2N1P3/PPPB2PP/R2QKBNR w KQkq - 0 7
+FAULT navg7.exe: engine stopped responding in r1bqk2r/ppppbppp/2n1pn2/8/2P5/2N1PN2/PP1P1PPP/R1BQKB1R w KQkq - 0 5
+FAULT navg7.exe: engine stopped responding in rn1qkb1r/pp3ppp/4p3/1Npn4/8/P4N2/1PPP1PPP/R1BQK2R w KQkq - 0 8

@@ -1,0 +1,1 @@
+MATCH='--nodes 10000 --pairs 600' ./work/train.sh v3a work/bin/a_sum.exe -- --data work/data/g0 work/data/g1 work/data/g2n1 work/data/g2n2 work/data/g3 work/data/g3s --valid work/data/val3 --arch deep --l1 768 --extras 1 --wdl 0.12 --lr 0.002 --epochs 5

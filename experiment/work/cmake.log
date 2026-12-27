@@ -1,0 +1,50 @@
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/msys64/ucrt64/bin/c++.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (21.1s)
+-- Generating done (0.3s)
+-- Build files have been written to: <REPO>/build
+[1/11] Building CXX object CMakeFiles/larkspur.dir/src/main.cpp.obj
+[2/11] Building CXX object CMakeFiles/lark_net.dir/src/net_data.cpp.obj
+[3/11] Building CXX object CMakeFiles/tests_plain.dir/tests/tests.cpp.obj
+<REPO>/tests/tests.cpp:279:13: warning: 'void test_limits()' defined but not used [-Wunused-function]
+  279 | static void test_limits() {
+      |             ^~~~~~~~~~~
+<REPO>/tests/tests.cpp:262:13: warning: 'void test_symmetry()' defined but not used [-Wunused-function]
+  262 | static void test_symmetry() {
+      |             ^~~~~~~~~~~~~
+<REPO>/tests/tests.cpp:237:13: warning: 'void test_table()' defined but not used [-Wunused-function]
+  237 | static void test_table() {
+      |             ^~~~~~~~~~
+<REPO>/tests/tests.cpp:204:13: warning: 'void test_see()' defined but not used [-Wunused-function]
+  204 | static void test_see() {
+      |             ^~~~~~~~
+<REPO>/tests/tests.cpp:177:13: warning: 'void test_repetition()' defined but not used [-Wunused-function]
+  177 | static void test_repetition() {
+      |             ^~~~~~~~~~~~~~~
+<REPO>/tests/tests.cpp:133:13: warning: 'void test_rules()' defined but not used [-Wunused-function]
+  133 | static void test_rules() {
+      |             ^~~~~~~~~~
+<REPO>/tests/tests.cpp:85:13: warning: 'void test_random_games(int)' defined but not used [-Wunused-function]
+   85 | static void test_random_games(int games) {
+      |             ^~~~~~~~~~~~~~~~~
+<REPO>/tests/tests.cpp:57:13: warning: 'void test_perft(bool)' defined but not used [-Wunused-function]
+   57 | static void test_perft(bool quick) {
+      |             ^~~~~~~~~~
+<REPO>/tests/tests.cpp:47:13: warning: 'void test_attacks()' defined but not used [-Wunused-function]
+   47 | static void test_attacks() {
+      |             ^~~~~~~~~~~~
+[4/11] Building CXX object CMakeFiles/test_net.dir/tests/test_net.cpp.obj
+[5/11] Linking CXX executable tests_plain.exe
+[6/11] Linking CXX executable test_net.exe
+[7/11] Building CXX object CMakeFiles/tests.dir/tests/tests.cpp.obj
+[8/11] Building CXX object CMakeFiles/lark_avx2.dir/src/engine.cpp.obj
+[9/11] Building CXX object CMakeFiles/lark_base.dir/src/engine.cpp.obj
+[10/11] Linking CXX executable tests.exe
+[11/11] Linking CXX executable larkspur.exe

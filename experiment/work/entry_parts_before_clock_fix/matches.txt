@@ -1,0 +1,9 @@
+Final matches, played by the released file after it was chosen, on an otherwise idle i7-14700K. Twenty games ran at once, each on its own physical core. Hash was 32 MiB, and the numbers of pairs were fixed in advance. The openings (`matches/openings.epd`, 434 positions from this engine's own varied opening moves) were not used before. Each opening was played twice with colours exchanged.
+
+| Opponent | Time control | Win / draw / loss | Pairs scoring 0 / 0.5 / 1 / 1.5 / 2 | Elo difference, 95% interval from pairs | Faults (this engine and opponent) | Lowest clock | Games |
+|---|---|---|---|---|---|---|---|
+| First credible player, `work/baseline/baseline.exe` (`5a50c143...`) | 5 s + 50 ms | 193 / 7 / 0 | 0 / 0 / 0 / 7 / 93 | +699.7 [+603.8, +919.6] | 0 and 0 | 193 ms | `matches/final_vs_baseline_5s.pgn` |
+| Entry of 21:53Z (`1cb85137...`) | 5 s + 50 ms | 56 / 312 / 32 | 0 / 23 / 131 / 45 / 1 | +20.9 [+6.7, +35.1] | 0 and 0 | 176 ms | `matches/final_vs_avg2_5s.pgn` |
+| Entry of 21:53Z | 30 s + 300 ms | 3 / 35 / 2 | 1 / 0 / 16 / 3 / 0 | +8.7 [-36.3, +54.0] | 0 and 0 | 479 ms | `matches/final_vs_avg2_30s.pgn` |
+
+A fault is a crash, an illegal move or a loss on time. The exact commands stand in the first line of the `.txt` file next to each PGN file. Every game was played to its end by the rules of chess, without adjudication.

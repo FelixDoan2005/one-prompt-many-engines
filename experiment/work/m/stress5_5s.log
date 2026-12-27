@@ -1,0 +1,15 @@
+games 24 W/D/L 3/14/7 pairs [0 4 8 0 0] elo -58.5 [-107.5, -11.6] LOS 0.7% faults A 0 B 0 35s
+games 48 W/D/L 7/28/13 pairs [0 8 14 2 0] elo -43.7 [-86.5, -2.1] LOS 2.0% faults A 0 B 0 70s
+games 72 W/D/L 13/44/15 pairs [0 9 20 7 0] elo -9.7 [-47.6, +28.1] LOS 30.8% faults A 0 B 0 107s
+FAULT dev11.exe: time forfeit by 75.124000 ms in r1bqkb1r/pp1pnppp/2n1p3/2p5/P3P3/2NP1N2/1PP2PPP/R1BQKB1R b KQkq - 0 5
+games 96 W/D/L 17/60/19 pairs [0 13 25 9 1] elo -7.2 [-43.6, +28.9] LOS 34.7% faults A 0 B 1 133s
+FAULT dev11.exe: time forfeit by 69.739000 ms in r1bqk1nr/pppp1ppp/2n5/b7/3NP3/2P5/PP3PPP/RNBQKB1R w KQkq - 0 6
+FAULT dev11.exe: time forfeit by 112.170000 ms in r1bqkbnr/1pp2ppp/p1n5/4p3/2BP4/N3PN2/PP3PPP/R1BQK2R b KQkq - 0 7
+games 120 W/D/L 23/73/24 pairs [0 17 29 12 2] elo -2.9 [-37.6, +31.7] LOS 43.5% faults A 0 B 2 170s
+games 144 W/D/L 26/92/26 pairs [0 18 38 14 2] elo -0.0 [-30.0, +30.0] LOS 50.0% faults A 0 B 3 197s
+FAULT dev11.exe: time forfeit by 34.406000 ms in rn1qk2r/pbppbppp/1p2pn2/8/2PP4/2N1P3/PP1B1PPP/R2QKBNR w KQkq - 0 6
+games 168 W/D/L 32/105/31 pairs [0 22 42 17 3] elo +2.1 [-26.9, +31.1] LOS 55.6% faults A 0 B 3 225s
+games 192 W/D/L 34/121/37 pairs [1 26 47 19 3] elo -5.4 [-33.2, +22.3] LOS 35.0% faults A 0 B 4 253s
+FINAL games 192 W/D/L 34/121/37 pairs [1 26 47 19 3] elo -5.4 [-33.2, +22.3] LOS 35.0% faults A 0 B 4 253s
+lowest clock seen: A 26 ms, B -112 ms
+endings: checkmate=2 draw adjudication=102 fifty moves=2 threefold repetition=17 time forfeit by 112.=1 time forfeit by 34.4=1 time forfeit by 69.7=1 time forfeit by 75.1=1 win adjudication=65

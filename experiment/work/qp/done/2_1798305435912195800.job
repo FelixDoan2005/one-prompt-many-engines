@@ -1,0 +1,1 @@
+./work/match.sh v3a work/bin/v3a.exe work/bin/a_sum.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

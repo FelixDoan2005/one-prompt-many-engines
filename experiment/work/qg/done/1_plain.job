@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/x_plain --data work/data/x_plain --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --epochs 14 > work/nets/x_plain.log 2>&1
+bash work/after.sh x_plain none &

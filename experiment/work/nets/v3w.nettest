@@ -1,0 +1,2 @@
+4096 positions: mean error 0.79 cp, worst relative error 0.094, mean |label| 177, mean |output| 166
+19100 incremental comparisons identical, 0 failures

@@ -1,0 +1,12 @@
+15:02:39 no_hind:       1 FINAL games 900 W/D/L 317/264/319 pairs [48 82 188 88 44] elo -0.8 [-18.3, +16.8] LOS 46.6% faults A 0 B 0 76s
+15:03:56 no_razor:       1 FINAL games 900 W/D/L 331/262/307 pairs [44 92 163 98 53] elo +9.3 [-8.9, +27.5] LOS 84.1% faults A 0 B 0 76s
+15:05:11 no_probcut:       1 FINAL games 900 W/D/L 288/299/313 pairs [56 104 149 91 50] elo -9.7 [-28.5, +9.2] LOS 15.7% faults A 0 B 0 75s
+15:06:23 no_sing:       1 FINAL games 900 W/D/L 287/278/335 pairs [44 126 158 78 44] elo -18.5 [-36.4, -0.8] LOS 2.0% faults A 0 B 0 72s
+15:07:37 no_corr:       1 FINAL games 900 W/D/L 263/266/371 pairs [67 113 161 79 30] elo -41.9 [-60.1, -23.9] LOS 0.0% faults A 0 B 0 75s
+15:08:52 no_swing:       1 FINAL games 900 W/D/L 342/289/269 pairs [33 80 174 107 56] elo +28.2 [+10.7, +45.9] LOS 99.9% faults A 0 B 0 74s
+15:10:09 no_nmp:       1 FINAL games 900 W/D/L 297/303/300 pairs [51 92 156 111 40] elo -1.2 [-19.2, +16.9] LOS 45.0% faults A 0 B 0 77s
+15:11:25 no_iir:       1 FINAL games 900 W/D/L 303/299/298 pairs [40 108 155 101 46] elo +1.9 [-15.9, +19.7] LOS 58.4% faults A 0 B 0 76s
+15:12:41 no_prior:       1 FINAL games 900 W/D/L 299/289/312 pairs [48 89 172 110 31] elo -5.0 [-22.2, +12.2] LOS 28.3% faults A 0 B 0 75s
+15:13:55 no_adecr:       1 FINAL games 900 W/D/L 306/282/312 pairs [41 99 172 101 37] elo -2.3 [-19.5, +14.8] LOS 39.5% faults A 0 B 0 74s
+15:15:05 no_rfp:       1 FINAL games 900 W/D/L 260/250/390 pairs [80 114 148 72 36] elo -50.5 [-69.8, -31.5] LOS 0.0% faults A 0 B 0 70s
+done

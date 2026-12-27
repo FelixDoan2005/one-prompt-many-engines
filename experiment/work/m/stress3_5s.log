@@ -1,0 +1,10 @@
+FAULT dev11.exe: time forfeit by 106.720000 ms in r1bqkbnr/ppp2pp1/2n4p/3pp3/8/2P1P3/PP1PBPPP/RNBQK1NR w KQkq - 0 5
+games 24 W/D/L 5/13/6 pairs [0 5 3 4 0] elo -14.5 [-102.0, +71.2] LOS 36.9% faults A 0 B 1 36s
+games 48 W/D/L 5/33/10 pairs [0 9 11 4 0] elo -36.3 [-87.0, +12.9] LOS 7.4% faults A 0 B 1 66s
+FAULT dev11.exe: time forfeit by 0.086000 ms in rnbqkb1r/pp1p1pp1/4pn1p/2p5/2PP4/4P3/PP1B1PPP/RN1QKBNR b KQkq - 0 5
+games 72 W/D/L 10/51/11 pairs [0 9 19 8 0] elo -4.8 [-44.0, +34.2] LOS 40.4% faults A 0 B 2 103s
+games 96 W/D/L 12/65/19 pairs [0 17 21 10 0] elo -25.4 [-62.1, +10.8] LOS 8.5% faults A 0 B 2 131s
+games 120 W/D/L 16/81/23 pairs [0 19 29 12 0] elo -20.3 [-51.8, +10.9] LOS 10.1% faults A 0 B 2 164s
+FINAL games 120 W/D/L 16/81/23 pairs [0 19 29 12 0] elo -20.3 [-51.8, +10.9] LOS 10.1% faults A 0 B 2 164s
+lowest clock seen: A 5 ms, B -106 ms
+endings: checkmate=2 draw adjudication=57 fifty moves=2 insufficient materia=1 threefold repetition=21 time forfeit by 0.08=1 time forfeit by 106.=1 win adjudication=35

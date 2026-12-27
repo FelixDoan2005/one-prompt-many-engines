@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/m_100 --data work/data/m_100 --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --epochs 4 > work/nets/m_100.log 2>&1
+PAIRS=800 bash work/after.sh m_100 work/bin/m_300.exe &

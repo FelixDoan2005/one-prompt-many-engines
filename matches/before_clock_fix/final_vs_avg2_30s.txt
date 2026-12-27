@@ -1,0 +1,5 @@
+23:25:14 ./work/bin/arena.exe match --a release/larkspur.exe --book work/book_final_nat.epd --hash 32 --concurrency 20 --cpus 0,2,4,6,8,10,12,14,16-27 --report 40 --no-adjudication --b work/saved/avg2/larkspur.exe --tc 30000+300 --pairs 20 --seed 9003 --pgn matches/final_vs_avg2_30s.pgn
+FINAL games 40 W/D/L 3/35/2 pairs [1 0 16 3 0] elo +8.7 [-36.3, +54.0] LOS 64.8% faults A 0 B 0 260s
+lowest clock seen: A 479 ms, B 478 ms
+endings: checkmate=5 fifty moves=3 insufficient materia=1 stalemate=1 threefold repetition=30
+23:29:34 end

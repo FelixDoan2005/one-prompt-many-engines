@@ -1,0 +1,1 @@
+./work/match.sh q_n1_50 work/bin/q_n1_50.exe work/bin/q_n1_25.exe --nodes 10000 --pairs 450 --concurrency 8 --cpus 0-7 --report 10000

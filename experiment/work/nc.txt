@@ -1,0 +1,4 @@
+uci
+setoption name NodeClock value 3300
+position startpos
+go wtime 1000 btime 1000 winc 10 binc 10

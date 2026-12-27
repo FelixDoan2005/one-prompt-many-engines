@@ -1,0 +1,9 @@
+ft11a + ft11c + ft11d : vbest 0.002396  vnat 0.002323
+saved s11
+ft11a : vbest 0.002413  vnat 0.002348
+ft11c : vbest 0.002374  vnat 0.002304
+ft11d : vbest 0.002411  vnat 0.002334
+ft11b : vbest 0.002365  vnat 0.002294
+ft11a + ft11d : vbest 0.002420  vnat 0.002345
+ft11a + ft11b + ft11c + ft11d : vbest 0.002376  vnat 0.002308
+ft11a + ft11c + ft11d + ft10a + ft10b + ft10s : vbest 0.002411  vnat 0.002337

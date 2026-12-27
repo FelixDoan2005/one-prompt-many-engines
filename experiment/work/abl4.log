@@ -1,0 +1,8 @@
+15:24:24 smallpc:       1 FINAL games 900 W/D/L 306/291/303 pairs [36 90 187 109 28] elo +1.2 [-15.0, +17.3] LOS 55.6% faults A 0 B 0 55s
+15:25:20 oppworse:       1 FINAL games 900 W/D/L 305/271/324 pairs [54 103 148 98 47] elo -7.3 [-26.0, +11.3] LOS 22.0% faults A 0 B 0 55s
+15:26:16 nottcut:       1 FINAL games 900 W/D/L 340/251/309 pairs [44 90 164 95 57] elo +12.0 [-6.4, +30.4] LOS 90.0% faults A 0 B 0 56s
+15:27:15 statrfp:       1 FINAL games 900 W/D/L 303/289/308 pairs [51 92 161 103 43] elo -1.9 [-20.0, +16.2] LOS 41.7% faults A 0 B 0 59s
+15:28:10 nmp_nomargin:       1 FINAL games 900 W/D/L 283/292/325 pairs [52 105 166 87 40] elo -16.2 [-34.2, +1.6] LOS 3.7% faults A 0 B 0 55s
+15:29:05 nmp_more:       1 FINAL games 900 W/D/L 293/295/312 pairs [48 105 160 92 45] elo -7.3 [-25.4, +10.7] LOS 21.3% faults A 0 B 0 55s
+15:30:04 rfp_noimp_tt:       1 FINAL games 900 W/D/L 314/278/308 pairs [51 87 169 91 52] elo +2.3 [-16.1, +20.7] LOS 59.8% faults A 0 B 0 59s
+done

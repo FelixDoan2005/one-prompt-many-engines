@@ -1,0 +1,1 @@
+MATCH='--nodes 10000 --pairs 600' ./work/train.sh v3w work/bin/v3a.exe -- --data work/data/u work/data/g4 --valid work/data/vdeep --arch deep --l1 768 --extras 2 --wdl 0.12 --lr 0.002 --epochs 7

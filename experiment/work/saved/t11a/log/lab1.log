@@ -1,0 +1,12 @@
+Testing work/cand/build/larkspur.exe  Larkspur 1.0  requested {'Threads': 1, 'Hash': 32}
+PASS perft 1 through depth 5
+PASS perft 2 through depth 4
+PASS perft 3 through depth 5
+PASS perft 4 through depth 4
+PASS special positions, legal bestmoves and mirrored tests
+PASS 500 random positions via history and FEN, seed 4049
+  go nodes 2000 returned in 0.0 ms
+  go movetime 100 returned in 94.0 ms
+  go wtime 500 btime 500 winc 0 binc 0 movestogo 20 returned in 15.0 ms
+PASS UCI readiness, interruption and basic search smoke tests. Check timing separately.
+exit 0

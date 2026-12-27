@@ -1,0 +1,1 @@
+708,847 nodes. With `LARK_CPU=0`, which forces the portable copy, it is 704,301, because the last floating-point layer rounds differently (1 of 4,000 test evaluations differed, by 0.01 pawn)

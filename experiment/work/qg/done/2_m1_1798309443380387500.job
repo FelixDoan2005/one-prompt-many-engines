@@ -1,0 +1,4 @@
+./work/mk_m.sh > work/mk_m.log 2>&1
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/m_300 --data work/data/m_300 --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --epochs 4 > work/nets/m_300.log 2>&1
+bash work/after.sh m_300 none &
+(./work/build_net.sh m_300 m_300 > work/nets/m_300.build 2>&1 &)

@@ -1,0 +1,1 @@
+./work/train.sh v2a work/bin/w12s2.exe -- --data work/data/g0 work/data/g1 work/data/g2n1 work/data/g2n2 --arch deep --l1 768 --epochs 8 --wdl 0.12 --lr 0.002

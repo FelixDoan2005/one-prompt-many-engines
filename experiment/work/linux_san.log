@@ -1,0 +1,23 @@
+gcc build 0
+clang build 0
+san build 0
+bench depth 11: 401215 nodes 587882 nps 0.682 s
+bench depth 11: 401215 nodes 560897 nps 0.715 s
+23        1449  d1c2       73
+24         976  a4a3      269
+bench depth 7: 39928 nodes 40962 nps 0.975 s
+19100 incremental comparisons identical, 0 failures
+PASS attacks        0.05 s
+PASS perft          0.06 s
+PASS random games   1.15 s
+PASS rules          0.00 s
+PASS repetition     0.00 s
+PASS exchange       0.00 s
+PASS hash table     0.00 s
+PASS symmetry       0.89 s
+FAIL line 296: p.is_legal(r.best) && used <= ms + 5  movetime 1 took 7.8
+FAIL line 296: p.is_legal(r.best) && used <= ms + 5  movetime 20 took 27.8
+FAIL limits         2.12 s
+PASS corner draws   0.01 s
+PASS basic mates    6.56 s
+18479581 checks, 2 failures

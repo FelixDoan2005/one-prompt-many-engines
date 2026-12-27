@@ -1,0 +1,26 @@
+deep l1=512 kb=1 ob=8: 31.3M training positions, 400k validation, 15304 steps
+step 637 4% lr 1.99e-03 train 0.015093 valid 0.003680 0.75M/s 14s
+step 1274 8% lr 1.97e-03 train 0.003154 valid 0.003286 0.82M/s 25s
+step 1911 12% lr 1.92e-03 train 0.002861 valid 0.003256 0.90M/s 35s
+step 2548 17% lr 1.87e-03 train 0.002680 valid 0.003187 0.95M/s 44s
+step 3185 21% lr 1.79e-03 train 0.002704 valid 0.003081 0.98M/s 53s
+step 3822 25% lr 1.71e-03 train 0.002623 valid 0.003051 1.00M/s 63s
+step 4459 29% lr 1.61e-03 train 0.002496 valid 0.003056 1.01M/s 72s
+step 5096 33% lr 1.50e-03 train 0.002493 valid 0.003077 1.01M/s 82s
+step 5733 37% lr 1.39e-03 train 0.002510 valid 0.003017 1.02M/s 92s
+step 6370 42% lr 1.26e-03 train 0.002383 valid 0.003022 1.03M/s 101s
+step 7007 46% lr 1.13e-03 train 0.002399 valid 0.002996 1.03M/s 112s
+step 7644 50% lr 1.00e-03 train 0.002395 valid 0.002959 1.02M/s 122s
+step 8281 54% lr 8.74e-04 train 0.002279 valid 0.002946 1.03M/s 131s
+step 8918 58% lr 7.46e-04 train 0.002322 valid 0.002930 1.04M/s 141s
+step 9555 62% lr 6.23e-04 train 0.002299 valid 0.002922 1.04M/s 150s
+step 10192 67% lr 5.06e-04 train 0.002207 valid 0.002928 1.05M/s 159s
+step 10829 71% lr 3.97e-04 train 0.002250 valid 0.002902 1.05M/s 169s
+step 11466 75% lr 2.99e-04 train 0.002239 valid 0.002896 1.05M/s 178s
+step 12103 79% lr 2.13e-04 train 0.002168 valid 0.002887 1.06M/s 188s
+step 12740 83% lr 1.40e-04 train 0.002163 valid 0.002880 1.06M/s 198s
+step 13377 87% lr 8.21e-05 train 0.002197 valid 0.002871 1.05M/s 208s
+step 14014 92% lr 3.98e-05 train 0.002141 valid 0.002865 1.05M/s 218s
+step 14651 96% lr 1.40e-05 train 0.002138 valid 0.002864 1.05M/s 228s
+step 15288 100% lr 5.01e-06 train 0.002146 valid 0.002863 1.05M/s 238s
+final valid 0.002862 after 239s, 251M samples

@@ -1,0 +1,28 @@
+{
+ "data": [
+  "work/pilot"
+ ],
+ "out": "work/nets/pilotd",
+ "arch": "deep",
+ "l1": 768,
+ "l2": 16,
+ "l3": 32,
+ "kb": 4,
+ "ob": 8,
+ "epochs": 8.0,
+ "minutes": 0,
+ "batch": 16384,
+ "lr": 0.001,
+ "final_lr": 5e-06,
+ "wdl": 0.3,
+ "wdl_end": null,
+ "power": 2.5,
+ "decay": 0.01,
+ "limit": 0,
+ "seed": 1,
+ "resume": "",
+ "max_hours": 3,
+ "positions": 1097728,
+ "valid": 0.006115070544183254,
+ "seconds": 28.807820796966553
+}

@@ -1,0 +1,1 @@
+./work/train.sh z_s512k4 work/bin/y_w12.exe -- --data work/data/g0 work/data/g1 --epochs 7 --l1 512 --kb 4 --wdl 0.12

@@ -1,0 +1,22 @@
+games 400 W/D/L 80/250/70 pairs [4 44 100 42 10] elo +8.7 [-11.6, +29.0] LOS 80.0% faults A 0 B 0 54s
+games 800 W/D/L 155/500/145 pairs [9 95 188 93 15] elo +4.3 [-10.0, +18.7] LOS 72.4% faults A 0 B 0 105s
+games 1200 W/D/L 218/771/211 pairs [14 136 296 137 17] elo +2.0 [-9.3, +13.3] LOS 63.7% faults A 0 B 0 155s
+games 1600 W/D/L 303/1012/285 pairs [17 186 384 188 25] elo +3.9 [-6.0, +13.8] LOS 78.0% faults A 0 B 0 205s
+FAULT t12.exe: engine stopped responding in r1bqkb1r/pppp1pp1/2n2n1p/4p3/8/P2PP2P/1PP2PP1/RNBQKBNR w KQkq - 0 5
+FAULT t12.exe: engine stopped responding in r1bqkbnr/ppp2ppp/2n1p3/3p4/4P3/5N1P/PPPP1PP1/RNBQKB1R w KQkq - 0 4
+FAULT t12.exe: engine stopped responding in rnbqkb1r/pp1p1pp1/4pn2/2p4p/2P5/P4NP1/1P1PPP1P/RNBQKB1R w KQkq - 0 5
+FAULT t12.exe: engine stopped responding in r1bqkbnr/1ppp1ppp/2n5/p3p3/2PP4/P3P3/1P3PPP/RNBQKBNR b KQkq - 0 4
+FAULT t12.exe: engine stopped responding in rn1qkbnr/pb2pp1p/2p3p1/1p1p4/3P2P1/PP3N2/1BP1PP1P/RN1QKB1R b KQkq - 0 6
+FAULT t12.exe: engine stopped responding in r1bqk2r/pp1pbppp/2n2n2/2p1p3/P1P1P3/2N2N2/1P1P1PPP/R1BQKB1R w KQkq - 0 6
+FAULT t12.exe: engine stopped responding in r1b1kbnr/ppp2ppp/2n5/3qp3/8/4PN2/PP1P1PPP/RNBQKB1R w KQkq - 0 5
+FAULT t12.exe: engine stopped responding in rnb1kb1r/ppq1ppp1/2p2n2/3p2Np/3P3P/8/PPPNPPP1/R1BQKB1R w KQkq - 0 6
+FAULT t12.exe: engine stopped responding in r1bqkb1r/pp1npppp/2p2n2/3p4/3P4/1PN1PN2/P1P2PPP/R1BQKB1R b KQkq - 0 5
+FAULT t12.exe: engine stopped responding in rnbqkb1r/pp1p1p1p/5np1/2p5/2P5/P1Np4/1P2PPPP/R1BQKBNR w KQkq - 0 7
+FAULT t12.exe: engine stopped responding in rn1qkb1r/ppp2ppp/2b1pn2/3p4/2PP4/1Q6/PP2PPPP/RNB1KBNR w KQkq - 0 6
+FAULT t12.exe: engine stopped responding in rnbqk2r/pp1p1pbp/4pnp1/2p5/2P5/P1N2NP1/1P1PPP1P/R1BQKB1R w KQkq - 0 6
+FAULT t12.exe: engine stopped responding in rnbqk2r/p2p1pbp/1p2pnp1/2p5/2P1P2P/P1N5/1P1P1PP1/R1BQKBNR w KQkq - 0 7
+FAULT t12.exe: engine stopped responding in r2qkb1r/1pp1pp1p/p1n2np1/3p4/3P2bP/1NP2NP1/PP2PP2/R1BQKB1R b KQkq - 0 7
+FAULT t12.exe: engine stopped responding in rnbqkb1r/pp2pp2/2p2n1p/6p1/2PP4/P4N2/4PPPP/RNBQKB1R w KQkq - 0 7
+FAULT t12.exe: engine stopped responding in rnb1kb1r/pp3ppp/3ppn2/q1p5/2P5/PP1PP2P/3B1PP1/RN1QKBNR b KQkq - 0 7
+FAULT t12.exe: engine stopped responding in r1bqkb1r/1p1p1ppp/p1n1pn2/2p1P3/5P2/2N2NP1/PPPP3P/R1BQKB1R b KQkq - 0 6
+FAULT t12.exe: engine stopped responding in rnb1kb1r/ppqppppp/5n2/2p5/3P4/2NBPN2/PPP2PPP/R1BQK2R b KQkq - 0 5

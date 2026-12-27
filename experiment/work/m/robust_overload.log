@@ -1,0 +1,8 @@
+FAULT larkspur.exe: time forfeit by 7.112000 ms in rnb1kbnr/pp1p1ppp/4p3/2q5/4P3/2N5/PPPB1PPP/R2QKBNR w KQkq - 0 6
+FAULT larkspur.exe: time forfeit by 90.726000 ms in rnbqkb1r/1p1ppppp/2p2n2/p7/2P5/P4N2/1P1PPPPP/RNBQKB1R w KQkq - 0 4
+FAULT larkspur.exe: time forfeit by 61.310000 ms in rnbqkbnr/1p3ppp/3pp3/p1p5/2P5/1PN1P1P1/P2P1P1P/R1BQKBNR b KQkq - 0 5
+FAULT larkspur.exe: time forfeit by 61.143000 ms in rn2kb1r/pp1bqppp/2pp1n2/4p3/4P3/3PBN2/PPP1BPPP/RN1QK2R w KQkq - 0 7
+FAULT larkspur.exe: time forfeit by 40.310000 ms in rn1qk2r/1bp1bppp/pp1ppn2/8/3PP3/P1NBB3/1PP1NPPP/R2QK2R w KQkq - 0 8
+FINAL games 120 W/D/L 17/85/18 pairs [1 11 37 10 1] elo -2.9 [-33.6, +27.7] LOS 42.6% faults A 2 B 3 101s
+lowest clock seen: A -90 ms, B -61 ms
+endings: checkmate=30 fifty moves=4 insufficient materia=9 threefold repetition=72 time forfeit by 40.3=1 time forfeit by 61.1=1 time forfeit by 61.3=1 time forfeit by 7.11=1 time forfeit by 90.7=1

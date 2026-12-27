@@ -1,0 +1,4 @@
+games 400 W/D/L 77/255/68 pairs [5 37 110 40 8] elo +7.8 [-11.5, +27.2] LOS 78.6% faults A 0 B 0 120s
+games 800 W/D/L 153/513/134 pairs [9 78 212 87 14] elo +8.3 [-5.4, +21.9] LOS 88.2% faults A 0 B 0 236s
+FAULT t8b.exe: engine stopped responding in rnbqk1nr/1pppbppp/8/p3p3/4P3/7P/PPPPBPP1/RNBQK1NR w KQkq - 0 4
+FAULT t8b.exe: engine stopped responding in rnbqkb1r/1pp1pppp/pn1p4/4P3/2PP

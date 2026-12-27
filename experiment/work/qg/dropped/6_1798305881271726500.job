@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe work/train_new3.py --out work/nets/e_half --data work/data/g0 work/data/g1 work/data/g2n1 work/data/g2n2 work/data/g3 work/data/g3s --valid work/data/val3 --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --epochs 4 --limit 69000000 > work/nets/e_half.log 2>&1
+bash work/after.sh e_half work/bin/e_wide.exe &

@@ -1,0 +1,33 @@
+bench depth 12: 2235282 nodes 923017 nps 2.422 s
+11699 samples
+by innermost function
+  7.9% int lark::Searcher::search<
+  5.4% lark::TranspositionTable::probe
+  5.2% lark::nnue::Evaluator::output
+  5.0% ??
+  4.8% lark::MovePicker::score_quiets
+  4.6% _mm256_madd_epi16
+  4.0% _mm256_sub_epi16
+  3.9% _mm256_add_epi32
+  3.9% lark::Searcher::make
+  3.5% lark::nnue::count_attacks
+  3.4% lark::Searcher::correction
+  2.4% _mm256_maddubs_epi16
+  2.0% lark::Position::see_ge
+  1.9% lark::MovePicker::next
+  1.9% lark::MovePicker::take_best
+  1.8% _mm256_store_si256
+  1.7% lark::Position::make
+  1.6% _mm256_fmadd_ps
+  1.4% lark::AttackMaps::find
+  1.3% void lark::gravity<16384>
+  1.2% lark::Position::attackers_to
+  1.0% _mm256_add_epi16
+  1.0% int lark::Searcher::qsearch<
+  1.0% lark::Position::key_after
+  0.9% void lark::generate<1>
+  0.9% lark::bit
+  0.9% lark::rook_attacks
+  0.8% lark::Position::pieces
+by line
+  5.0% ??:0  |    4.9% tt.h:116  |    4.6% avx2intrin.h:343  |    4.0% avx2intrin.h:810  |    3.9% avx2intrin.h:121  |    2.8% search.h:373  |    2.4% avx2intrin.h:335  |    1.9% movepick.h:75  |    1.8% avxintrin.h:923  |    1.6% fmaintrin.h:65  |    1.3% search.h:622  |    1.3% history.h:17  |    1.2% movepick.h:33  |    1.1% nnue.h:395  |    1.1% nnue.h:377  |    1.1% position.h:120  |    1.0% avx2intrin.h:114  |    0.9% search.h:407  |    0.9% common.h:59  |    0.9% movepick.h:76  |    0.9% position.h:193  |    0.9% position.h:79  |    0.9% bitboard.h:132  |    0.8% nnue.h:101  |    0.8% attacks.h:24  |    0.8% search.h:406  |    0.7% bitboard.h:73  |    0.7% position.h:210  |    0.7% search.h:410  |    0.7% bitboard.h:133  |    0.7% common.h:91  |    0.6% nnue.h:393  |    0.6% movepick.h:96  |    0.6% bit:309  |    0.6% movepick.h:32  |    0.6% nnue.h:430  |    0.5% nnue.h:390  |    0.5% position.h:555  |    0.5% stl_algobase.h:238  |    0.5% search.h:408  |    0.5% position.h:140  |    0.5% movepick.h:78  |    0.5% move.h:222  |    0.5% movepick.h:104  |    0.4% movegen.h:22  |  

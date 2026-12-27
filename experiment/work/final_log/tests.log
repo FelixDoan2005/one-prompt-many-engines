@@ -1,0 +1,13 @@
+PASS attacks        0.01 s
+PASS perft          0.05 s
+PASS random games   0.22 s
+PASS rules          0.00 s
+PASS repetition     0.00 s
+PASS exchange       0.00 s
+PASS hash table     0.00 s
+PASS symmetry       0.04 s
+PASS limits         0.19 s
+PASS corner draws   0.00 s
+PASS basic mates    0.25 s
+106086106 checks, 0 failures
+exit 0

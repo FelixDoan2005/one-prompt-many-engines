@@ -1,0 +1,1 @@
+./work/match.sh ft10a_vs_ft9a work/bin/ft10a.exe work/bin/ft9a.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 8-15 --report 10000

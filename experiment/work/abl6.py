@@ -1,0 +1,17 @@
+S, H, M, P, R, T = "search.h", "history.h", "movepick.h", "position.h", "params.h", "tt.h"
+VARIANTS = {
+ "b6": [],
+ "ttfree8": [(R, "X(tt_free_depth, 5,", "X(tt_free_depth, 8,")],
+ "ttlowdeeper": [(S, "tte.score != SCORE_NONE && tte.depth >= depth &&\n            (tte.bound", "tte.score != SCORE_NONE && tte.depth >= depth + (tte.score >= beta ? 0 : 1) &&\n            (tte.bound")],
+ "qstt_node": [(S, "        if (!PV_NODE && tte.score != SCORE_NONE && (tte.bound & (tte.score >= beta ? BOUND_LOWER : BOUND_UPPER)) &&\n            pos.rule50 < 90)\n            return tte.score;", "        if (!PV_NODE && tte.score != SCORE_NONE && (tte.bound & (tte.score >= beta ? BOUND_LOWER : BOUND_UPPER)) &&\n            pos.rule50 < 90) {\n            if (tte.score >= beta && !is_mate(tte.score) && !is_mate(beta)) return (tte.score + beta) / 2;\n            return tte.score;\n        }")],
+ "ttblend": [(S, "            return tte.score;\n        }\n\n        // ---- static evaluation ----", "            return tte.score >= beta && !is_mate(tte.score) && !is_mate(beta) ? (tte.score * 3 + beta) / 4 : tte.score;\n        }\n\n        // ---- static evaluation ----")],
+ "ttmalus": [(S, "                update_quiet(pos, ss, tte.move, history_bonus(depth) / 2);\n", "                update_quiet(pos, ss, tte.move, history_bonus(depth) / 2);\n            if (tte.score >= beta && ply && (ss - 1)->move && !(ss - 1)->move.is_noisy() && (ss - 1)->move_count < 4)\n                update_continuations(ss - 1, (ss - 1)->piece_to >> 6, (ss - 1)->move.to(), -history_malus(depth));\n")],
+ "contmalus": [(S, "        // ---- learning ----\n        if (best_move) {", "        // ---- learning ----\n        if (best_move && !ROOT_NODE && best >= beta && (ss - 1)->move && !(ss - 1)->move.is_noisy() && (ss - 1)->move_count == 1)\n            update_continuations(ss - 1, (ss - 1)->piece_to >> 6, (ss - 1)->move.to(), -history_malus(depth) / 2);\n        if (best_move) {")],
+ "cap2": [(S, "                gravity(hist->capture_entry(pos, best_move), bonus);\n            }", "                gravity(hist->capture_entry(pos, best_move), bonus);\n                for (int i = 0; i < quiet_count && i < 8; ++i) update_quiet(pos, ss, quiets[i], -malus / 4);\n            }")],
+ "movecnt_bonus": [(S, "            const int bonus = history_bonus(depth);\n            const Move prior", "            const int bonus = history_bonus(depth) * ((ss - 1)->move_count > 6 ? 5 : 3) / 4;\n            const Move prior")],
+ "iirall": [(S, "if (selective && !excluded && !tte.move && depth >= 4 && (PV_NODE || cut_node)) --depth;", "if (selective && !excluded && !tte.move && depth >= 5) --depth;")],
+ "iirtt": [(S, "if (selective && !excluded && !tte.move && depth >= 4 && (PV_NODE || cut_node)) --depth;", "if (selective && !excluded && (!tte.move || tte.depth + 4 < depth) && depth >= 4 && (PV_NODE || cut_node)) --depth;")],
+ "rfptt": [(S, "return beta + (eval - beta) / 3;", "return (eval + beta) / 2;")],
+ "futbest": [(S, "                        skip_quiets = true;\n                        continue;\n                    }\n                    if (depth < 7", "                        skip_quiets = true;\n                        const int f = ss->static_eval + param::fut_base + param::fut_mult * lmr_depth;\n                        if (best < f && !is_mate(best)) best = f;\n                        continue;\n                    }\n                    if (depth < 7")],
+ "asp10": [(R, "X(asp_delta, 13,", "X(asp_delta, 9,")],
+}

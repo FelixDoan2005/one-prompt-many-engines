@@ -1,0 +1,1 @@
+./work/match.sh deeper2 work/bin/var_deeper2.exe work/bin/var_b8.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

@@ -1,0 +1,3 @@
+FINAL games 32 W/D/L 9/14/9 pairs [0 1 14 1 0] elo -0.0 [-30.2, +30.2] LOS 50.0% faults A 0 B 0 66s
+lowest clock seen: A 178 ms, B 178 ms
+endings: checkmate=18 fifty moves=1 insufficient materia=1 threefold repetition=12

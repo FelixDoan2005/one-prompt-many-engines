@@ -1,0 +1,7 @@
+23:39:14 ./work/bin/arena.exe match --a release/larkspur.exe --book matches/openings.epd --hash 32 --concurrency 20 --cpus 0,2,4,6,8,10,12,14,16-27 --report 40 --no-adjudication --b work/baseline/baseline.exe --tc 5000+50 --pairs 100 --seed 9201 --pgn matches/final_vs_baseline_5s.pgn
+games 80 W/D/L 77/3/0 pairs [0 0 0 3 37] elo +687.5 [+555.9, +2400.0] LOS 100.0% faults A 0 B 0 60s
+games 160 W/D/L 153/6/1 pairs [0 0 1 6 73] elo +636.4 [+536.6, +875.8] LOS 100.0% faults A 0 B 0 112s
+FINAL games 200 W/D/L 192/7/1 pairs [0 0 1 7 92] elo +655.2 [+560.7, +864.3] LOS 100.0% faults A 0 B 0 143s
+lowest clock seen: A 179 ms, B 86 ms
+endings: checkmate=193 insufficient materia=1 threefold repetition=6
+23:41:37 end

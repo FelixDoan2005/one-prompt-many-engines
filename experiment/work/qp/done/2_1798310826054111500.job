@@ -1,0 +1,1 @@
+./work/match.sh m_100_vs_m_300 work/bin/m_100.exe work/bin/m_300.exe --nodes 10000 --pairs 800 --concurrency 8 --cpus 0-7 --report 10000

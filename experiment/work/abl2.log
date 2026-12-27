@@ -1,0 +1,10 @@
+15:19:53 cuckoo:       1 FINAL games 900 W/D/L 324/275/301 pairs [39 87 183 94 47] elo +8.9 [-8.4, +26.2] LOS 84.3% faults A 0 B 0 121s
+15:21:07 lowply:       1 FINAL games 900 W/D/L 320/294/286 pairs [42 86 169 102 51] elo +13.1 [-4.7, +31.1] LOS 92.5% faults A 0 B 0 74s
+15:23:24 mat:       1 FINAL games 900 W/D/L 319/291/290 pairs [41 89 174 92 54] elo +11.2 [-6.7, +29.2] LOS 89.0% faults A 0 B 0 137s
+15:24:14 qsnofut:       1 FINAL games 900 W/D/L 283/291/326 pairs [51 107 164 90 38] elo -16.6 [-34.4, +1.1] LOS 3.3% faults A 0 B 0 50s
+15:25:01 ttcutdepth:       1 FINAL games 900 W/D/L 287/288/325 pairs [47 103 178 85 37] elo -14.7 [-32.0, +2.6] LOS 4.8% faults A 0 B 0 47s
+15:25:55 adecr2:       1 FINAL games 900 W/D/L 301/262/337 pairs [59 89 165 103 34] elo -13.9 [-31.9, +4.0] LOS 6.4% faults A 0 B 0 54s
+15:26:48 nmpany:       1 FINAL games 900 W/D/L 313/294/293 pairs [33 101 169 107 40] elo +7.7 [-9.2, +24.7] LOS 81.5% faults A 0 B 0 53s
+15:28:11 iir2:       1 FINAL games 900 W/D/L 297/259/344 pairs [56 97 174 84 39] elo -18.2 [-36.1, -0.3] LOS 2.3% faults A 0 B 0 83s
+15:29:32 nokiller:       1 FINAL games 900 W/D/L 302/283/315 pairs [49 101 157 100 43] elo -5.0 [-23.1, +13.0] LOS 29.3% faults A 0 B 0 81s
+done

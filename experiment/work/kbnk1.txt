@@ -1,0 +1,5 @@
+bk_corner=100 bk_drive=16 bk_near=30 bk_knight=30 wins 56 of 120 mean moves 40.1
+bk_corner=100 bk_drive=16 bk_near=30 bk_knight=50 wins 52 of 120 mean moves 41.2
+bk_corner=60 bk_drive=16 bk_near=30 bk_knight=30 wins 54 of 120 mean moves 42.0
+bk_corner=100 bk_drive=16 bk_near=60 bk_knight=30 wins 56 of 120 mean moves 41.0
+bk_corner=100 bk_drive=0 bk_near=60 bk_knight=60 wins 34 of 120 mean moves 43.8

@@ -1,0 +1,38 @@
+PASS identification
+PASS configurable move overhead
+PASS hash sizes 1, 32 and 128
+PASS isready while searching  slowest 0.1 ms
+PASS stop latency  0.1 ms
+PASS exactly one bestmove
+PASS solved infinite search waits for stop
+PASS 200 rapid go/stop cycles  slowest 0.5 ms
+PASS go nodes 1  reported 1
+PASS go nodes 500  reported 500
+PASS go nodes 20000  reported 20000
+PASS go nodes 300000  reported 300000
+PASS go movetime 1  wall 1.5 ms, reported 1 ms
+PASS go movetime 10  wall 8.3 ms, reported 8 ms
+PASS go movetime 50  wall 43.5 ms, reported 43 ms
+PASS go movetime 250  wall 235.5 ms, reported 235 ms
+PASS clock 5000+50  slowest reply 251.7 ms
+PASS clock 300+50  slowest reply 52.1 ms
+PASS clock 60+50  slowest reply 7.8 ms
+PASS clock 20+0  slowest reply 0.1 ms
+PASS clock 5+0  slowest reply 0.1 ms
+PASS clock 1+0  slowest reply 0.1 ms
+PASS clock 15+50  slowest reply 0.7 ms
+PASS movestogo 1  122.4 ms
+PASS movestogo 2  66.1 ms
+PASS movestogo 40  7.8 ms
+PASS go depth and info format
+PASS pv starts with bestmove
+PASS searchmoves  bestmove a2a3
+PASS stalemated root
+PASS checkmated root
+PASS mate on the hundredth halfmove  bestmove g6g7
+PASS history does not hide a winning score  bestmove e2e8
+PASS malformed input is survived
+PASS quit during a search
+PASS end of input after a finite search
+0 failures
+exit 0

@@ -1,0 +1,4 @@
+#define LARK_NET_L1 512
+#define LARK_NET_KB 1
+#define LARK_NET_OB 8
+#define LARK_NET_LAYOUT {0}

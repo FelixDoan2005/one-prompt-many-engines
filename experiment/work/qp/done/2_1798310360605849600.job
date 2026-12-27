@@ -1,0 +1,1 @@
+./work/match.sh v4_vs_v3w2 work/bin/v4.exe work/bin/v3w2.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

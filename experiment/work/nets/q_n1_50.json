@@ -1,0 +1,33 @@
+{
+ "data": [
+  "work/data/g2n1"
+ ],
+ "out": "work/nets/q_n1_50",
+ "arch": "deep",
+ "l1": 768,
+ "l2": 16,
+ "l3": 32,
+ "kb": 1,
+ "ob": 8,
+ "epochs": 12.0,
+ "minutes": 0,
+ "batch": 16384,
+ "lr": 0.002,
+ "final_lr": 5e-06,
+ "wdl": 0.12,
+ "wdl_end": null,
+ "wdl_few": null,
+ "ahead": 0,
+ "keep": 0.95,
+ "scale": 200,
+ "power": 2.5,
+ "decay": 0.01,
+ "limit": 5000000,
+ "seed": 1,
+ "resume": "",
+ "valid": 0.003203256754204631,
+ "max_hours": 3,
+ "full": false,
+ "positions": 4997120,
+ "seconds": 116.66029977798462
+}

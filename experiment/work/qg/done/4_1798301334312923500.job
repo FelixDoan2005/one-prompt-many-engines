@@ -1,0 +1,1 @@
+./work/train.sh q_n2_50 work/bin/q_n1_50.exe -- --data work/data/g2n2 --limit 5000000 --epochs 12 --arch deep --l1 768 --wdl 0.12 --lr 0.002

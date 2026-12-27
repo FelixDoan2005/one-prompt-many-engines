@@ -1,0 +1,1 @@
+./work/match.sh v3w work/bin/v3w.exe work/bin/v3a.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

@@ -1,0 +1,1 @@
+./work/train.sh a_d512 work/bin/v2a.exe -- --data work/data/g0 work/data/g1 work/data/g2n1 work/data/g2n2 --arch deep --wdl 0.12 --lr 0.002 --epochs 8 --l1 512

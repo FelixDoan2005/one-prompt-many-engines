@@ -1,0 +1,1 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --data work/data/g7 work/data/g8 work/data/g9 --arch deep --wdl 0.12 --l1 768 --extras 2 --l3 64 --valid work/data/vbest --sparse 0.004 --samples 150 --power 2.0 --lr 0.0003 --out work/nets/ft20b --resume work/nets/avg5.pt --seed 52 > work/nets/ft20b.log 2>&1

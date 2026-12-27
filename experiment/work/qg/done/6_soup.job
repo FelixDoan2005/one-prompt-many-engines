@@ -1,0 +1,1 @@
+timeout 600 ./work/venv/Scripts/python.exe work/soup.py --save s11 ft11a ft11c ft11d > work/nets/s11.log 2>&1; timeout 600 ./work/venv/Scripts/python.exe work/soup.py ft11a , ft11c , ft11d , ft11b , ft11a ft11d , ft11a ft11b ft11c ft11d , ft11a ft11c ft11d ft10a ft10b ft10s >> work/nets/s11.log 2>&1

@@ -1,0 +1,2 @@
+timeout 3000 ./work/venv/Scripts/python.exe tools/train.py --out work/nets/ft15c --data work/data/g7 work/data/g8 work/data/g9 --valid work/data/vdeep --arch deep --wdl 0.12 --lr 0.002 --l1 768 --extras 2 --l3 64 --valid work/data/vbest --sparse 0.005 --samples 150 --lr 0.0004 --resume work/nets/k1.pt --power 1.3 --seed 14 > work/nets/ft15c.log 2>&1
+bash work/after.sh ft15c none &

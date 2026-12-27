@@ -1,0 +1,19 @@
+All on `release/larkspur.exe`, with the same hash before and after:
+
+| Check | Result |
+|---|---|
+| `python engine_lab.py check release/larkspur.exe --deep --positions 500`, seeds 4049 and 17011 | PASS, both seeds |
+| `python search_checks.py release/larkspur.exe` | 6 of 6 |
+| `python tests/uci_checks.py release/larkspur.exe` | 0 failures |
+| `python engine_lab.py match release/larkspur.exe work/baseline/baseline.exe --pairs 6 --base-ms 2000 --inc-ms 20 --out matches/smoke-01.pgn` | 11 wins, 1 loss, no faults |
+| Start from an empty unrelated folder without a user environment | Works, leaves no files |
+
+The test programs of the same clean build:
+
+| Program | Result |
+|---|---|
+| `tests` (attacks, perft, 60 random games, repetition, exchanges, hash table, limits, drawn rook-pawn endings, basic mates) | 106,086,106 checks, 0 failures |
+| `tests_plain` (search without selectivity against brute-force minimax) | 144 checks, 0 failures |
+| `test_net` (incremental network against full refresh) | 19,100 comparisons, 0 failures |
+
+On Linux (WSL), GCC and Clang builds of the same source give the same benchmark signature. An AddressSanitizer and UndefinedBehaviorSanitizer build ran the benchmark, `tests quick` and `test_net` without a report.

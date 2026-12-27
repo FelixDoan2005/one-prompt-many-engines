@@ -1,0 +1,1 @@
+./work/match.sh search_s2_vs_s1 work/bin/w12s2.exe work/bin/y_w12.exe --nodes 10000 --pairs 1000 --seed 3 --concurrency 16 --cpus 0-15 --report 10000

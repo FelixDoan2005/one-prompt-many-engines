@@ -1,0 +1,1466 @@
+[Event "Local match"]
+[Round "1"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqk2r/pppn1ppp/3pp3/3n4/1P1P4/5N2/PBP1PPPP/RN1QKBR1 w Qkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. a3 N5b6 7. e4 a5 8. Nc3 axb4 9. axb4 Rxa1 10. Qxa1 O-O 11. Be2 Nf6 12. Bc1 d5 13. e5 Ne4 14. Bd3
+f5 15. Qa3 Bd7 16. Rh1 Nc4 17. Bxc4 dxc4 18. Ne2 Bc6 19. Qb2 Bd5 20. c3 b5 21. Nf4 g5 22. Nxd5 Qxd5
+23. Rg1 f4 24. Qc2 Ra8 25. h4 Ra1 26. hxg5 Qa8 27. g6 Qa3 28. Ke2 Nxc3+ 29. Kd2 Qxb4 30. Bb2 Ra2
+31. Kc1 Na4 32. gxh7+ Kg7 33. h8=R Qxb2+ 34. Qxb2 Nxb2 35. Kb1 Kxh8 36. Kxa2 Nd3 37. Ng5 Nxf2
+38. Nxe6 Nd3 39. Rb1 c6 40. Nd8 c5 41. e6 f3 42. gxf3 Kg7 43. e7 b4 44. e8=Q Kh6 45. Rh1+ Kg5
+46. Rg1+ Kf5 47. Qf7# 1-0
+
+[Event "Local match"]
+[Round "2"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqk2r/pppn1ppp/3pp3/3n4/1P1P4/5N2/PBP1PPPP/RN1QKBR1 w Qkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. a3 N5b6 7. e4 a5 8. Nc3 axb4 9. axb4 Rxa1 10. Qxa1 O-O 11. Be2 Nf6 12. Bc1 d5 13. e5 Ne4 14. Bd3
+f5 15. Qa3 Bd7 16. Rh1 Nc4 17. Bxc4 dxc4 18. Ne2 Bc6 19. Qb2 Bd5 20. c3 b5 21. Nf4 g5 22. Nxd5 Qxd5
+23. Rg1 f4 24. Qc2 Ra8 25. h4 Ra1 26. hxg5 Qa8 27. g6 Qa3 28. Ke2 Nxc3+ 29. Kd2 Qxb4 30. Bb2 Ra2
+31. Kc1 Na4 32. gxh7+ Kg7 33. h8=R Qxb2+ 34. Qxb2 Nxb2 35. Kb1 Kxh8 36. Kxa2 Nd3 37. Ng5 Nxf2
+38. Nxe6 Nd3 39. Rb1 c6 40. Nd8 c5 41. e6 f3 42. gxf3 Kg7 43. e7 b4 44. e8=Q Kh6 45. Rh1+ Kg5
+46. Rg1+ Kf5 47. Qf7# 1-0
+
+[Event "Local match"]
+[Round "7"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/p1pppp1p/8/1p6/1P1P1PpP/2N5/P1P1P1P1/R1BQKBNR b KQkq h3 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... a5 6. bxa5 b4 7. Ne4 e6 8. Ng3 c5 9. e4 Nc6 10. Bb2 Nxd4 11. a6 Rg8 12. N1e2 Nxe2 13. Bxe2 Be7
+14. O-O Bxh4 15. Kh2 Qb6 16. a3 Bxa6 17. Bxa6 Rxa6 18. Qd2 d6 19. axb4 Rxa1 20. Rxa1 Ke7 21. b5 Rd8
+22. c4 Qb7 23. Qe3 f6 24. e5 dxe5 25. fxe5 f5 26. Qh6 Bxg3+ 27. Kxg3 Rd3+ 28. Kh2 Kd8 29. Ra6 Rd1
+30. Qf8+ Kc7 31. Rc6+ Qxc6 32. bxc6 Kxc6 33. Qc8+ Kb6 34. Qxe6+ Rd6 35. Qxf5 Rh6+ 36. Kg3 Rh3+
+37. gxh3 h6 38. Qc8 gxh3 39. Ba3 h5 40. Bxc5+ Ka5 41. Qa8# 1-0
+
+[Event "Local match"]
+[Round "8"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/p1pppp1p/8/1p6/1P1P1PpP/2N5/P1P1P1P1/R1BQKBNR b KQkq h3 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... a5 6. bxa5 b4 7. Ne4 e6 8. Ng3 c5 9. e4 Nc6 10. Bb2 Nxd4 11. a6 Rg8 12. N1e2 Nxe2 13. Bxe2 Be7
+14. O-O Bxh4 15. Kh2 Qb6 16. a3 Bxa6 17. Bxa6 Rxa6 18. Qd2 d6 19. axb4 Rxa1 20. Rxa1 Ke7 21. b5 Rd8
+22. c4 Qb7 23. Qe3 f6 24. e5 dxe5 25. fxe5 f5 26. Qh6 Bxg3+ 27. Kxg3 Rd3+ 28. Kh2 Kd8 29. Ra6 Rd1
+30. Qf8+ Kc7 31. Rc6+ Qxc6 32. bxc6 Kxc6 33. Qc8+ Kb6 34. Qxe6+ Rd6 35. Qxf5 Rh6+ 36. Kg3 Rh3+
+37. gxh3 h6 38. Qc8 gxh3 39. Ba3 h5 40. Bxc5+ Ka5 41. Qa8# 1-0
+
+[Event "Local match"]
+[Round "3"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "0-1"]
+[FEN "rnb2b1r/pp1pkppp/Bqp1p3/8/8/4PPP1/PPPP3P/RNBQK1NR w KQ - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. Be2 d5 6. b3 h5 7. f4 h4 8. gxh4 Ke8 9. Nf3 c5 10. Bb2 Nc6 11. a3 d4 12. Rg1 g6 13. d3 Qc7 14. Rg2
+Bg7 15. b4 cxb4 16. Nbd2 bxa3 17. Rxa3 Nb4 18. Nc4 b5 19. h5 bxc4 20. hxg6 c3 21. gxf7+ Kxf7 22. Bc1
+dxe3 23. Bxe3 Nd5 24. Bf2 Rh6 25. Rg1 Nxf4 26. d4 Bb7 27. Rg4 Rg6 28. Ng5+ Kg8 29. Bg3 Rf8 30. Bd3
+Ng2+ 31. Ke2 Rxg5 32. Bh7+ Kh8 33. Rxg5 Bf3+ 34. Kd3 Nf4+ 35. Bxf4 Rxf4 36. Qg1 Rxd4+ 37. Qxd4 Bxd4
+38. Kxd4 Qd6+ 39. Ke3 Qxa3 40. Kxf3 Kxh7 41. Rh5+ Kg6 42. Re5 Qd6 43. Re2 a5 44. Kg2 a4 45. h4 a3
+46. Kh3 a2 47. Rd2 Qxd2 48. Kg4 Qe3 49. h5+ Kh6 50. Kh4 a1=Q 51. Kg4 Qa4# 0-1
+
+[Event "Local match"]
+[Round "4"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "0-1"]
+[FEN "rnb2b1r/pp1pkppp/Bqp1p3/8/8/4PPP1/PPPP3P/RNBQK1NR w KQ - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. Be2 d5 6. b3 h5 7. f4 h4 8. gxh4 Ke8 9. Nf3 c5 10. Bb2 Nc6 11. a3 d4 12. Rg1 g6 13. d3 Qc7 14. Rg2
+Bg7 15. b4 cxb4 16. Nbd2 bxa3 17. Rxa3 Nb4 18. Nc4 b5 19. h5 bxc4 20. hxg6 c3 21. gxf7+ Kxf7 22. Bc1
+dxe3 23. Bxe3 Nd5 24. Bf2 Rh6 25. Rg1 Nxf4 26. d4 Bb7 27. Rg4 Rg6 28. Ng5+ Kg8 29. Bg3 Rf8 30. Bd3
+Ng2+ 31. Ke2 Rxg5 32. Bh7+ Kh8 33. Rxg5 Bf3+ 34. Kd3 Nf4+ 35. Bxf4 Rxf4 36. Qg1 Rxd4+ 37. Qxd4 Bxd4
+38. Kxd4 Qd6+ 39. Ke3 Qxa3 40. Kxf3 Kxh7 41. Rh5+ Kg6 42. Re5 Qd6 43. Re2 a5 44. Kg2 a4 45. h4 a3
+46. Kh3 a2 47. Rd2 Qxd2 48. Kg4 Qe3 49. h5+ Kh6 50. Kh4 a1=Q 51. Kg4 Qa4# 0-1
+
+[Event "Local match"]
+[Round "5"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk2r/1p1ppppp/p1p2n2/P7/4P1P1/8/1PPP1P1P/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... d5 5. h3 Nxe4 6. d3 Nd6 7. Nf3 h5 8. Rg1 hxg4 9. hxg4 Nd7 10. Qe2 f6 11. d4 Nf8 12. Nbd2 g5
+13. Nb3 b5 14. Bd2 Ne4 15. O-O-O Kf7 16. Qe3 Ne6 17. Ne1 Qc7 18. Nd3 Nf4 19. Re1 Rh4 20. f3 Nxd2
+21. Qxd2 Ng6 22. Kb1 Rh2 23. Rg2 Rh1 24. Qe3 e6 25. Rg1 Rh2 26. Be2 Kg8 27. Rgf1 Qg3 28. Qd2 Kg7
+29. f4 Nxf4 30. Nxf4 gxf4 31. Rxf4 Ra7 32. Nc1 Rf7 33. Rff1 Kf8 34. Qb4+ Kg7 35. Qc5 Bd7 36. Qb6 Bc8
+37. Qc5 Qc7 38. Bd3 Rg2 39. Ne2 Rxg4 40. Rg1 Rg5 41. Ref1 Rxg1 42. Rxg1+ Kh6 43. Bg6 Re7 44. Qc3 Kg7
+45. Qh3 Kg8 46. Bh7+ Kf8 47. Rg8+ Kf7 48. Qh5# 1-0
+
+[Event "Local match"]
+[Round "6"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk2r/1p1ppppp/p1p2n2/P7/4P1P1/8/1PPP1P1P/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... d5 5. h3 Nxe4 6. d3 Nd6 7. Nf3 h5 8. Rg1 hxg4 9. hxg4 Nd7 10. Qe2 f6 11. d4 Nf8 12. Nbd2 g5
+13. Nb3 b5 14. Bd2 Ne4 15. O-O-O Kf7 16. Qe3 Ne6 17. Ne1 Qc7 18. Nd3 Nf4 19. Re1 Rh4 20. f3 Nxd2
+21. Qxd2 Ng6 22. Kb1 Rh2 23. Rg2 Rh1 24. Qe3 e6 25. Rg1 Rh2 26. Be2 Kg8 27. Rgf1 Qg3 28. Qd2 Kg7
+29. f4 Nxf4 30. Nxf4 gxf4 31. Rxf4 Ra7 32. Nc1 Rf7 33. Rff1 Kf8 34. Qb4+ Kg7 35. Qc5 Bd7 36. Qb6 Bc8
+37. Qc5 Qc7 38. Bd3 Rg2 39. Ne2 Rxg4 40. Rg1 Rg5 41. Ref1 Rxg1 42. Rxg1+ Kh6 43. Bg6 Re7 44. Qc3 Kg7
+45. Qh3 Kg8 46. Bh7+ Kf8 47. Rg8+ Kf7 48. Qh5# 1-0
+
+[Event "Local match"]
+[Round "9"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pp2p1p1/n1pp4/5p1p/2N1P2P/5P2/PPPP2P1/R1BQKBNR w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. exf5 e5 7. fxe6 Be7 8. g3 Bxe6 9. c3 O-O 10. Qe2 Bxc4 11. Qxc4+ d5 12. Qe2 Qd6 13. Qg2 Qg6 14. Kd1
+Rae8 15. d4 c5 16. Ne2 cxd4 17. Nxd4 Nc5 18. g4 Bf6 19. Rg1 Bxd4 20. cxd4 Qc6 21. Qc2 Qf6 22. Qf2 Ne4
+23. Qe3 Ng3 24. Qd3 Qxh4 25. Qb3 Rd8 26. Be3 Rxf3 27. Kc2 Rc8+ 28. Kd2 Qh2+ 29. Bg2 Ne4+ 30. Kd1 Nf2+
+31. Ke2 Rxe3+ 32. Qxe3 Rc2+ 33. Kf1 Kh7 34. Bxd5 Nxg4 35. Rxg4 hxg4 36. Be4+ g6 37. Bxc2 Qxc2 38. Re1
+Qxb2 39. Qe7+ Kg8 40. Qg5 Qb5+ 41. Qxb5 Kf8 42. Qd7 b6 43. Re8# 1-0
+
+[Event "Local match"]
+[Round "10"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pp2p1p1/n1pp4/5p1p/2N1P2P/5P2/PPPP2P1/R1BQKBNR w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. exf5 e5 7. fxe6 Be7 8. g3 Bxe6 9. c3 O-O 10. Qe2 Bxc4 11. Qxc4+ d5 12. Qe2 Qd6 13. Qg2 Qg6 14. Kd1
+Rae8 15. d4 c5 16. Ne2 cxd4 17. Nxd4 Nc5 18. g4 Bf6 19. Rg1 Bxd4 20. cxd4 Qc6 21. Qc2 Qf6 22. Qf2 Ne4
+23. Qe3 Ng3 24. Qd3 Qxh4 25. Qb3 Rd8 26. Be3 Rxf3 27. Kc2 Rc8+ 28. Kd2 Qh2+ 29. Bg2 Ne4+ 30. Kd1 Nf2+
+31. Ke2 Rxe3+ 32. Qxe3 Rc2+ 33. Kf1 Kh7 34. Bxd5 Nxg4 35. Rxg4 hxg4 36. Be4+ g6 37. Bxc2 Qxc2 38. Re1
+Qxb2 39. Qe7+ Kg8 40. Qg5 Qb5+ 41. Qxb5 Kf8 42. Qd7 b6 43. Re8# 1-0
+
+[Event "Local match"]
+[Round "13"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "0-1"]
+[FEN "rnbqkb1r/pp1pp2p/2p2pp1/8/5PP1/1P5N/P1PPP2P/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... e5 5. Bb2 d5 6. e3 Bg7 7. Qf3 d4 8. exd4 exd4 9. Bc4 Qd7 10. Nf2 b5 11. Bd3 O-O 12. Kd1 Bb7
+13. a4 Na6 14. Ba3 c5 15. Ne4 c4 16. bxc4 b4 17. Bb2 Rae8 18. Kc1 f5 19. gxf5 gxf5 20. Qh3 Bxe4
+21. Bxe4 Rxe4 22. d3 Rxf4 23. Nd2 Nc5 24. Qg2 Rg4 25. Qf3 Re8 26. h3 Rg6 27. Rf1 Re3 28. Qf4 Rg2
+29. Qb8+ Bf8 30. Nf3 b3 31. Ra3 bxc2 32. Ne1 Rge2 33. Nxc2 Nxd3+ 34. Kb1 Nxb2 35. Nxe3 dxe3 36. Qg3+
+Kf7 37. Qg4 Re1+ 38. Ka2 Rxf1 39. Qh5+ Kg8 40. Qg5+ Bg7 41. Qe7 Qxe7 42. Rxe3 Qxe3 43. c5 Nxa4 44. c6
+Ra1# 0-1
+
+[Event "Local match"]
+[Round "14"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "0-1"]
+[FEN "rnbqkb1r/pp1pp2p/2p2pp1/8/5PP1/1P5N/P1PPP2P/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... e5 5. Bb2 d5 6. e3 Bg7 7. Qf3 d4 8. exd4 exd4 9. Bc4 Qd7 10. Nf2 b5 11. Bd3 O-O 12. Kd1 Bb7
+13. a4 Na6 14. Ba3 c5 15. Ne4 c4 16. bxc4 b4 17. Bb2 Rae8 18. Kc1 f5 19. gxf5 gxf5 20. Qh3 Bxe4
+21. Bxe4 Rxe4 22. d3 Rxf4 23. Nd2 Nc5 24. Qg2 Rg4 25. Qf3 Re8 26. h3 Rg6 27. Rf1 Re3 28. Qf4 Rg2
+29. Qb8+ Bf8 30. Nf3 b3 31. Ra3 bxc2 32. Ne1 Rge2 33. Nxc2 Nxd3+ 34. Kb1 Nxb2 35. Nxe3 dxe3 36. Qg3+
+Kf7 37. Qg4 Re1+ 38. Ka2 Rxf1 39. Qh5+ Kg8 40. Qg5+ Bg7 41. Qe7 Qxe7 42. Rxe3 Qxe3 43. c5 Nxa4 44. c6
+Ra1# 0-1
+
+[Event "Local match"]
+[Round "11"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1p1ppp1p/p7/2p3p1/7P/2NPP3/PPP2PP1/R1BQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... g4 5. Qxg4 d5 6. Qf3 e6 7. Bd2 Nc6 8. g4 Bg7 9. O-O-O b5 10. Nh3 b4 11. Na4 Qa5 12. b3 Be5
+13. Nf4 Rc8 14. Bh3 c4 15. g5 c3 16. Be1 d4 17. Nxe6 fxe6 18. Qe4 Nge7 19. Bxe6 Rd8 20. Qf3 Rd6
+21. Qf7+ Kd8 22. Kb1 Re8 23. f4 dxe3 24. Bg4 Bd4 25. Bg3 Nd5 26. f5 Be5 27. Bh5 Nc7 28. Bxe5 Qxe5
+29. f6 Nd4 30. Qc4 e2 31. Bxe8 Nf3 32. Qxb4 Kxe8 33. Qb8+ Rd8 34. f7+ Kxf7 35. Qxd8 Nd2+ 36. Ka1 Nd5
+37. Qd7+ Kf8 38. Rde1 Ne3 39. Qc8+ Kf7 40. Qxc3 Nxc2+ 41. Kb2 Nxe1 42. Qxe5 Nxd3+ 43. Kc3 Nxe5
+44. Kxd2 e1=Q+ 45. Kxe1 a5 46. Ke2 Nc6 47. Rd1 Ke6 48. h5 Nd4+ 49. Rxd4 Ke7 50. g6 h6 51. Rd5 Kf6
+52. Rxa5 Kg7 53. Ra8 Kf6 54. Ra7 Kf5 55. g7 Ke5 56. g8=Q Kf5 57. Qc4 Ke5 58. Re7+ Kf5 59. Re6 Kg5
+60. Qe4 Kxh5 61. Re5# 1-0
+
+[Event "Local match"]
+[Round "12"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1p1ppp1p/p7/2p3p1/7P/2NPP3/PPP2PP1/R1BQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... g4 5. Qxg4 d5 6. Qf3 e6 7. Bd2 Nc6 8. g4 Bg7 9. O-O-O b5 10. Nh3 b4 11. Na4 Qa5 12. b3 Be5
+13. Nf4 Rc8 14. Bh3 c4 15. g5 c3 16. Be1 d4 17. Nxe6 fxe6 18. Qe4 Nge7 19. Bxe6 Rd8 20. Qf3 Rd6
+21. Qf7+ Kd8 22. Kb1 Re8 23. f4 dxe3 24. Bg4 Bd4 25. Bg3 Nd5 26. f5 Be5 27. Bh5 Nc7 28. Bxe5 Qxe5
+29. f6 Nd4 30. Qc4 e2 31. Bxe8 Nf3 32. Qxb4 Kxe8 33. Qb8+ Rd8 34. f7+ Kxf7 35. Qxd8 Nd2+ 36. Ka1 Nd5
+37. Qd7+ Kf8 38. Rde1 Ne3 39. Qc8+ Kf7 40. Qxc3 Nxc2+ 41. Kb2 Nxe1 42. Qxe5 Nxd3+ 43. Kc3 Nxe5
+44. Kxd2 e1=Q+ 45. Kxe1 a5 46. Ke2 Nc6 47. Rd1 Ke6 48. h5 Nd4+ 49. Rxd4 Ke7 50. g6 h6 51. Rd5 Kf6
+52. Rxa5 Kg7 53. Ra8 Kf6 54. Ra7 Kf5 55. g7 Ke5 56. g8=Q Kf5 57. Qc4 Ke5 58. Re7+ Kf5 59. Re6 Kg5
+60. Qe4 Kxh5 61. Re5# 1-0
+
+[Event "Local match"]
+[Round "19"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/ppppp3/6p1/5p1p/7P/2PP4/PP2PPP1/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. e4 d6 5. Nf3 Nf6 6. exf5 Bxf5 7. Qb3 e5 8. Ng5 d5 9. Nd2 Bd6 10. Nde4 Be7 11. Nxf6+ Bxf6 12. Qxb7
+O-O 13. Qa6 Qd7 14. Be2 c5 15. O-O Be7 16. Re1 Rf6 17. Qa5 Bd8 18. Qa3 Qd6 19. c4 e4 20. dxe4 dxe4
+21. Be3 Be7 22. Rad1 Qb6 23. Rd5 Rd6 24. Re5 Rd3 25. Bxd3 Qxb2 26. Bxc5 Qb4 27. Bxe4 Qxe1+ 28. Kh2
+Bxc5 29. Qxc5 Qxe4 30. Rxe4 Rd8 31. Qe7 Rd7 32. Qf6 Bxe4 33. Qe6+ Kf8 34. Qxd7 Bd5 35. cxd5 Kg8
+36. Qxa7 Kf8 37. Qf7# 1-0
+
+[Event "Local match"]
+[Round "20"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/ppppp3/6p1/5p1p/7P/2PP4/PP2PPP1/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. e4 d6 5. Nf3 Nf6 6. exf5 Bxf5 7. Qb3 e5 8. Ng5 d5 9. Nd2 Bd6 10. Nde4 Be7 11. Nxf6+ Bxf6 12. Qxb7
+O-O 13. Qa6 Qd7 14. Be2 c5 15. O-O Be7 16. Re1 Rf6 17. Qa5 Bd8 18. Qa3 Qd6 19. c4 e4 20. dxe4 dxe4
+21. Be3 Be7 22. Rad1 Qb6 23. Rd5 Rd6 24. Re5 Rd3 25. Bxd3 Qxb2 26. Bxc5 Qb4 27. Bxe4 Qxe1+ 28. Kh2
+Bxc5 29. Qxc5 Qxe4 30. Rxe4 Rd8 31. Qe7 Rd7 32. Qf6 Bxe4 33. Qe6+ Kf8 34. Qxd7 Bd5 35. cxd5 Kg8
+36. Qxa7 Kf8 37. Qf7# 1-0
+
+[Event "Local match"]
+[Round "21"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1kbnr/ppp2p2/3pp1pp/8/6Pq/3P3P/PPPNPP2/RNBQKB1R w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. Nf3 Qd8 7. Bg2 Bg7 8. d4 Ne7 9. c4 O-O 10. Nc3 b6 11. Qb3 Nc6 12. Qd1 Bb7 13. O-O Na5 14. b3 c5
+15. e3 Rc8 16. Bb2 d5 17. cxd5 exd5 18. Ne2 b5 19. Qd2 c4 20. Bc3 Nc6 21. a4 b4 22. Bxb4 cxb3
+23. Bxf8 Bxf8 24. Rab1 Na5 25. Nc1 Qb6 26. Nxb3 Nxb3 27. Qd3 Ba6 28. Qxb3 Qxb3 29. Rxb3 Bxf1 30. Bxf1
+a5 31. Rb7 Rc2 32. Ne5 g5 33. Nxf7 Ra2 34. Bb5 Bg7 35. Bc6 Ra3 36. Bxd5 Kf8 37. Nd6 Rxa4 38. Nf5 Bxd4
+39. Rb8# 1-0
+
+[Event "Local match"]
+[Round "22"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1kbnr/ppp2p2/3pp1pp/8/6Pq/3P3P/PPPNPP2/RNBQKB1R w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. Nf3 Qd8 7. Bg2 Bg7 8. d4 Ne7 9. c4 O-O 10. Nc3 b6 11. Qb3 Nc6 12. Qd1 Bb7 13. O-O Na5 14. b3 c5
+15. e3 Rc8 16. Bb2 d5 17. cxd5 exd5 18. Ne2 b5 19. Qd2 c4 20. Bc3 Nc6 21. a4 b4 22. Bxb4 cxb3
+23. Bxf8 Bxf8 24. Rab1 Na5 25. Nc1 Qb6 26. Nxb3 Nxb3 27. Qd3 Ba6 28. Qxb3 Qxb3 29. Rxb3 Bxf1 30. Bxf1
+a5 31. Rb7 Rc2 32. Ne5 g5 33. Nxf7 Ra2 34. Bb5 Bg7 35. Bc6 Ra3 36. Bxd5 Kf8 37. Nd6 Rxa4 38. Nf5 Bxd4
+39. Rb8# 1-0
+
+[Event "Local match"]
+[Round "23"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkb1r/p1pppp1p/7n/1p4p1/3P4/P5P1/1PP1PP1P/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bg7 5. Bxg5 Nf5 6. e3 h6 7. Qf3 Nxd4 8. exd4 Nc6 9. Be3 Bxd4 10. Bxd4 Nxd4 11. Qe4 c5 12. Nf3 d5
+13. Qd3 Nxf3+ 14. Qxf3 Rb8 15. Nc3 e6 16. Bh3 Qg5 17. O-O O-O 18. Rae1 Qh4 19. gxh4 Kh7 20. Qxf7+
+Rxf7 21. Bxe6 Rg7+ 22. Kh1 d4 23. Ne4 c4 24. Rg1 Rxg1+ 25. Rxg1 Rf8 26. Nd6 d3 27. cxd3 Kh8 28. Nf7+
+Rxf7 29. Bxf7 a6 30. dxc4 bxc4 31. Rg8+ Kh7 32. Bd5 h5 33. Rg5 Kh8 34. Be4 c3 35. Bc2 a5 36. a4 cxb2
+37. Rxh5+ Kg7 38. Bb1 Kf6 39. f4 Ke7 40. Rxa5 Kd7 41. Rh5 Kc7 42. a5 Kc8 43. Rh7 Kb8 44. a6 Ka8
+45. Be4+ Kb8 46. a7+ Kc8 47. a8=Q# 1-0
+
+[Event "Local match"]
+[Round "24"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkb1r/p1pppp1p/7n/1p4p1/3P4/P5P1/1PP1PP1P/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bg7 5. Bxg5 Nf5 6. e3 h6 7. Qf3 Nxd4 8. exd4 Nc6 9. Be3 Bxd4 10. Bxd4 Nxd4 11. Qe4 c5 12. Nf3 d5
+13. Qd3 Nxf3+ 14. Qxf3 Rb8 15. Nc3 e6 16. Bh3 Qg5 17. O-O O-O 18. Rae1 Qh4 19. gxh4 Kh7 20. Qxf7+
+Rxf7 21. Bxe6 Rg7+ 22. Kh1 d4 23. Ne4 c4 24. Rg1 Rxg1+ 25. Rxg1 Rf8 26. Nd6 d3 27. cxd3 Kh8 28. Nf7+
+Rxf7 29. Bxf7 a6 30. dxc4 bxc4 31. Rg8+ Kh7 32. Bd5 h5 33. Rg5 Kh8 34. Be4 c3 35. Bc2 a5 36. a4 cxb2
+37. Rxh5+ Kg7 38. Bb1 Kf6 39. f4 Ke7 40. Rxa5 Kd7 41. Rh5 Kc7 42. a5 Kc8 43. Rh7 Kb8 44. a6 Ka8
+45. Be4+ Kb8 46. a7+ Kc8 47. a8=Q# 1-0
+
+[Event "Local match"]
+[Round "15"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/2ppp1pp/1p6/p4p2/3P4/P7/1PPQPPPP/RNB1KBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. b3 e6 5. Nh3 Be7 6. e3 d5 7. c4 Nd7 8. cxd5 exd5 9. Bb5 Bb7 10. Qc2 O-O 11. O-O c5 12. Nc3 Bd6
+13. Na4 cxd4 14. exd4 Rc8 15. Qe2 Re8 16. Qf3 Re4 17. Qxf5 Nf6 18. Ng5 Qc7 19. Qh3 Re7 20. Be3 h6
+21. Ne6 Bxh2+ 22. Qxh2 Qxh2+ 23. Kxh2 Rxe6 24. Kg1 g5 25. Rac1 Kf7 26. Rce1 Rc7 27. Rc1 Rce7 28. Rc2
+Ng4 29. Bd2 Rf6 30. f3 Ne3 31. Bxe3 Rxe3 32. Rc7+ Re7 33. Rfc1 Re6 34. Rxe7+ Rxe7 35. Nxb6 Ke6
+36. Rc5 h5 37. Bc6 Bxc6 38. Rxc6+ Kf7 39. Nxd5 Re1+ 40. Kh2 Rd1 41. Rf6+ Ke8 42. Ra6 Rxd4 43. Rxa5
+Kf7 44. a4 Rd3 45. b4 g4 46. fxg4 hxg4 47. Rc5 Ra3 48. Nc3 g3+ 49. Kxg3 Rb3 50. b5 Ke7 51. Rc4 Kd6
+52. a5 Ra3 53. a6 Kd7 54. Kg4 Kd6 55. Kf5 Rxc3 56. Rxc3 Kd5 57. a7 Kd4 58. Rc8 Ke3 59. a8=Q Kf2
+60. Rc1 Ke2 61. Qe4+ Kd2 62. Rc2+ Kd1 63. Qe2# 1-0
+
+[Event "Local match"]
+[Round "16"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/2ppp1pp/1p6/p4p2/3P4/P7/1PPQPPPP/RNB1KBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. b3 e6 5. Nh3 Be7 6. e3 d5 7. c4 Nd7 8. cxd5 exd5 9. Bb5 Bb7 10. Qc2 O-O 11. O-O c5 12. Nc3 Bd6
+13. Na4 cxd4 14. exd4 Rc8 15. Qe2 Re8 16. Qf3 Re4 17. Qxf5 Nf6 18. Ng5 Qc7 19. Qh3 Re7 20. Be3 h6
+21. Ne6 Bxh2+ 22. Qxh2 Qxh2+ 23. Kxh2 Rxe6 24. Kg1 g5 25. Rac1 Kf7 26. Rce1 Rc7 27. Rc1 Rce7 28. Rc2
+Ng4 29. Bd2 Rf6 30. f3 Ne3 31. Bxe3 Rxe3 32. Rc7+ Re7 33. Rfc1 Re6 34. Rxe7+ Rxe7 35. Nxb6 Ke6
+36. Rc5 h5 37. Bc6 Bxc6 38. Rxc6+ Kf7 39. Nxd5 Re1+ 40. Kh2 Rd1 41. Rf6+ Ke8 42. Ra6 Rxd4 43. Rxa5
+Kf7 44. a4 Rd3 45. b4 g4 46. fxg4 hxg4 47. Rc5 Ra3 48. Nc3 g3+ 49. Kxg3 Rb3 50. b5 Ke7 51. Rc4 Kd6
+52. a5 Ra3 53. a6 Kd7 54. Kg4 Kd6 55. Kf5 Rxc3 56. Rxc3 Kd5 57. a7 Kd4 58. Rc8 Ke3 59. a8=Q Kf2
+60. Rc1 Ke2 61. Qe4+ Kd2 62. Rc2+ Kd1 63. Qe2# 1-0
+
+[Event "Local match"]
+[Round "29"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/1p2p1pp/2pp1p2/p2P4/5P2/7N/PPPNP1PP/R1BQKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Bxh3 6. gxh3 cxd5 7. Bg2 e6 8. f5 exf5 9. Bxd5 Qc7 10. Nc4 Ra6 11. Bxg8 Rxg8 12. Qd5 Rh8 13. Bf4
+g5 14. Bxd6 Qf7 15. O-O-O Qxd5 16. Rxd5 Kf7 17. Rf1 Rd8 18. Rfxf5 Ke6 19. e4 Raxd6 20. Nxd6 Rxd6
+21. Rxd6+ Kxd6 22. Rxf6+ Ke5 23. Rf7 Kxe4 24. Rxb7 Nc6 25. Rxh7 Ne5 26. Ra7 Nc6 27. Ra8 Kf3 28. Ra6
+Nd4 29. Rxa5 Kg2 30. a4 Kxh2 31. b4 Kxh3 32. Rxg5 Kh4 33. Rg8 Ne2+ 34. Kd2 Nf4 35. b5 Nd5 36. a5 Nf6
+37. a6 Nd7 38. a7 Nb6 39. c4 Nxc4+ 40. Ke1 Nb6 41. Ke2 Kh3 42. Kd2 Kh2 43. a8=Q Nxa8 44. Rxa8 Kg1
+45. Ke2 Kg2 46. Rg8+ Kh2 47. Kf3 Kh1 48. Kf2 Kh2 49. Rh8# 1-0
+
+[Event "Local match"]
+[Round "30"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/1p2p1pp/2pp1p2/p2P4/5P2/7N/PPPNP1PP/R1BQKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Bxh3 6. gxh3 cxd5 7. Bg2 e6 8. f5 exf5 9. Bxd5 Qc7 10. Nc4 Ra6 11. Bxg8 Rxg8 12. Qd5 Rh8 13. Bf4
+g5 14. Bxd6 Qf7 15. O-O-O Qxd5 16. Rxd5 Kf7 17. Rf1 Rd8 18. Rfxf5 Ke6 19. e4 Raxd6 20. Nxd6 Rxd6
+21. Rxd6+ Kxd6 22. Rxf6+ Ke5 23. Rf7 Kxe4 24. Rxb7 Nc6 25. Rxh7 Ne5 26. Ra7 Nc6 27. Ra8 Kf3 28. Ra6
+Nd4 29. Rxa5 Kg2 30. a4 Kxh2 31. b4 Kxh3 32. Rxg5 Kh4 33. Rg8 Ne2+ 34. Kd2 Nf4 35. b5 Nd5 36. a5 Nf6
+37. a6 Nd7 38. a7 Nb6 39. c4 Nxc4+ 40. Ke1 Nb6 41. Ke2 Kh3 42. Kd2 Kh2 43. a8=Q Nxa8 44. Rxa8 Kg1
+45. Ke2 Kg2 46. Rg8+ Kh2 47. Kf3 Kh1 48. Kf2 Kh2 49. Rh8# 1-0
+
+[Event "Local match"]
+[Round "17"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/p1ppp1pp/8/1p6/4P1p1/2N5/PPPP1P1P/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Qxg4 b4 5. Qh5+ g6 6. Qe5 Nf6 7. Nd5 d6 8. Nxf6+ Kf7 9. Bc4+ e6 10. Qg3 Qxf6 11. Nf3 Kg8 12. d4
+Bb7 13. Bg5 Qf7 14. Be3 Be7 15. Bd3 Rf8 16. Nd2 Bf6 17. Rg1 e5 18. Bc4 d5 19. Bxd5 Bxd5 20. dxe5 Bg7
+21. exd5 Qxd5 22. f4 a5 23. Qg2 Qf7 24. Qe4 Bh6 25. O-O-O a4 26. Rdf1 Qxa2 27. Qxb4 a3 28. Qxa3 Qxa3
+29. bxa3 Ra8 30. Nc4 Kf7 31. Rf3 Bf8 32. f5 gxf5 33. Rg5 Ke6 34. Rfxf5 Be7 35. Rh5 Rhg8 36. Kb2 Rg4
+37. Rf4 Rb8+ 38. Ka2 Rxf4 39. Bxf4 Rf8 40. Be3 Rh8 41. a4 Bb4 42. Kb3 Rb8 43. Rxh7 Be1+ 44. Ka3 c6
+45. Rh6+ Kd5 46. Nb6+ Ke4 47. Bc5 Bd2 48. Rxc6 Rh8 49. e6 Kf5 50. Nc4 Rh6 51. e7 Rxc6 52. e8=Q Bc1+
+53. Kb3 Rxc5 54. Qd8 Bf4 55. h3 Ke6 56. Qe8+ Kf6 57. Qd8+ Kf5 58. Qd7+ Kf6 59. a5 Rxa5 60. Nxa5 Bg5
+61. c4 Kg6 62. Qc8 Kg7 63. c5 Kg6 64. Nc6 Bh4 65. Nd4 Be7 66. c6 Bd6 67. Ne6 Kf5 68. Ka2 Ke5 69. Ng5
+Kd4 70. h4 Kd3 71. Qd7 Kc4 72. Qxd6 Kb5 73. c7 Ka5 74. c8=Q Ka4 75. Qca6# 1-0
+
+[Event "Local match"]
+[Round "18"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/p1ppp1pp/8/1p6/4P1p1/2N5/PPPP1P1P/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Qxg4 b4 5. Qh5+ g6 6. Qe5 Nf6 7. Nd5 d6 8. Nxf6+ Kf7 9. Bc4+ e6 10. Qg3 Qxf6 11. Nf3 Kg8 12. d4
+Bb7 13. Bg5 Qf7 14. Be3 Be7 15. Bd3 Rf8 16. Nd2 Bf6 17. Rg1 e5 18. Bc4 d5 19. Bxd5 Bxd5 20. dxe5 Bg7
+21. exd5 Qxd5 22. f4 a5 23. Qg2 Qf7 24. Qe4 Bh6 25. O-O-O a4 26. Rdf1 Qxa2 27. Qxb4 a3 28. Qxa3 Qxa3
+29. bxa3 Ra8 30. Nc4 Kf7 31. Rf3 Bf8 32. f5 gxf5 33. Rg5 Ke6 34. Rfxf5 Be7 35. Rh5 Rhg8 36. Kb2 Rg4
+37. Rf4 Rb8+ 38. Ka2 Rxf4 39. Bxf4 Rf8 40. Be3 Rh8 41. a4 Bb4 42. Kb3 Rb8 43. Rxh7 Be1+ 44. Ka3 c6
+45. Rh6+ Kd5 46. Nb6+ Ke4 47. Bc5 Bd2 48. Rxc6 Rh8 49. e6 Kf5 50. Nc4 Rh6 51. e7 Rxc6 52. e8=Q Bc1+
+53. Kb3 Rxc5 54. Qd8 Bf4 55. h3 Ke6 56. Qe8+ Kf6 57. Qd8+ Kf5 58. Qd7+ Kf6 59. a5 Rxa5 60. Nxa5 Bg5
+61. c4 Kg6 62. Qc8 Kg7 63. c5 Kg6 64. Nc6 Bh4 65. Nd4 Be7 66. c6 Bd6 67. Ne6 Kf5 68. Ka2 Ke5 69. Ng5
+Kd4 70. h4 Kd3 71. Qd7 Kc4 72. Qxd6 Kb5 73. c7 Ka5 74. c8=Q Ka4 75. Qca6# 1-0
+
+[Event "Local match"]
+[Round "25"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pppp1pp1/n3p3/7p/8/PPPP3P/4PPP1/RNBQKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... b6 6. e4 Be7 7. Nf3 Bb7 8. Be2 d5 9. exd5 Qxd5 10. Nbd2 c5 11. O-O O-O 12. d4 cxd4 13. cxd4 Nc7
+14. Nc4 Bf6 15. a4 Qd8 16. Ba3 Be7 17. Bxe7 Qxe7 18. Qd2 Rfd8 19. Rae1 Rac8 20. Bd1 f6 21. Nh4 Qf7
+22. Bc2 Ba6 23. Qd1 Rd5 24. Bg6 Qd7 25. Qf3 Rd8 26. Be4 Rg5 27. Bb7 Bxc4 28. bxc4 Qxa4 29. Qc3 Qd7
+30. Qb3 Kh8 31. Be4 b5 32. c5 Qxd4 33. Nf3 Qxc5 34. Rc1 Qe7 35. Nxg5 fxg5 36. Qf3 g4 37. hxg4 Nd5
+38. Bxd5 exd5 39. gxh5 d4 40. h6 gxh6 41. Rc6 Rd6 42. Rxd6 Qxd6 43. Qa8+ Kg7 44. Qxa7+ Kf6 45. Rd1
+Qe5 46. Qb6+ Kf5 47. Qxd4 Qe2 48. Qc5+ Kf6 49. Qb6+ Qe6 50. Rd6 Qxd6 51. Qxd6+ Kg7 52. Qb8 Kf7 53. f4
+Ke6 54. Qd8 Kf5 55. g3 Ke6 56. Qe8+ Kd5 57. f5 h5 58. f6 Kc5 59. f7 Kb4 60. f8=Q+ Kc3 61. Qxb5 Kd2
+62. Qf2+ Kc3 63. Qfb2# 1-0
+
+[Event "Local match"]
+[Round "26"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pppp1pp1/n3p3/7p/8/PPPP3P/4PPP1/RNBQKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... b6 6. e4 Be7 7. Nf3 Bb7 8. Be2 d5 9. exd5 Qxd5 10. Nbd2 c5 11. O-O O-O 12. d4 cxd4 13. cxd4 Nc7
+14. Nc4 Bf6 15. a4 Qd8 16. Ba3 Be7 17. Bxe7 Qxe7 18. Qd2 Rfd8 19. Rae1 Rac8 20. Bd1 f6 21. Nh4 Qf7
+22. Bc2 Ba6 23. Qd1 Rd5 24. Bg6 Qd7 25. Qf3 Rd8 26. Be4 Rg5 27. Bb7 Bxc4 28. bxc4 Qxa4 29. Qc3 Qd7
+30. Qb3 Kh8 31. Be4 b5 32. c5 Qxd4 33. Nf3 Qxc5 34. Rc1 Qe7 35. Nxg5 fxg5 36. Qf3 g4 37. hxg4 Nd5
+38. Bxd5 exd5 39. gxh5 d4 40. h6 gxh6 41. Rc6 Rd6 42. Rxd6 Qxd6 43. Qa8+ Kg7 44. Qxa7+ Kf6 45. Rd1
+Qe5 46. Qb6+ Kf5 47. Qxd4 Qe2 48. Qc5+ Kf6 49. Qb6+ Qe6 50. Rd6 Qxd6 51. Qxd6+ Kg7 52. Qb8 Kf7 53. f4
+Ke6 54. Qd8 Kf5 55. g3 Ke6 56. Qe8+ Kd5 57. f5 h5 58. f6 Kc5 59. f7 Kb4 60. f8=Q+ Kc3 61. Qxb5 Kd2
+62. Qf2+ Kc3 63. Qfb2# 1-0
+
+[Event "Local match"]
+[Round "31"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/1p1ppppp/p1p5/8/4P3/N1P2P2/PP1P2PP/R1BQKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. d4 g6 6. Bd3 Bg7 7. Ne2 Nf6 8. e5 Nd5 9. O-O d6 10. exd6 exd6 11. Nf4 Ne7 12. Qc2 b5 13. Qf2 a5
+14. Nc2 Bd7 15. a4 bxa4 16. Rxa4 O-O 17. Ra2 Re8 18. Re1 Rb8 19. h4 d5 20. g4 Nc8 21. Rxe8+ Bxe8
+22. Ne3 Bd7 23. h5 Nd6 24. Qh2 g5 25. h6 Bf8 26. Nh5 Ra8 27. Qc2 Rb8 28. Bxh7+ Kh8 29. Bd3 f6 30. Nf1
+Nf7 31. Bf5 Be8 32. Bg6 Bd6 33. Kg2 Bc7 34. b3 Rb7 35. h7 Bd6 36. c4 Bb4 37. c5 Rb8 38. Qd3 Bxc5
+39. Bxf7 Bxf7 40. dxc5 Qe7 41. Re2 Qd8 42. Qf5 Qd6 43. cxd6 Rg8 44. Qxf6+ Kxh7 45. Re7 Rg6 46. Qxf7+
+Kh8 47. Qh7# 1-0
+
+[Event "Local match"]
+[Round "32"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/1p1ppppp/p1p5/8/4P3/N1P2P2/PP1P2PP/R1BQKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. d4 g6 6. Bd3 Bg7 7. Ne2 Nf6 8. e5 Nd5 9. O-O d6 10. exd6 exd6 11. Nf4 Ne7 12. Qc2 b5 13. Qf2 a5
+14. Nc2 Bd7 15. a4 bxa4 16. Rxa4 O-O 17. Ra2 Re8 18. Re1 Rb8 19. h4 d5 20. g4 Nc8 21. Rxe8+ Bxe8
+22. Ne3 Bd7 23. h5 Nd6 24. Qh2 g5 25. h6 Bf8 26. Nh5 Ra8 27. Qc2 Rb8 28. Bxh7+ Kh8 29. Bd3 f6 30. Nf1
+Nf7 31. Bf5 Be8 32. Bg6 Bd6 33. Kg2 Bc7 34. b3 Rb7 35. h7 Bd6 36. c4 Bb4 37. c5 Rb8 38. Qd3 Bxc5
+39. Bxf7 Bxf7 40. dxc5 Qe7 41. Re2 Qd8 42. Qf5 Qd6 43. cxd6 Rg8 44. Qxf6+ Kxh7 45. Re7 Rg6 46. Qxf7+
+Kh8 47. Qh7# 1-0
+
+[Event "Local match"]
+[Round "27"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbk1b1r/pppqppp1/8/3p2Bp/6P1/P2P4/1PP1PP1P/RN1QKBNR w KQ - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. gxh5 Rxh5 6. Bd2 Qd6 7. h4 Bg4 8. Bg2 Qb6 9. Qc1 g6 10. Nf3 Nd7 11. Nc3 c6 12. Nd1 Bg7 13. c3 Nc5
+14. Be3 Qb5 15. Bxc5 Qxc5 16. Qf4 Bf5 17. Ng5 Ke8 18. e4 dxe4 19. dxe4 f6 20. exf5 fxg5 21. hxg5
+Rxh1+ 22. Bxh1 Qxf5 23. Qxf5 gxf5 24. Ne3 e6 25. f4 Ke7 26. O-O-O Rh8 27. Re1 Kd7 28. Bg2 b5 29. c4
+Rh2 30. Rh1 Rxh1+ 31. Bxh1 Kd6 32. cxb5 cxb5 33. Bf3 Kc5 34. Nc2 Kc4 35. Be2+ Kb3 36. Bxb5 Bxb2+
+37. Kd2 e5 38. fxe5 Bxe5 39. Kd3 Bb2 40. Nd4+ Kxa3 41. g6 a6 42. Bxa6 Bxd4 43. Kxd4 f4 44. g7 f3
+45. Ke3 Kb4 46. Bf1 Kc5 47. Bd3 Kd6 48. g8=Q f2 49. Kxf2 Kc6 50. Qf7 Kc5 51. Bf5 Kb4 52. Kg3 Kc3
+53. Qa2 Kb4 54. Qd2+ Kb5 55. Qh6 Kb4 56. Qe3 Kc4 57. Qd3+ Kc5 58. Qe4 Kd6 59. Qb7 Kc5 60. Kf4 Kc4
+61. Qf7+ Kb4 62. Qg8 Ka3 63. Qh8 Kb3 64. Be4 Kb4 65. Qe5 Ka4 66. Kg5 Kb4 67. Kh6 Ka4 68. Qe8+ Kb4
+69. Qc6 Ka3 70. Qc3+ Ka2 71. Qb4 Ka1 72. Qb1# 1-0
+
+[Event "Local match"]
+[Round "28"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbk1b1r/pppqppp1/8/3p2Bp/6P1/P2P4/1PP1PP1P/RN1QKBNR w KQ - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. gxh5 Rxh5 6. Bd2 Qd6 7. h4 Bg4 8. Bg2 Qb6 9. Qc1 g6 10. Nf3 Nd7 11. Nc3 c6 12. Nd1 Bg7 13. c3 Nc5
+14. Be3 Qb5 15. Bxc5 Qxc5 16. Qf4 Bf5 17. Ng5 Ke8 18. e4 dxe4 19. dxe4 f6 20. exf5 fxg5 21. hxg5
+Rxh1+ 22. Bxh1 Qxf5 23. Qxf5 gxf5 24. Ne3 e6 25. f4 Ke7 26. O-O-O Rh8 27. Re1 Kd7 28. Bg2 b5 29. c4
+Rh2 30. Rh1 Rxh1+ 31. Bxh1 Kd6 32. cxb5 cxb5 33. Bf3 Kc5 34. Nc2 Kc4 35. Be2+ Kb3 36. Bxb5 Bxb2+
+37. Kd2 e5 38. fxe5 Bxe5 39. Kd3 Bb2 40. Nd4+ Kxa3 41. g6 a6 42. Bxa6 Bxd4 43. Kxd4 f4 44. g7 f3
+45. Ke3 Kb4 46. Bf1 Kc5 47. Bd3 Kd6 48. g8=Q f2 49. Kxf2 Kc6 50. Qf7 Kc5 51. Bf5 Kb4 52. Kg3 Kc3
+53. Qa2 Kb4 54. Qd2+ Kb5 55. Qh6 Kb4 56. Qe3 Kc4 57. Qd3+ Kc5 58. Qe4 Kd6 59. Qb7 Kc5 60. Kf4 Kc4
+61. Qf7+ Kb4 62. Qg8 Ka3 63. Qh8 Kb3 64. Be4 Kb4 65. Qe5 Ka4 66. Kg5 Kb4 67. Kh6 Ka4 68. Qe8+ Kb4
+69. Qc6 Ka3 70. Qc3+ Ka2 71. Qb4 Ka1 72. Qb1# 1-0
+
+[Event "Local match"]
+[Round "37"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/ppp1pp2/6p1/3p3p/PP1P1P2/8/2P1P1PP/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Nc6 5. b5 Na5 6. Nf3 Nh6 7. e3 c6 8. Bd3 Bf5 9. O-O O-O 10. Nbd2 cxb5 11. axb5 Re8 12. e4 dxe4
+13. Nxe4 b6 14. h3 e6 15. Qe1 Bxe4 16. Bxe4 Rc8 17. Bd2 Nc4 18. Rxa7 Nf5 19. Bc6 Re7 20. Ra4 Nxd2
+21. Qxd2 Rec7 22. c4 Qd6 23. Ra6 Rxc6 24. bxc6 Rxc6 25. Ra8+ Kg7 26. d5 Qc5+ 27. Kh2 exd5 28. cxd5
+Ne3 29. Re1 Nxd5 30. f5 Qd6+ 31. Re5 Nf6 32. Qxd6 Rxd6 33. fxg6 Kxg6 34. Rg5+ Kh6 35. Rh8+ Nh7
+36. Rb5 Re6 37. Ng5 Re7 38. Rxh7+ Kg6 39. Rh8 f6 40. Nf3 Re4 41. Kg3 Re3 42. Rxb6 Rb3 43. Rxb3 Kf5
+44. Rb7 h4+ 45. Kf2 Kg6 46. Nd4 Kg5 47. Rb5+ Kg6 48. Ne6 f5 49. Ke1 Kf7 50. Rh6 Ke7 51. Rb7+ Kd6
+52. Nd8+ Kd5 53. Kd1 Kc4 54. g3 hxg3 55. Rg6 g2 56. Rc7+ Kd4 57. Rd7+ Ke4 58. h4 Ke3 59. Re7+ Kd4
+60. Rxg2 Kc4 61. Rd7 Kb4 62. Rc2 Ka3 63. Rb7 f4 64. Rc8 f3 65. Ra8# 1-0
+
+[Event "Local match"]
+[Round "38"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/ppp1pp2/6p1/3p3p/PP1P1P2/8/2P1P1PP/RNBQKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Nc6 5. b5 Na5 6. Nf3 Nh6 7. e3 c6 8. Bd3 Bf5 9. O-O O-O 10. Nbd2 cxb5 11. axb5 Re8 12. e4 dxe4
+13. Nxe4 b6 14. h3 e6 15. Qe1 Bxe4 16. Bxe4 Rc8 17. Bd2 Nc4 18. Rxa7 Nf5 19. Bc6 Re7 20. Ra4 Nxd2
+21. Qxd2 Rec7 22. c4 Qd6 23. Ra6 Rxc6 24. bxc6 Rxc6 25. Ra8+ Kg7 26. d5 Qc5+ 27. Kh2 exd5 28. cxd5
+Ne3 29. Re1 Nxd5 30. f5 Qd6+ 31. Re5 Nf6 32. Qxd6 Rxd6 33. fxg6 Kxg6 34. Rg5+ Kh6 35. Rh8+ Nh7
+36. Rb5 Re6 37. Ng5 Re7 38. Rxh7+ Kg6 39. Rh8 f6 40. Nf3 Re4 41. Kg3 Re3 42. Rxb6 Rb3 43. Rxb3 Kf5
+44. Rb7 h4+ 45. Kf2 Kg6 46. Nd4 Kg5 47. Rb5+ Kg6 48. Ne6 f5 49. Ke1 Kf7 50. Rh6 Ke7 51. Rb7+ Kd6
+52. Nd8+ Kd5 53. Kd1 Kc4 54. g3 hxg3 55. Rg6 g2 56. Rc7+ Kd4 57. Rd7+ Ke4 58. h4 Ke3 59. Re7+ Kd4
+60. Rxg2 Kc4 61. Rd7 Kb4 62. Rc2 Ka3 63. Rb7 f4 64. Rc8 f3 65. Ra8# 1-0
+
+[Event "Local match"]
+[Round "35"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp2p1pp/3p4/2p2p2/4P3/2P5/PPQP1PPP/RNB1KBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. exf5 Nc6 5. Nf3 e5 6. fxe6 Bxe6 7. Be2 Be7 8. O-O Rc8 9. Qe4 Bf7 10. d4 d5 11. Qe3 O-O 12. dxc5
+Re8 13. Nbd2 Bxc5 14. Qxc5 Rxe2 15. Qb5 Qe7 16. Nb3 a6 17. Qd3 h6 18. a4 Re8 19. Nbd4 Nxd4 20. Nxd4
+Re1 21. Be3 Rxf1+ 22. Rxf1 Qf6 23. f3 Bg6 24. Qd2 Qf7 25. Ra1 Qd7 26. Bf2 Qc7 27. a5 Bh7 28. Bg3 Qc5
+29. h3 Bg6 30. Kh2 Kh8 31. Qf4 Kg8 32. Re1 Rxe1 33. Bxe1 Qe7 34. Bg3 Kh7 35. Qb8 Bd3 36. Qc8 Qf7
+37. h4 Bg6 38. Qd8 Bd3 39. Qd6 Bc4 40. Qd8 Bf1 41. Qd6 Bc4 42. Ne6 Qf6 43. Nc5 Qf5 44. Qe7 Bf1
+45. Ne6 Qf6 46. Qe8 Qf5 47. Qd7 Qf6 48. Nd8 d4 49. Qxd4 Qxd4 50. cxd4 Bb5 51. Nxb7 Kg6 52. d5 Kf6
+53. d6 Ke6 54. Nc5+ Kf6 55. h5 Bc4 56. Be5+ Kf5 57. d7 g6 58. Bb8 Be6 59. g4+ Kf6 60. d8=Q+ Kf7
+61. Bg3 Bxg4 62. Qc7+ Bd7 63. Qf4+ Kg7 64. Qe5+ Kf7 65. Qd5+ Ke7 66. Qd6+ Kf7 67. Qxg6+ Ke7 68. Bh4+
+Kf8 69. Nxd7# 1-0
+
+[Event "Local match"]
+[Round "36"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp2p1pp/3p4/2p2p2/4P3/2P5/PPQP1PPP/RNB1KBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. exf5 Nc6 5. Nf3 e5 6. fxe6 Bxe6 7. Be2 Be7 8. O-O Rc8 9. Qe4 Bf7 10. d4 d5 11. Qe3 O-O 12. dxc5
+Re8 13. Nbd2 Bxc5 14. Qxc5 Rxe2 15. Qb5 Qe7 16. Nb3 a6 17. Qd3 h6 18. a4 Re8 19. Nbd4 Nxd4 20. Nxd4
+Re1 21. Be3 Rxf1+ 22. Rxf1 Qf6 23. f3 Bg6 24. Qd2 Qf7 25. Ra1 Qd7 26. Bf2 Qc7 27. a5 Bh7 28. Bg3 Qc5
+29. h3 Bg6 30. Kh2 Kh8 31. Qf4 Kg8 32. Re1 Rxe1 33. Bxe1 Qe7 34. Bg3 Kh7 35. Qb8 Bd3 36. Qc8 Qf7
+37. h4 Bg6 38. Qd8 Bd3 39. Qd6 Bc4 40. Qd8 Bf1 41. Qd6 Bc4 42. Ne6 Qf6 43. Nc5 Qf5 44. Qe7 Bf1
+45. Ne6 Qf6 46. Qe8 Qf5 47. Qd7 Qf6 48. Nd8 d4 49. Qxd4 Qxd4 50. cxd4 Bb5 51. Nxb7 Kg6 52. d5 Kf6
+53. d6 Ke6 54. Nc5+ Kf6 55. h5 Bc4 56. Be5+ Kf5 57. d7 g6 58. Bb8 Be6 59. g4+ Kf6 60. d8=Q+ Kf7
+61. Bg3 Bxg4 62. Qc7+ Bd7 63. Qf4+ Kg7 64. Qe5+ Kf7 65. Qd5+ Ke7 66. Qd6+ Kf7 67. Qxg6+ Ke7 68. Bh4+
+Kf8 69. Nxd7# 1-0
+
+[Event "Local match"]
+[Round "33"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/ppp2ppp/3p4/4N3/4P3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... dxe5 5. Be2 Bc5 6. Nd2 Nf6 7. c3 a5 8. Nc4 Qe7 9. O-O Nc6 10. Qb3 Rb8 11. Qb5 O-O 12. Bg5 Nd8
+13. Nxa5 Ne6 14. Be3 Nd7 15. Bg4 Bxe3 16. fxe3 Nf6 17. Be2 Nd7 18. b4 c6 19. Qc4 Qg5 20. Rf3 Nb6
+21. Qb3 Qd8 22. a4 Qc7 23. Nc4 Nxa4 24. Rxa4 b5 25. Ra1 bxc4 26. Qxc4 Ra8 27. Rxa8 Rxa8 28. Rf1 Qb6
+29. d4 Ra3 30. h4 g6 31. Bg4 Nd8 32. Be2 Kg7 33. h5 Ne6 34. h6+ Kxh6 35. Rxf7 Ng5 36. Re7 Qb5
+37. Qxb5 cxb5 38. Rxe5 Rxc3 39. Bxb5 Rb3 40. Bc6 Rxb4 41. Ra5 Rb1+ 42. Kf2 Kh5 43. Kg3 Re1 44. Ra3
+Nf7 45. e5 Nd8 46. Bf3+ Kg5 47. Ra8 Ne6 48. Kf2 Rb1 49. d5 Nc5 50. e6 Kf6 51. Rf8+ Ke7 52. Rf7+ Kd6
+53. Rxh7 Rb2+ 54. Kg3 Rb3 55. Kf4 g5+ 56. Kxg5 Rxe3 57. Rh6 Nd3 58. Rh8 Ne5 59. Kf6 Nxf3 60. Rd8+ Kc5
+61. gxf3 Rxf3+ 62. Ke7 Rf5 63. d6 Rh5 64. Rf8 Rh7+ 65. Rf7 Rh8 66. d7 Rh6 67. Rf8 Rh7+ 68. Kf6 Rh6+
+69. Kf5 Rh5+ 70. Kg6 Re5 71. Kf6 Rxe6+ 72. Kxe6 Kb4 73. Rf3 Kc4 74. Rf8 Kb3 75. Kf6 Kc2 76. Re8 Kc1
+77. Kg6 Kd2 78. Kg7 Kc2 79. Kf6 Kc1 80. Rc8+ Kd2 81. Rf8 Ke2 82. Ke6 Ke1 83. d8=Q Ke2 84. Re8 Kf1
+85. Rg8 Kf2 86. Kf5 Ke2 87. Rg2+ Kf1 88. Qg5 Ke1 89. Qc1# 1-0
+
+[Event "Local match"]
+[Round "34"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/ppp2ppp/3p4/4N3/4P3/3P4/PPP2PPP/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... dxe5 5. Be2 Bc5 6. Nd2 Nf6 7. c3 a5 8. Nc4 Qe7 9. O-O Nc6 10. Qb3 Rb8 11. Qb5 O-O 12. Bg5 Nd8
+13. Nxa5 Ne6 14. Be3 Nd7 15. Bg4 Bxe3 16. fxe3 Nf6 17. Be2 Nd7 18. b4 c6 19. Qc4 Qg5 20. Rf3 Nb6
+21. Qb3 Qd8 22. a4 Qc7 23. Nc4 Nxa4 24. Rxa4 b5 25. Ra1 bxc4 26. Qxc4 Ra8 27. Rxa8 Rxa8 28. Rf1 Qb6
+29. d4 Ra3 30. h4 g6 31. Bg4 Nd8 32. Be2 Kg7 33. h5 Ne6 34. h6+ Kxh6 35. Rxf7 Ng5 36. Re7 Qb5
+37. Qxb5 cxb5 38. Rxe5 Rxc3 39. Bxb5 Rb3 40. Bc6 Rxb4 41. Ra5 Rb1+ 42. Kf2 Kh5 43. Kg3 Re1 44. Ra3
+Nf7 45. e5 Nd8 46. Bf3+ Kg5 47. Ra8 Ne6 48. Kf2 Rb1 49. d5 Nc5 50. e6 Kf6 51. Rf8+ Ke7 52. Rf7+ Kd6
+53. Rxh7 Rb2+ 54. Kg3 Rb3 55. Kf4 g5+ 56. Kxg5 Rxe3 57. Rh6 Nd3 58. Rh8 Ne5 59. Kf6 Nxf3 60. Rd8+ Kc5
+61. gxf3 Rxf3+ 62. Ke7 Rf5 63. d6 Rh5 64. Rf8 Rh7+ 65. Rf7 Rh8 66. d7 Rh6 67. Rf8 Rh7+ 68. Kf6 Rh6+
+69. Kf5 Rh5+ 70. Kg6 Re5 71. Kf6 Rxe6+ 72. Kxe6 Kb4 73. Rf3 Kc4 74. Rf8 Kb3 75. Kf6 Kc2 76. Re8 Kc1
+77. Kg6 Kd2 78. Kg7 Kc2 79. Kf6 Kc1 80. Rc8+ Kd2 81. Rf8 Ke2 82. Ke6 Ke1 83. d8=Q Ke2 84. Re8 Kf1
+85. Rg8 Kf2 86. Kf5 Ke2 87. Rg2+ Kf1 88. Qg5 Ke1 89. Qc1# 1-0
+
+[Event "Local match"]
+[Round "43"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1k1nr/pp1p1ppp/4pq2/2p5/8/P1NPBP2/P1P1P1PP/R2QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Qxc3+ 6. Bd2 Qxa3 7. c3 b6 8. Qb3 Qxb3 9. axb3 Ne7 10. g3 O-O 11. Bg2 Bb7 12. Nh3 d5 13. O-O a5
+14. Nf2 f6 15. Bh3 f5 16. f4 Ra7 17. Rfb1 Rfa8 18. Be1 Nc6 19. Bg2 d4 20. Ra4 Rd8 21. Rba1 Ba8
+22. Kf1 dxc3 23. Bxc3 Ne7 24. Bxa8 Rdxa8 25. d4 Nd5 26. Nd1 Rc7 27. Bb2 Rac8 28. Rc4 g6 29. Rac1 Nb4
+30. dxc5 Rxc5 31. Rxc5 bxc5 32. Be5 h5 33. Nb2 Nd5 34. Kf2 Nb6 35. Nc4 Nxc4 36. Rxc4 Rc6 37. Bc3 h4
+38. Bxa5 hxg3+ 39. Kxg3 Rd6 40. Rxc5 Rd1 41. Bc3 Rg1+ 42. Kh3 Rf1 43. b4 Rh1 44. b5 Rb1 45. Kh4 Kf7
+46. Be5 Ke7 47. Kg5 Rg1+ 48. Kh6 Rb1 49. h4 Kf7 50. Rc7+ Ke8 51. Kxg6 Rxb5 52. Kf6 Rb1 53. Re7+ Kd8
+54. Rh7 Rh1 55. Kxe6 Kc8 56. e3 Rxh4 57. Rxh4 Kb7 58. Rh7+ Kc6 59. e4 fxe4 60. Rh8 e3 61. Rh1 Kc5
+62. f5 Kc4 63. Bg3 e2 64. Be1 Kb3 65. f6 Kc2 66. Kd5 Kb2 67. f7 Kb1 68. Ke4 Kc1 69. Rh3 Kc2 70. Kf5
+Kd1 71. Rh1 Kc2 72. Kf4 Kb1 73. Ke3 Kb2 74. f8=Q Kc2 75. Qb4 Kc1 76. Bd2+ Kc2 77. Qc3# 1-0
+
+[Event "Local match"]
+[Round "44"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1k1nr/pp1p1ppp/4pq2/2p5/8/P1NPBP2/P1P1P1PP/R2QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Qxc3+ 6. Bd2 Qxa3 7. c3 b6 8. Qb3 Qxb3 9. axb3 Ne7 10. g3 O-O 11. Bg2 Bb7 12. Nh3 d5 13. O-O a5
+14. Nf2 f6 15. Bh3 f5 16. f4 Ra7 17. Rfb1 Rfa8 18. Be1 Nc6 19. Bg2 d4 20. Ra4 Rd8 21. Rba1 Ba8
+22. Kf1 dxc3 23. Bxc3 Ne7 24. Bxa8 Rdxa8 25. d4 Nd5 26. Nd1 Rc7 27. Bb2 Rac8 28. Rc4 g6 29. Rac1 Nb4
+30. dxc5 Rxc5 31. Rxc5 bxc5 32. Be5 h5 33. Nb2 Nd5 34. Kf2 Nb6 35. Nc4 Nxc4 36. Rxc4 Rc6 37. Bc3 h4
+38. Bxa5 hxg3+ 39. Kxg3 Rd6 40. Rxc5 Rd1 41. Bc3 Rg1+ 42. Kh3 Rf1 43. b4 Rh1 44. b5 Rb1 45. Kh4 Kf7
+46. Be5 Ke7 47. Kg5 Rg1+ 48. Kh6 Rb1 49. h4 Kf7 50. Rc7+ Ke8 51. Kxg6 Rxb5 52. Kf6 Rb1 53. Re7+ Kd8
+54. Rh7 Rh1 55. Kxe6 Kc8 56. e3 Rxh4 57. Rxh4 Kb7 58. Rh7+ Kc6 59. e4 fxe4 60. Rh8 e3 61. Rh1 Kc5
+62. f5 Kc4 63. Bg3 e2 64. Be1 Kb3 65. f6 Kc2 66. Kd5 Kb2 67. f7 Kb1 68. Ke4 Kc1 69. Rh3 Kc2 70. Kf5
+Kd1 71. Rh1 Kc2 72. Kf4 Kb1 73. Ke3 Kb2 74. f8=Q Kc2 75. Qb4 Kc1 76. Bd2+ Kc2 77. Qc3# 1-0
+
+[Event "Local match"]
+[Round "39"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1pp1pp1p/p5p1/8/2P1p3/1P4P1/P2P1P1P/RNBQKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. Bb2 Nf6 6. Ne2 Bg7 7. Bg2 O-O 8. O-O Qd7 9. Bxf6 exf6 10. Nbc3 f5 11. Nd5 Qd8 12. Rc1 c6 13. Ndf4
+Bh6 14. Qc2 a5 15. Rcd1 Na6 16. d3 Nb4 17. Qb1 exd3 18. Nxd3 Qe7 19. Rfe1 Nxd3 20. Rxd3 Rfe8 21. Bf3
+Red8 22. Red1 Rxd3 23. Rxd3 Bf8 24. Kg2 a4 25. h3 axb3 26. Rxb3 Qc5 27. Rxb7 Qxc4 28. Rb2 Ra4 29. Rc2
+Qb5 30. Qxb5 cxb5 31. Bd5 Ra7 32. Bb3 Kg7 33. Nd4 Rb7 34. h4 Be7 35. h5 Bf6 36. Nf3 Kh6 37. Rc6 Bb2
+38. hxg6 hxg6 39. Ne1 Bg7 40. Nc2 Be5 41. Rc5 f6 42. Rc6 Rd7 43. Rb6 Rd3 44. Rxb5 f4 45. Ne1 Rc3
+46. g4 Kg5 47. Bd1 Kh6 48. Nf3 Bc7 49. g5+ fxg5 50. Nxg5 Rd3 51. Bb3 Bd6 52. a4 Be7 53. Nf7+ Kg7
+54. Ne5 Rc3 55. Rb7 Kf6 56. a5 Kxe5 57. Rxe7+ Kd6 58. Rb7 g5 59. a6 Rc5 60. a7 Ra5 61. Kf3 Kc6
+62. Rg7 Kb6 63. Kg4 Rxa7 64. Rxa7 Kxa7 65. Kxg5 f3 66. Bd5 Kb6 67. Bxf3 Kc7 68. Be4 Kd7 69. Kf6 Ke8
+70. Kg7 Kd8 71. f4 Kd7 72. f5 Kd6 73. f6 Kc5 74. f7 Kd4 75. Bf5 Ke3 76. f8=Q Kd2 77. Qe8 Kc3 78. Qe1+
+Kb2 79. Qe3 Ka2 80. Qh3 Kb2 81. Qe3 Ka2 82. Qe6+ Ka3 83. Qc4 Kb2 84. Qb4+ Ka2 85. Be4 Ka1 86. Qa3# 1-0
+
+[Event "Local match"]
+[Round "40"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1pp1pp1p/p5p1/8/2P1p3/1P4P1/P2P1P1P/RNBQKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. Bb2 Nf6 6. Ne2 Bg7 7. Bg2 O-O 8. O-O Qd7 9. Bxf6 exf6 10. Nbc3 f5 11. Nd5 Qd8 12. Rc1 c6 13. Ndf4
+Bh6 14. Qc2 a5 15. Rcd1 Na6 16. d3 Nb4 17. Qb1 exd3 18. Nxd3 Qe7 19. Rfe1 Nxd3 20. Rxd3 Rfe8 21. Bf3
+Red8 22. Red1 Rxd3 23. Rxd3 Bf8 24. Kg2 a4 25. h3 axb3 26. Rxb3 Qc5 27. Rxb7 Qxc4 28. Rb2 Ra4 29. Rc2
+Qb5 30. Qxb5 cxb5 31. Bd5 Ra7 32. Bb3 Kg7 33. Nd4 Rb7 34. h4 Be7 35. h5 Bf6 36. Nf3 Kh6 37. Rc6 Bb2
+38. hxg6 hxg6 39. Ne1 Bg7 40. Nc2 Be5 41. Rc5 f6 42. Rc6 Rd7 43. Rb6 Rd3 44. Rxb5 f4 45. Ne1 Rc3
+46. g4 Kg5 47. Bd1 Kh6 48. Nf3 Bc7 49. g5+ fxg5 50. Nxg5 Rd3 51. Bb3 Bd6 52. a4 Be7 53. Nf7+ Kg7
+54. Ne5 Rc3 55. Rb7 Kf6 56. a5 Kxe5 57. Rxe7+ Kd6 58. Rb7 g5 59. a6 Rc5 60. a7 Ra5 61. Kf3 Kc6
+62. Rg7 Kb6 63. Kg4 Rxa7 64. Rxa7 Kxa7 65. Kxg5 f3 66. Bd5 Kb6 67. Bxf3 Kc7 68. Be4 Kd7 69. Kf6 Ke8
+70. Kg7 Kd8 71. f4 Kd7 72. f5 Kd6 73. f6 Kc5 74. f7 Kd4 75. Bf5 Ke3 76. f8=Q Kd2 77. Qe8 Kc3 78. Qe1+
+Kb2 79. Qe3 Ka2 80. Qh3 Kb2 81. Qe3 Ka2 82. Qe6+ Ka3 83. Qc4 Kb2 84. Qb4+ Ka2 85. Be4 Ka1 86. Qa3# 1-0
+
+[Event "Local match"]
+[Round "41"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbq1b1r/pppkppp1/3p3p/8/1P5P/2N2N2/P1PPPPPR/R1BQKB2 b Q - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Ke8 6. d4 Bg4 7. g3 c6 8. Bd2 Nd7 9. e3 d5 10. Be2 e6 11. Rb1 Qf6 12. Kf1 Bd6 13. a4 Nb6 14. Kg1
+a6 15. Be1 Qg6 16. b5 cxb5 17. axb5 a5 18. Ra1 a4 19. e4 dxe4 20. Nd2 Bxe2 21. Qxe2 f5 22. Nc4 Nxc4
+23. Qxc4 Kf7 24. b6 Rhc8 25. Qb5 Rc6 26. Rxa4 Rxa4 27. Qxa4 Rxb6 28. Qd7+ Be7 29. d5 Qf6 30. Kg2 Qe5
+31. Bd2 exd5 32. Nxd5 Rd6 33. Qxe7+ Qxe7 34. Nxe7 Rxd2 35. Nxf5 Rxc2 36. Rh1 Kg6 37. Ne3 Rb2 38. Rd1
+Rb4 39. Nd5 Rb2 40. Rd4 Kf5 41. Ne3+ Ke5 42. Rd7 Kf6 43. Rd6+ Kf7 44. Rd4 Rb5 45. Rc4 Re5 46. Rc7+
+Re7 47. Rc5 Ke6 48. Nf5 b6 49. Rb5 Rb7 50. g4 Kd7 51. Kg3 Kc6 52. Re5 e3 53. fxe3 Rf7 54. Nd4+ Kb7
+55. Re6 Ka6 56. e4 Rd7 57. Nf5 Ka5 58. e5 b5 59. Rd6 Rc7 60. e6 b4 61. e7 Rxe7 62. Nxe7 Ka4 63. Nd5
+b3 64. Rb6 Ka3 65. Ne3 Kb2 66. h5 Kc3 67. Kf4 Kd3 68. Rb7 b2 69. Rxb2 Kc3 70. Rc2+ Kd3 71. Rc4 Ke2
+72. Ke4 Kf2 73. Rc7 Kg3 74. Rd7 Kh4 75. Rxg7 Kg3 76. g5 hxg5 77. h6 Kf2 78. h7 g4 79. Rc7 Kg3
+80. h8=Q Kf2 81. Rc2+ Ke1 82. Qa1# 1-0
+
+[Event "Local match"]
+[Round "42"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbq1b1r/pppkppp1/3p3p/8/1P5P/2N2N2/P1PPPPPR/R1BQKB2 b Q - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Ke8 6. d4 Bg4 7. g3 c6 8. Bd2 Nd7 9. e3 d5 10. Be2 e6 11. Rb1 Qf6 12. Kf1 Bd6 13. a4 Nb6 14. Kg1
+a6 15. Be1 Qg6 16. b5 cxb5 17. axb5 a5 18. Ra1 a4 19. e4 dxe4 20. Nd2 Bxe2 21. Qxe2 f5 22. Nc4 Nxc4
+23. Qxc4 Kf7 24. b6 Rhc8 25. Qb5 Rc6 26. Rxa4 Rxa4 27. Qxa4 Rxb6 28. Qd7+ Be7 29. d5 Qf6 30. Kg2 Qe5
+31. Bd2 exd5 32. Nxd5 Rd6 33. Qxe7+ Qxe7 34. Nxe7 Rxd2 35. Nxf5 Rxc2 36. Rh1 Kg6 37. Ne3 Rb2 38. Rd1
+Rb4 39. Nd5 Rb2 40. Rd4 Kf5 41. Ne3+ Ke5 42. Rd7 Kf6 43. Rd6+ Kf7 44. Rd4 Rb5 45. Rc4 Re5 46. Rc7+
+Re7 47. Rc5 Ke6 48. Nf5 b6 49. Rb5 Rb7 50. g4 Kd7 51. Kg3 Kc6 52. Re5 e3 53. fxe3 Rf7 54. Nd4+ Kb7
+55. Re6 Ka6 56. e4 Rd7 57. Nf5 Ka5 58. e5 b5 59. Rd6 Rc7 60. e6 b4 61. e7 Rxe7 62. Nxe7 Ka4 63. Nd5
+b3 64. Rb6 Ka3 65. Ne3 Kb2 66. h5 Kc3 67. Kf4 Kd3 68. Rb7 b2 69. Rxb2 Kc3 70. Rc2+ Kd3 71. Rc4 Ke2
+72. Ke4 Kf2 73. Rc7 Kg3 74. Rd7 Kh4 75. Rxg7 Kg3 76. g5 hxg5 77. h6 Kf2 78. h7 g4 79. Rc7 Kg3
+80. h8=Q Kf2 81. Rc2+ Ke1 82. Qa1# 1-0
+
+[Event "Local match"]
+[Round "45"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "1rbqkbnr/p1p1pppp/8/1p1p4/6P1/N2P1P2/PPP1P1BP/R1BQK1NR w KQk - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. c3 e5 7. Nc2 Qh4+ 8. Kf1 h5 9. g5 Bd6 10. Qe1 Qxe1+ 11. Nxe1 Ne7 12. f4 exf4 13. d4 b4 14. Nd3 Ba6
+15. Nxf4 bxc3 16. bxc3 c6 17. Kf2 Ng6 18. Nd3 O-O 19. Nf3 Rfe8 20. Bh3 Re7 21. Re1 Bxd3 22. exd3 Rxe1
+23. Kxe1 Re8+ 24. Kd1 Bf4 25. Bd7 Re7 26. Bxc6 Bxc1 27. Rxc1 Nf4 28. Ne5 f6 29. gxf6 gxf6 30. Nd7 Re6
+31. Ba4 Kf7 32. Rc2 Nxd3 33. Bb5 Nf4 34. Rf2 Nh3 35. Rf5 Ng5 36. Kc2 h4 37. a4 h3 38. Bd3 Ke7
+39. Rxd5 Re1 40. Nxf6 Rg1 41. Rf5 Rg2+ 42. Kb3 Ne6 43. Ne4 Rxh2 44. d5 Nd8 45. d6+ Ke6 46. Rf8 Nb7
+47. Re8+ Kd5 48. d7 Na5+ 49. Ka3 Nb7 50. Rb8 Ke6 51. Rxb7 Ke7 52. Bb5 Rh1 53. Rb8 Rd1 54. Rh8 h2
+55. Rxh2 Ke6 56. Rh5 Rxd7 57. Bc4+ Ke7 58. Bb5 Rd5 59. Rxd5 Ke6 60. c4 a6 61. Rg5 Ke7 62. c5 Kd8
+63. Rg7 axb5 64. Kb4 Ke8 65. Nd6+ Kf8 66. Rf7+ Kg8 67. c6 bxa4 68. c7 Kh8 69. c8=Q# 1-0
+
+[Event "Local match"]
+[Round "46"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "1rbqkbnr/p1p1pppp/8/1p1p4/6P1/N2P1P2/PPP1P1BP/R1BQK1NR w KQk - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. c3 e5 7. Nc2 Qh4+ 8. Kf1 h5 9. g5 Bd6 10. Qe1 Qxe1+ 11. Nxe1 Ne7 12. f4 exf4 13. d4 b4 14. Nd3 Ba6
+15. Nxf4 bxc3 16. bxc3 c6 17. Kf2 Ng6 18. Nd3 O-O 19. Nf3 Rfe8 20. Bh3 Re7 21. Re1 Bxd3 22. exd3 Rxe1
+23. Kxe1 Re8+ 24. Kd1 Bf4 25. Bd7 Re7 26. Bxc6 Bxc1 27. Rxc1 Nf4 28. Ne5 f6 29. gxf6 gxf6 30. Nd7 Re6
+31. Ba4 Kf7 32. Rc2 Nxd3 33. Bb5 Nf4 34. Rf2 Nh3 35. Rf5 Ng5 36. Kc2 h4 37. a4 h3 38. Bd3 Ke7
+39. Rxd5 Re1 40. Nxf6 Rg1 41. Rf5 Rg2+ 42. Kb3 Ne6 43. Ne4 Rxh2 44. d5 Nd8 45. d6+ Ke6 46. Rf8 Nb7
+47. Re8+ Kd5 48. d7 Na5+ 49. Ka3 Nb7 50. Rb8 Ke6 51. Rxb7 Ke7 52. Bb5 Rh1 53. Rb8 Rd1 54. Rh8 h2
+55. Rxh2 Ke6 56. Rh5 Rxd7 57. Bc4+ Ke7 58. Bb5 Rd5 59. Rxd5 Ke6 60. c4 a6 61. Rg5 Ke7 62. c5 Kd8
+63. Rg7 axb5 64. Kb4 Ke8 65. Nd6+ Kf8 66. Rf7+ Kg8 67. c6 bxa4 68. c7 Kh8 69. c8=Q# 1-0
+
+[Event "Local match"]
+[Round "51"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r2qkbnr/pppp1pp1/7p/2n1P3/8/2P1B3/PP2PPPP/RN1QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... d5 6. Nf3 c6 7. g3 g5 8. Bh3 Na6 9. Nbd2 Bg7 10. Qb3 Qe7 11. c4 Qb4 12. cxd5 Qxb3 13. Nxb3 cxd5
+14. O-O Ne7 15. Nc5 Rb8 16. Nxa6 bxa6 17. Bxa7 O-O 18. Bxb8 Re8 19. e3 Nc6 20. Rad1 Nd4 21. Rxd4 h5
+22. Be6 Kh8 23. Nxg5 Bf8 24. Bc8 Kg8 25. Rxd5 Bc5 26. Bxa6 Bb6 27. Rd8 Bxe3 28. Be2 Rf8 29. e6 Bxg5
+30. Rxf8+ Kh7 31. Rxf7+ Kg8 32. Bd3 Bh6 33. Rc1 h4 34. Rc8+ Bf8 35. Rcxf8# 1-0
+
+[Event "Local match"]
+[Round "52"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r2qkbnr/pppp1pp1/7p/2n1P3/8/2P1B3/PP2PPPP/RN1QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... d5 6. Nf3 c6 7. g3 g5 8. Bh3 Na6 9. Nbd2 Bg7 10. Qb3 Qe7 11. c4 Qb4 12. cxd5 Qxb3 13. Nxb3 cxd5
+14. O-O Ne7 15. Nc5 Rb8 16. Nxa6 bxa6 17. Bxa7 O-O 18. Bxb8 Re8 19. e3 Nc6 20. Rad1 Nd4 21. Rxd4 h5
+22. Be6 Kh8 23. Nxg5 Bf8 24. Bc8 Kg8 25. Rxd5 Bc5 26. Bxa6 Bb6 27. Rd8 Bxe3 28. Be2 Rf8 29. e6 Bxg5
+30. Rxf8+ Kh7 31. Rxf7+ Kg8 32. Bd3 Bh6 33. Rc1 h4 34. Rc8+ Bf8 35. Rcxf8# 1-0
+
+[Event "Local match"]
+[Round "53"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp3p1p/2p1p3/3p2p1/1PP5/7P/P1QPPPP1/RNBK1BNR w kq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. Bb2 f6 7. cxd5 exd5 8. Nf3 Nd7 9. e3 Bxb4 10. Nxg5 Qe7 11. Nf3 Nc5 12. Nd4 O-O 13. Ke1 Bd7 14. Be2
+Qe4 15. Qxe4 Nxe4 16. a3 Bd6 17. Nb3 a5 18. a4 Be5 19. Nc3 f5 20. Nxe4 Bxb2 21. Rb1 fxe4 22. Nc5 Bf5
+23. Rxb2 Rf7 24. Rxb7 Rxb7 25. Nxb7 Rb8 26. Nxa5 Bd7 27. Rf1 Rb1+ 28. Bd1 c5 29. Ke2 c4 30. f3 Bc8
+31. fxe4 c3 32. dxc3 Ba6+ 33. c4 dxc4 34. Rf6 Rb2+ 35. Kf3 Bb5 36. axb5 Rf2+ 37. Kxf2 Kg7 38. e5 Kh8
+39. b6 h5 40. b7 Kh7 41. b8=Q c3 42. Qf8 h4 43. Rh6# 1-0
+
+[Event "Local match"]
+[Round "54"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pp3p1p/2p1p3/3p2p1/1PP5/7P/P1QPPPP1/RNBK1BNR w kq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. Bb2 f6 7. cxd5 exd5 8. Nf3 Nd7 9. e3 Bxb4 10. Nxg5 Qe7 11. Nf3 Nc5 12. Nd4 O-O 13. Ke1 Bd7 14. Be2
+Qe4 15. Qxe4 Nxe4 16. a3 Bd6 17. Nb3 a5 18. a4 Be5 19. Nc3 f5 20. Nxe4 Bxb2 21. Rb1 fxe4 22. Nc5 Bf5
+23. Rxb2 Rf7 24. Rxb7 Rxb7 25. Nxb7 Rb8 26. Nxa5 Bd7 27. Rf1 Rb1+ 28. Bd1 c5 29. Ke2 c4 30. f3 Bc8
+31. fxe4 c3 32. dxc3 Ba6+ 33. c4 dxc4 34. Rf6 Rb2+ 35. Kf3 Bb5 36. axb5 Rf2+ 37. Kxf2 Kg7 38. e5 Kh8
+39. b6 h5 40. b7 Kh7 41. b8=Q c3 42. Qf8 h4 43. Rh6# 1-0
+
+[Event "Local match"]
+[Round "59"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/1pp2p1p/p2p2p1/4p1N1/1P5P/8/PBPPPPP1/RN1QKB1R w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. e3 h6 7. Nf3 Bg7 8. c4 O-O 9. Nc3 c6 10. Be2 e4 11. Nd4 f5 12. a3 Qe7 13. d3 f4 14. dxe4 fxe3
+15. fxe3 a5 16. b5 Nd7 17. Qc2 Ne5 18. O-O-O Rf2 19. Rd2 Rxg2 20. h5 gxh5 21. Rxh5 Ng4 22. Nd1 Nf6
+23. Rh4 Ng4 24. Rh3 Rg1 25. Nf5 Bxf5 26. exf5 Nxe3 27. f6 Qe6 28. Rxe3 Qxe3 29. fxg7 h5 30. Qf5 h4
+31. bxc6 Qe5 32. Bxe5 b6 33. Qe6+ Kh7 34. Bd3+ Rg6 35. Qxg6+ Kg8 36. Qe6# 1-0
+
+[Event "Local match"]
+[Round "60"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/1pp2p1p/p2p2p1/4p1N1/1P5P/8/PBPPPPP1/RN1QKB1R w KQkq - 0 6"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+6. e3 h6 7. Nf3 Bg7 8. c4 O-O 9. Nc3 c6 10. Be2 e4 11. Nd4 f5 12. a3 Qe7 13. d3 f4 14. dxe4 fxe3
+15. fxe3 a5 16. b5 Nd7 17. Qc2 Ne5 18. O-O-O Rf2 19. Rd2 Rxg2 20. h5 gxh5 21. Rxh5 Ng4 22. Nd1 Nf6
+23. Rh4 Ng4 24. Rh3 Rg1 25. Nf5 Bxf5 26. exf5 Nxe3 27. f6 Qe6 28. Rxe3 Qxe3 29. fxg7 h5 30. Qf5 h4
+31. bxc6 Qe5 32. Bxe5 b6 33. Qe6+ Kh7 34. Bd3+ Rg6 35. Qxg6+ Kg8 36. Qe6# 1-0
+
+[Event "Local match"]
+[Round "47"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/ppp2ppp/3p4/4p3/P2P4/R7/1PP1PPPP/1NBQKBNR w Kkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Re3 Nf6 5. dxe5 Ng4 6. Rg3 Nxe5 7. e4 g6 8. Be2 a5 9. Nf3 Bg7 10. Nxe5 Bxe5 11. f4 Bg7 12. Nc3 O-O
+13. O-O f5 14. Bc4+ Kh8 15. Be3 fxe4 16. Bd4 Bf5 17. Bxg7+ Kxg7 18. Qd4+ Qf6 19. Qxf6+ Rxf6 20. Rg5
+h6 21. Rg3 c6 22. Re1 d5 23. Ba2 h5 24. Rg5 Kh6 25. h3 e3 26. Bxd5 cxd5 27. Nxd5 Rc6 28. Nxe3 Bxc2
+29. Nxc2 Rxc2 30. Re6 Rg8 31. Rb5 Rc4 32. f5 Rxa4 33. Rxb7 Rf4 34. Rb5 a4 35. Kh2 h4 36. Reb6 Rg7
+37. Ra6 Kh7 38. fxg6+ Rxg6 39. Rh5+ Kg7 40. Ra7+ Kg8 41. Ra8+ Kg7 42. Rha5 Rb4 43. R5a7+ Kf6 44. Rxa4
+Rxb2 45. R8a6+ Kg7 46. Rxg6+ Kxg6 47. Rxh4 Rc2 48. Rb4 Rc5 49. h4 Rc3 50. g3 Rc6 51. Kh3 Kh6 52. Rb5
+Rc3 53. Rf5 Rb3 54. Kg4 Rd3 55. h5 Rd4+ 56. Rf4 Rd2 57. Rf6+ Kh7 58. Kg5 Rd7 59. g4 Rg7+ 60. Rg6 Rb7
+61. Rh6+ Kg7 62. Rg6+ Kh7 63. Rh6+ Kg7 64. Rf6 Kh7 65. h6 Rd7 66. Kh5 Rd5+ 67. g5 Rc5 68. Rf7+ Kg8
+69. Rf6 Kh7 70. Ra6 Rb5 71. Ra7+ Kg8 72. Rg7+ Kh8 73. Re7 Kg8 74. Kg6 Rb6+ 75. Kf5 Rb1 76. Kg4 Ra1
+77. Kh5 Ra5 78. Kg6 Ra6+ 79. Kf5 Ra1 80. Rg7+ Kh8 81. Rf7 Kg8 82. Kg6 Ra6+ 83. Rf6 Ra8 84. Rb6 Kh8
+85. Rb5 Rc8 86. Kh5 Kg8 87. g6 Re8 88. Kg4 Rf8 89. Re5 Rd8 90. Kg5 Rb8 91. h7+ Kg7 92. Re7+ Kh8
+93. Kh6 Rg8 94. hxg8=Q+ Kxg8 95. Re8# 1-0
+
+[Event "Local match"]
+[Round "48"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/ppp2ppp/3p4/4p3/P2P4/R7/1PP1PPPP/1NBQKBNR w Kkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Re3 Nf6 5. dxe5 Ng4 6. Rg3 Nxe5 7. e4 g6 8. Be2 a5 9. Nf3 Bg7 10. Nxe5 Bxe5 11. f4 Bg7 12. Nc3 O-O
+13. O-O f5 14. Bc4+ Kh8 15. Be3 fxe4 16. Bd4 Bf5 17. Bxg7+ Kxg7 18. Qd4+ Qf6 19. Qxf6+ Rxf6 20. Rg5
+h6 21. Rg3 c6 22. Re1 d5 23. Ba2 h5 24. Rg5 Kh6 25. h3 e3 26. Bxd5 cxd5 27. Nxd5 Rc6 28. Nxe3 Bxc2
+29. Nxc2 Rxc2 30. Re6 Rg8 31. Rb5 Rc4 32. f5 Rxa4 33. Rxb7 Rf4 34. Rb5 a4 35. Kh2 h4 36. Reb6 Rg7
+37. Ra6 Kh7 38. fxg6+ Rxg6 39. Rh5+ Kg7 40. Ra7+ Kg8 41. Ra8+ Kg7 42. Rha5 Rb4 43. R5a7+ Kf6 44. Rxa4
+Rxb2 45. R8a6+ Kg7 46. Rxg6+ Kxg6 47. Rxh4 Rc2 48. Rb4 Rc5 49. h4 Rc3 50. g3 Rc6 51. Kh3 Kh6 52. Rb5
+Rc3 53. Rf5 Rb3 54. Kg4 Rd3 55. h5 Rd4+ 56. Rf4 Rd2 57. Rf6+ Kh7 58. Kg5 Rd7 59. g4 Rg7+ 60. Rg6 Rb7
+61. Rh6+ Kg7 62. Rg6+ Kh7 63. Rh6+ Kg7 64. Rf6 Kh7 65. h6 Rd7 66. Kh5 Rd5+ 67. g5 Rc5 68. Rf7+ Kg8
+69. Rf6 Kh7 70. Ra6 Rb5 71. Ra7+ Kg8 72. Rg7+ Kh8 73. Re7 Kg8 74. Kg6 Rb6+ 75. Kf5 Rb1 76. Kg4 Ra1
+77. Kh5 Ra5 78. Kg6 Ra6+ 79. Kf5 Ra1 80. Rg7+ Kh8 81. Rf7 Kg8 82. Kg6 Ra6+ 83. Rf6 Ra8 84. Rb6 Kh8
+85. Rb5 Rc8 86. Kh5 Kg8 87. g6 Re8 88. Kg4 Rf8 89. Re5 Rd8 90. Kg5 Rb8 91. h7+ Kg7 92. Re7+ Kh8
+93. Kh6 Rg8 94. hxg8=Q+ Kxg8 95. Re8# 1-0
+
+[Event "Local match"]
+[Round "49"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/p1ppp1p1/8/1N3p1p/1P6/2P5/PB1PPPPP/R2QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... e6 6. Nh3 Rh7 7. e4 fxe4 8. Qe2 d5 9. f3 a6 10. Nd4 e5 11. Ne6 Qe7 12. Nxf8 Rh8 13. fxe4 Qxb4
+14. cxb4 Rh7 15. Qxh5+ Kxf8 16. Qxe5 Rh4 17. Qxg7+ Ke8 18. Bb5+ c6 19. Bxc6+ Nxc6 20. Qxg8+ Kd7
+21. Qf7+ Ne7 22. exd5 Rh7 23. Qe6+ Kd8 24. d3 Ng6 25. Qb6+ Kc8 26. d6 Raa7 27. Kd1 Rac7 28. Bg7 Rc1+
+29. Kd2 Rc6 30. d7+ Kxd7 31. Qb7+ Kd6 32. Qb8+ Rc7 33. g4 Rh5 34. Qa8 a5 35. Bf8+ Kd7 36. Qe8+ Kxe8
+37. gxh5 Nxf8 38. a3 Rc1 39. Kxc1 Kd7 40. Ng1 Ng6 41. Kb1 axb4 42. h6 Kc6 43. a4 Kb6 44. a5+ Ka6
+45. d4 Nh8 46. d5 b3 47. h3 Nf7 48. h7 Nh8 49. d6 Kb7 50. d7 Nf7 51. a6+ Kb6 52. a7 Kc5 53. d8=Q Nxd8
+54. a8=Q Ne6 55. Qa3+ Kd5 56. h8=Q Nc7 57. Qa5+ Nb5 58. Qxb5+ Ke6 59. Qg7 b2 60. Qbe5# 1-0
+
+[Event "Local match"]
+[Round "50"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/p1ppp1p1/8/1N3p1p/1P6/2P5/PB1PPPPP/R2QKBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... e6 6. Nh3 Rh7 7. e4 fxe4 8. Qe2 d5 9. f3 a6 10. Nd4 e5 11. Ne6 Qe7 12. Nxf8 Rh8 13. fxe4 Qxb4
+14. cxb4 Rh7 15. Qxh5+ Kxf8 16. Qxe5 Rh4 17. Qxg7+ Ke8 18. Bb5+ c6 19. Bxc6+ Nxc6 20. Qxg8+ Kd7
+21. Qf7+ Ne7 22. exd5 Rh7 23. Qe6+ Kd8 24. d3 Ng6 25. Qb6+ Kc8 26. d6 Raa7 27. Kd1 Rac7 28. Bg7 Rc1+
+29. Kd2 Rc6 30. d7+ Kxd7 31. Qb7+ Kd6 32. Qb8+ Rc7 33. g4 Rh5 34. Qa8 a5 35. Bf8+ Kd7 36. Qe8+ Kxe8
+37. gxh5 Nxf8 38. a3 Rc1 39. Kxc1 Kd7 40. Ng1 Ng6 41. Kb1 axb4 42. h6 Kc6 43. a4 Kb6 44. a5+ Ka6
+45. d4 Nh8 46. d5 b3 47. h3 Nf7 48. h7 Nh8 49. d6 Kb7 50. d7 Nf7 51. a6+ Kb6 52. a7 Kc5 53. d8=Q Nxd8
+54. a8=Q Ne6 55. Qa3+ Kd5 56. h8=Q Nc7 57. Qa5+ Nb5 58. Qxb5+ Ke6 59. Qg7 b2 60. Qbe5# 1-0
+
+[Event "Local match"]
+[Round "55"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/p1pp1p1p/8/1p2p1p1/6P1/3PB2N/PPP1PP1P/RN1QKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... h6 5. Bg2 d5 6. f3 Ne7 7. d4 Bg7 8. dxe5 c6 9. Nf2 Ng6 10. Bd4 O-O 11. Nd3 Re8 12. c3 Nxe5
+13. Nxe5 Bxe5 14. Nd2 Bxd4 15. cxd4 f5 16. Qc2 Qe7 17. Nb3 Bd7 18. Nc5 Rad8 19. Nxd7 Rxd7 20. gxf5
+Qe3 21. Rd1 Rd6 22. Rd3 Qf4 23. O-O Qxf5 24. e4 Qg6 25. e5 Rde6 26. Bh3 b4 27. Bxe6+ Rxe6 28. Rd2
+Qxc2 29. Rxc2 Kf7 30. f4 gxf4 31. Rxf4+ Ke7 32. Kg2 Rg6+ 33. Kh3 h5 34. Kh4 Kd7 35. Kxh5 Rg1 36. Rf7+
+Kd8 37. Rxc6 Rh1 38. h4 Rc1 39. Rg6 Ke8 40. e6 Rg1 41. Rxg1 Kd8 42. Rg8# 1-0
+
+[Event "Local match"]
+[Round "56"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkbnr/p1pp1p1p/8/1p2p1p1/6P1/3PB2N/PPP1PP1P/RN1QKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... h6 5. Bg2 d5 6. f3 Ne7 7. d4 Bg7 8. dxe5 c6 9. Nf2 Ng6 10. Bd4 O-O 11. Nd3 Re8 12. c3 Nxe5
+13. Nxe5 Bxe5 14. Nd2 Bxd4 15. cxd4 f5 16. Qc2 Qe7 17. Nb3 Bd7 18. Nc5 Rad8 19. Nxd7 Rxd7 20. gxf5
+Qe3 21. Rd1 Rd6 22. Rd3 Qf4 23. O-O Qxf5 24. e4 Qg6 25. e5 Rde6 26. Bh3 b4 27. Bxe6+ Rxe6 28. Rd2
+Qxc2 29. Rxc2 Kf7 30. f4 gxf4 31. Rxf4+ Ke7 32. Kg2 Rg6+ 33. Kh3 h5 34. Kh4 Kd7 35. Kxh5 Rg1 36. Rf7+
+Kd8 37. Rxc6 Rh1 38. h4 Rc1 39. Rg6 Ke8 40. e6 Rg1 41. Rxg1 Kd8 42. Rg8# 1-0
+
+[Event "Local match"]
+[Round "63"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r2qkbnr/pp1ppppp/n1p5/8/4PPP1/2P5/PPQP3P/RNB1KBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Nc7 6. Nf3 e6 7. h3 Ne7 8. d3 g6 9. Be3 Bh6 10. Nbd2 O-O 11. c4 e5 12. Nxe5 f6 13. Nef3 d5
+14. g5 Bg7 15. gxf6 Rxf6 16. O-O-O Ne6 17. d4 Nxf4 18. e5 Rf8 19. Kb1 Nh5 20. Bd3 Nf5 21. Bxf5 Rxf5
+22. Rhg1 a5 23. Rg4 Qd7 24. Nh4 Rf7 25. Ndf3 Raf8 26. Ng5 Rf1 27. Nxh7 Kxh7 28. Nxg6 Rxd1+ 29. Qxd1
+Qf5+ 30. Kc1 Rf7 31. cxd5 cxd5 32. Rg5 Qf3 33. Rxh5+ Kxg6 34. Qg1+ Qg2 35. Qxg2+ Kxh5 36. Qg5# 1-0
+
+[Event "Local match"]
+[Round "64"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r2qkbnr/pp1ppppp/n1p5/8/4PPP1/2P5/PPQP3P/RNB1KBNR b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Nc7 6. Nf3 e6 7. h3 Ne7 8. d3 g6 9. Be3 Bh6 10. Nbd2 O-O 11. c4 e5 12. Nxe5 f6 13. Nef3 d5
+14. g5 Bg7 15. gxf6 Rxf6 16. O-O-O Ne6 17. d4 Nxf4 18. e5 Rf8 19. Kb1 Nh5 20. Bd3 Nf5 21. Bxf5 Rxf5
+22. Rhg1 a5 23. Rg4 Qd7 24. Nh4 Rf7 25. Ndf3 Raf8 26. Ng5 Rf1 27. Nxh7 Kxh7 28. Nxg6 Rxd1+ 29. Qxd1
+Qf5+ 30. Kc1 Rf7 31. cxd5 cxd5 32. Rg5 Qf3 33. Rxh5+ Kxg6 34. Qg1+ Qg2 35. Qxg2+ Kxh5 36. Qg5# 1-0
+
+[Event "Local match"]
+[Round "57"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1p1ppp1p/p7/2p3p1/8/NP1P4/P1PBPPPP/R2QKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bg7 5. c3 e6 6. g3 d5 7. h4 gxh4 8. Rxh4 Ne7 9. Rh5 Nd7 10. Nf3 Nf6 11. Rh1 h5 12. Qc1 Ng4
+13. Nc2 Qd6 14. d4 cxd4 15. cxd4 Nf5 16. Bf4 Qc6 17. Qd2 Rc8 18. Rc1 Qc3 19. Qxc3 Rxc3 20. Bd2 Rc6
+21. e3 Nd6 22. Bd3 Bf6 23. Nh2 Nxh2 24. Rxh2 Bd8 25. f3 Nf5 26. Kf2 h4 27. g4 Ng3 28. e4 dxe4
+29. fxe4 e5 30. d5 Rc5 31. Kf3 Be7 32. Re1 b5 33. Nb4 f6 34. Nxa6 Rc8 35. Bxb5+ Kf7 36. Rc1 Rxc1
+37. Bxc1 Rc8 38. Bc4 Nf1 39. Rh1 Ba3 40. Rxf1 Bxc1 41. Rxc1 Kg7 42. Rh1 Kf7 43. d6+ Rxc4 44. bxc4 Ke6
+45. Nb8 Kf7 46. d7 Ke7 47. Rxh4 f5 48. gxf5 Kd6 49. d8=Q+ Kc5 50. Nd7+ Kxc4 51. f6 Kc3 52. f7 Kd2
+53. f8=Q Kc1 54. Qb4 Kd1 55. Nxe5+ Kc2 56. Qdd2# 1-0
+
+[Event "Local match"]
+[Round "58"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkbnr/1p1ppp1p/p7/2p3p1/8/NP1P4/P1PBPPPP/R2QKBNR b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bg7 5. c3 e6 6. g3 d5 7. h4 gxh4 8. Rxh4 Ne7 9. Rh5 Nd7 10. Nf3 Nf6 11. Rh1 h5 12. Qc1 Ng4
+13. Nc2 Qd6 14. d4 cxd4 15. cxd4 Nf5 16. Bf4 Qc6 17. Qd2 Rc8 18. Rc1 Qc3 19. Qxc3 Rxc3 20. Bd2 Rc6
+21. e3 Nd6 22. Bd3 Bf6 23. Nh2 Nxh2 24. Rxh2 Bd8 25. f3 Nf5 26. Kf2 h4 27. g4 Ng3 28. e4 dxe4
+29. fxe4 e5 30. d5 Rc5 31. Kf3 Be7 32. Re1 b5 33. Nb4 f6 34. Nxa6 Rc8 35. Bxb5+ Kf7 36. Rc1 Rxc1
+37. Bxc1 Rc8 38. Bc4 Nf1 39. Rh1 Ba3 40. Rxf1 Bxc1 41. Rxc1 Kg7 42. Rh1 Kf7 43. d6+ Rxc4 44. bxc4 Ke6
+45. Nb8 Kf7 46. d7 Ke7 47. Rxh4 f5 48. gxf5 Kd6 49. d8=Q+ Kc5 50. Nd7+ Kxc4 51. f6 Kc3 52. f7 Kd2
+53. f8=Q Kc1 54. Qb4 Kd1 55. Nxe5+ Kc2 56. Qdd2# 1-0
+
+[Event "Local match"]
+[Round "61"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnb1kb1r/p1ppqppp/1p2p3/8/1PP5/8/P2PPPPP/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. a3 Nc6 5. e3 Bb7 6. Nf3 d6 7. Bb2 a5 8. b5 Na7 9. Be2 O-O-O 10. O-O Kb8 11. a4 e5 12. Nc3 g6
+13. Nd5 Qe6 14. d4 Bg7 15. Qc2 f5 16. Nd2 h5 17. h3 g5 18. Ba3 exd4 19. Bb2 g4 20. Bd3 gxh3 21. Bxf5
+Qg8 22. Bxh3 d3 23. Qb3 Bxb2 24. Qxb2 Bxd5 25. cxd5 Qxd5 26. Rad1 Nc8 27. Qb3 Ne7 28. Nc4 Rdf8 29. f4
+Nf5 30. Bxf5 Qxf5 31. Qxd3 Qg4 32. Qe4 Re8 33. Qf3 Reg8 34. Rd4 Qg7 35. f5 h4 36. f6 Qf7 37. Nxd6
+cxd6 38. Rxd6 Qc7 39. Rc6 Rg3 40. Qd5 Qd8 41. Rd6 Qc7 42. f7 Rxg2+ 43. Kxg2 h3+ 44. Kh1 Qb7 45. f8=Q+
+Rxf8 46. Rxf8+ Qc8 47. Rd7 Qxf8 48. Qb7# 1-0
+
+[Event "Local match"]
+[Round "62"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnb1kb1r/p1ppqppp/1p2p3/8/1PP5/8/P2PPPPP/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. a3 Nc6 5. e3 Bb7 6. Nf3 d6 7. Bb2 a5 8. b5 Na7 9. Be2 O-O-O 10. O-O Kb8 11. a4 e5 12. Nc3 g6
+13. Nd5 Qe6 14. d4 Bg7 15. Qc2 f5 16. Nd2 h5 17. h3 g5 18. Ba3 exd4 19. Bb2 g4 20. Bd3 gxh3 21. Bxf5
+Qg8 22. Bxh3 d3 23. Qb3 Bxb2 24. Qxb2 Bxd5 25. cxd5 Qxd5 26. Rad1 Nc8 27. Qb3 Ne7 28. Nc4 Rdf8 29. f4
+Nf5 30. Bxf5 Qxf5 31. Qxd3 Qg4 32. Qe4 Re8 33. Qf3 Reg8 34. Rd4 Qg7 35. f5 h4 36. f6 Qf7 37. Nxd6
+cxd6 38. Rxd6 Qc7 39. Rc6 Rg3 40. Qd5 Qd8 41. Rd6 Qc7 42. f7 Rxg2+ 43. Kxg2 h3+ 44. Kh1 Qb7 45. f8=Q+
+Rxf8 46. Rxf8+ Qc8 47. Rd7 Qxf8 48. Qb7# 1-0
+
+[Event "Local match"]
+[Round "65"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/2ppp1pp/pp3p2/8/4P3/P1P2N2/1P1P1PPP/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bb7 5. Qc2 e6 6. d4 g6 7. b4 d6 8. Bc4 Qe7 9. O-O Nd7 10. Qa2 Bxe4 11. Bxe6 Bxf3 12. gxf3 O-O-O
+13. a4 Re8 14. Re1 Kb8 15. f4 Ne5 16. dxe5 Qxe6 17. Qxe6 Rxe6 18. Nd2 Bg7 19. Nf3 fxe5 20. fxe5 Rhe8
+21. Nd4 Bxe5 22. Nxe6 Bxc3 23. Bb2 Bxb2 24. Ng5 Rh8 25. Rad1 h6 26. Nf3 Bc3 27. Re4 g5 28. Rd3 Ba1
+29. Re1 Bb2 30. Re7 Rc8 31. a5 g4 32. Nd4 c5 33. bxc5 dxc5 34. Ne6 Bf6 35. Rf7 Bg5 36. Rdd7 Rg8
+37. Rb7+ Ka8 38. Ra7+ Kb8 39. Rfb7+ Kc8 40. Rh7 Kb8 41. Rab7+ Ka8 42. Ra7+ Kb8 43. Rab7+ Ka8 44. Rxb6
+Bd8 45. Rxa6+ Kb8 46. Rha7 c4 47. Ra8+ Kb7 48. Nc5+ Kc7 49. R8a7+ Kc8 50. Rb7 Bc7 51. Ra8+ Bb8
+52. Raxb8# 1-0
+
+[Event "Local match"]
+[Round "66"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/2ppp1pp/pp3p2/8/4P3/P1P2N2/1P1P1PPP/RNBQKB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... Bb7 5. Qc2 e6 6. d4 g6 7. b4 d6 8. Bc4 Qe7 9. O-O Nd7 10. Qa2 Bxe4 11. Bxe6 Bxf3 12. gxf3 O-O-O
+13. a4 Re8 14. Re1 Kb8 15. f4 Ne5 16. dxe5 Qxe6 17. Qxe6 Rxe6 18. Nd2 Bg7 19. Nf3 fxe5 20. fxe5 Rhe8
+21. Nd4 Bxe5 22. Nxe6 Bxc3 23. Bb2 Bxb2 24. Ng5 Rh8 25. Rad1 h6 26. Nf3 Bc3 27. Re4 g5 28. Rd3 Ba1
+29. Re1 Bb2 30. Re7 Rc8 31. a5 g4 32. Nd4 c5 33. bxc5 dxc5 34. Ne6 Bf6 35. Rf7 Bg5 36. Rdd7 Rg8
+37. Rb7+ Ka8 38. Ra7+ Kb8 39. Rfb7+ Kc8 40. Rh7 Kb8 41. Rab7+ Ka8 42. Ra7+ Kb8 43. Rab7+ Ka8 44. Rxb6
+Bd8 45. Rxa6+ Kb8 46. Rha7 c4 47. Ra8+ Kb7 48. Nc5+ Kc7 49. R8a7+ Kc8 50. Rb7 Bc7 51. Ra8+ Bb8
+52. Raxb8# 1-0
+
+[Event "Local match"]
+[Round "67"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/p1pppp1p/5n2/1p4p1/5P2/N6P/PPPPP1P1/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. fxg5 Ne4 5. Nxb5 c6 6. Nc3 Ng3 7. Rh2 h6 8. d4 Qc7 9. Nf3 hxg5 10. Bxg5 f6 11. Be3 d5 12. Bf2 Rb8
+13. e3 Nxf1 14. Kxf1 Rxb2 15. Qd3 e6 16. Nd1 Rb7 17. h4 Bd6 18. Rh3 Qh7 19. Qc3 Bd7 20. a3 Qg6 21. a4
+a5 22. Qxa5 Qxc2 23. Ne1 Qb3 24. Qa6 e5 25. Rf3 e4 26. Rxf6 Rb6 27. Qe2 Be7 28. a5 Rb8 29. Rg6 Qb5
+30. Qxb5 Rxb5 31. g4 Bxh4 32. Bxh4 Rxh4 33. a6 Kf7 34. Rd6 Bxg4 35. a7 Rh1+ 36. Kg2 Rh8 37. a8=Q Rxa8
+38. Rxa8 Be6 39. Ra7+ Kf6 40. Nc3 Rb3 41. Rxc6 Kf5 42. Kg3 Kf6 43. Ng2 Rb8 44. Nf4 Rg8+ 45. Kf2 Rd8
+46. Rxe6+ Kf5 47. Rf7+ Kg4 48. Rg6+ Kh4 49. Rh7# 1-0
+
+[Event "Local match"]
+[Round "68"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/p1pppp1p/5n2/1p4p1/5P2/N6P/PPPPP1P1/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. fxg5 Ne4 5. Nxb5 c6 6. Nc3 Ng3 7. Rh2 h6 8. d4 Qc7 9. Nf3 hxg5 10. Bxg5 f6 11. Be3 d5 12. Bf2 Rb8
+13. e3 Nxf1 14. Kxf1 Rxb2 15. Qd3 e6 16. Nd1 Rb7 17. h4 Bd6 18. Rh3 Qh7 19. Qc3 Bd7 20. a3 Qg6 21. a4
+a5 22. Qxa5 Qxc2 23. Ne1 Qb3 24. Qa6 e5 25. Rf3 e4 26. Rxf6 Rb6 27. Qe2 Be7 28. a5 Rb8 29. Rg6 Qb5
+30. Qxb5 Rxb5 31. g4 Bxh4 32. Bxh4 Rxh4 33. a6 Kf7 34. Rd6 Bxg4 35. a7 Rh1+ 36. Kg2 Rh8 37. a8=Q Rxa8
+38. Rxa8 Be6 39. Ra7+ Kf6 40. Nc3 Rb3 41. Rxc6 Kf5 42. Kg3 Kf6 43. Ng2 Rb8 44. Nf4 Rg8+ 45. Kf2 Rd8
+46. Rxe6+ Kf5 47. Rf7+ Kg4 48. Rg6+ Kh4 49. Rh7# 1-0
+
+[Event "Local match"]
+[Round "73"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qk1nr/ppp2ppp/4p3/3p2B1/P7/b1PP3N/1P2PPPP/RN1QKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Be7 6. Bf4 Nf6 7. g3 c5 8. Bg2 Qb6 9. Qc2 Nc6 10. O-O O-O 11. e4 Rad8 12. Nd2 Rfe8 13. Rfe1 Bf8
+14. exd5 exd5 15. Bg5 Ne5 16. Nf4 d4 17. Re2 Ng6 18. Nc4 Qc7 19. Rxe8 Rxe8 20. Nxg6 hxg6 21. Qb3 dxc3
+22. bxc3 b6 23. h3 Qc8 24. Bf4 Nh5 25. Be3 Qd8 26. d4 Nf6 27. Rd1 cxd4 28. cxd4 Qd7 29. d5 Ne4 30. d6
+Re6 31. Bf4 Nxd6 32. Nxd6 Bxd6 33. Qd5 Qxa4 34. Bxd6 Qd7 35. Bf4 Qxd5 36. Bxd5 Re2 37. Bc6 a5 38. Rd7
+f6 39. Rb7 Rb2 40. Be3 b5 41. Rxb5 Rxb5 42. Bxb5 g5 43. Bb6 a4 44. Bxa4 Kf7 45. Bc5 Ke6 46. Kg2 f5
+47. Bb4 Kd5 48. Bf8 Ke5 49. Bxg7+ Kd6 50. h4 f4 51. h5 Kc5 52. h6 Kb4 53. h7 Kxa4 54. h8=Q Kb5
+55. Qa8 Kc4 56. Qa5 f3+ 57. Kh2 g4 58. Kh1 Kd3 59. Qb4 Ke2 60. Qb2+ Kd3 61. Qa2 Ke4 62. Qc4+ Kf5
+63. Qc6 Kg5 64. Qf6+ Kh5 65. Qh6# 1-0
+
+[Event "Local match"]
+[Round "74"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qk1nr/ppp2ppp/4p3/3p2B1/P7/b1PP3N/1P2PPPP/RN1QKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5... Be7 6. Bf4 Nf6 7. g3 c5 8. Bg2 Qb6 9. Qc2 Nc6 10. O-O O-O 11. e4 Rad8 12. Nd2 Rfe8 13. Rfe1 Bf8
+14. exd5 exd5 15. Bg5 Ne5 16. Nf4 d4 17. Re2 Ng6 18. Nc4 Qc7 19. Rxe8 Rxe8 20. Nxg6 hxg6 21. Qb3 dxc3
+22. bxc3 b6 23. h3 Qc8 24. Bf4 Nh5 25. Be3 Qd8 26. d4 Nf6 27. Rd1 cxd4 28. cxd4 Qd7 29. d5 Ne4 30. d6
+Re6 31. Bf4 Nxd6 32. Nxd6 Bxd6 33. Qd5 Qxa4 34. Bxd6 Qd7 35. Bf4 Qxd5 36. Bxd5 Re2 37. Bc6 a5 38. Rd7
+f6 39. Rb7 Rb2 40. Be3 b5 41. Rxb5 Rxb5 42. Bxb5 g5 43. Bb6 a4 44. Bxa4 Kf7 45. Bc5 Ke6 46. Kg2 f5
+47. Bb4 Kd5 48. Bf8 Ke5 49. Bxg7+ Kd6 50. h4 f4 51. h5 Kc5 52. h6 Kb4 53. h7 Kxa4 54. h8=Q Kb5
+55. Qa8 Kc4 56. Qa5 f3+ 57. Kh2 g4 58. Kh1 Kd3 59. Qb4 Ke2 60. Qb2+ Kd3 61. Qa2 Ke4 62. Qc4+ Kf5
+63. Qc6 Kg5 64. Qf6+ Kh5 65. Qh6# 1-0
+
+[Event "Local match"]
+[Round "71"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/ppp1pppp/8/3p4/6P1/7N/PPPPPP1P/RNBQKBR1 w Qkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. d4 e6 5. Bf4 Ne7 6. Nc3 c5 7. e3 Ng6 8. Bg3 cxd4 9. exd4 Nd7 10. Qe2 O-O 11. f4 b5 12. Nxb5 Ba6
+13. a4 Nf6 14. Nf2 Qb6 15. Qd2 Rfc8 16. Be2 Re8 17. g5 Nd7 18. h4 Ne7 19. Nd1 g6 20. h5 Nf5 21. Bf2
+Nf8 22. Ne3 Nxe3 23. Qxe3 gxh5 24. O-O-O Rec8 25. Kb1 Ng6 26. Bd3 Bxb5 27. axb5 Rab8 28. Bg3 Rb7
+29. f5 exf5 30. Qf3 a6 31. Rh1 f4 32. Bxf4 h4 33. Qxd5 Rd8 34. Qf3 axb5 35. Bxg6 fxg6 36. Rxh4 Rf7
+37. d5 Ra8 38. d6 Qa6 39. Qa3 Qc6 40. Qb3 Qa6 41. c3 Qa1+ 42. Kc2 Qa7 43. Rd4 Qd7 44. Qd5 Re8 45. Kb3
+Re6 46. Re4 Rxe4 47. Qxe4 Rf8 48. Qd5+ Qf7 49. Qxf7+ Rxf7 50. Be5 Kf8 51. Kb4 Ke8 52. Kxb5 Kd7 53. c4
+Ke6 54. Kc6 Kxe5 55. d7 Rf8 56. Rxh7 Rd8 57. c5 Ke4 58. Kd6 Rxd7+ 59. Rxd7 Kd4 60. c6 Ke4 61. b3 Kd4
+62. Re7 Kc3 63. Ra7 Kd2 64. Re7 Kd3 65. c7 Kc3 66. b4 Kc4 67. Re4+ Kc3 68. Re5 Kd4 69. b5 Kd3 70. Kd5
+Kc3 71. b6 Kc2 72. b7 Kc3 73. b8=Q Kd3 74. c8=Q Kd2 75. Qb2+ Kd1 76. Qd4# 1-0
+
+[Event "Local match"]
+[Round "72"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqk1nr/ppp1pppp/8/3p4/6P1/7N/PPPPPP1P/RNBQKBR1 w Qkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. d4 e6 5. Bf4 Ne7 6. Nc3 c5 7. e3 Ng6 8. Bg3 cxd4 9. exd4 Nd7 10. Qe2 O-O 11. f4 b5 12. Nxb5 Ba6
+13. a4 Nf6 14. Nf2 Qb6 15. Qd2 Rfc8 16. Be2 Re8 17. g5 Nd7 18. h4 Ne7 19. Nd1 g6 20. h5 Nf5 21. Bf2
+Nf8 22. Ne3 Nxe3 23. Qxe3 gxh5 24. O-O-O Rec8 25. Kb1 Ng6 26. Bd3 Bxb5 27. axb5 Rab8 28. Bg3 Rb7
+29. f5 exf5 30. Qf3 a6 31. Rh1 f4 32. Bxf4 h4 33. Qxd5 Rd8 34. Qf3 axb5 35. Bxg6 fxg6 36. Rxh4 Rf7
+37. d5 Ra8 38. d6 Qa6 39. Qa3 Qc6 40. Qb3 Qa6 41. c3 Qa1+ 42. Kc2 Qa7 43. Rd4 Qd7 44. Qd5 Re8 45. Kb3
+Re6 46. Re4 Rxe4 47. Qxe4 Rf8 48. Qd5+ Qf7 49. Qxf7+ Rxf7 50. Be5 Kf8 51. Kb4 Ke8 52. Kxb5 Kd7 53. c4
+Ke6 54. Kc6 Kxe5 55. d7 Rf8 56. Rxh7 Rd8 57. c5 Ke4 58. Kd6 Rxd7+ 59. Rxd7 Kd4 60. c6 Ke4 61. b3 Kd4
+62. Re7 Kc3 63. Ra7 Kd2 64. Re7 Kd3 65. c7 Kc3 66. b4 Kc4 67. Re4+ Kc3 68. Re5 Kd4 69. b5 Kd3 70. Kd5
+Kc3 71. b6 Kc2 72. b7 Kc3 73. b8=Q Kd3 74. c8=Q Kd2 75. Qb2+ Kd1 76. Qd4# 1-0
+
+[Event "Local match"]
+[Round "79"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1kbnr/ppp3pp/3ppq2/5pN1/8/4P3/PPPP1PPP/RNBQKBR1 w Qkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. h4 h6 6. Nf3 g5 7. hxg5 hxg5 8. g4 Nh6 9. gxf5 g4 10. Nd4 exf5 11. Nc3 Qf7 12. Qe2 Bd7 13. b3
+O-O-O 14. Bb2 f4 15. O-O-O c5 16. Ndb5 a6 17. Na3 Bc6 18. Qd3 Bg7 19. Nc4 Kb8 20. Na5 Bf3 21. Be2
+Bxe2 22. Nxe2 f3 23. Nf4 Qe7 24. Nc4 Bxb2+ 25. Kxb2 b5 26. Qc3 bxc4 27. Ng6 Qh7 28. Nxh8 Qxh8
+29. Qxh8 Rxh8 30. bxc4 Rg8 31. Kc3 Nf5 32. Rdf1 a5 33. Kd3 Ne7 34. Rb1+ Kc7 35. Rh1 Nc6 36. Rh7+ Kc8
+37. Ke4 g3 38. Rg1 g2 39. Kxf3 Ne5+ 40. Ke2 Nxc4 41. Rh2 Na3 42. c3 Kd7 43. Rhxg2 Rb8 44. f4 Rb2
+45. f5 Nc4 46. Kd3 d5 47. e4 Kc6 48. f6 Kd6 49. exd5 Ne5+ 50. Ke4 Nd7 51. f7 Rxa2 52. Rg8 Rxd2
+53. Rd8 Re2+ 54. Kf3 Rc2 55. f8=Q+ Kxd5 56. Qf7+ Kc6 57. Qxd7+ Kb6 58. Rg6# 1-0
+
+[Event "Local match"]
+[Round "80"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1b1kbnr/ppp3pp/3ppq2/5pN1/8/4P3/PPPP1PPP/RNBQKBR1 w Qkq - 0 5"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+5. h4 h6 6. Nf3 g5 7. hxg5 hxg5 8. g4 Nh6 9. gxf5 g4 10. Nd4 exf5 11. Nc3 Qf7 12. Qe2 Bd7 13. b3
+O-O-O 14. Bb2 f4 15. O-O-O c5 16. Ndb5 a6 17. Na3 Bc6 18. Qd3 Bg7 19. Nc4 Kb8 20. Na5 Bf3 21. Be2
+Bxe2 22. Nxe2 f3 23. Nf4 Qe7 24. Nc4 Bxb2+ 25. Kxb2 b5 26. Qc3 bxc4 27. Ng6 Qh7 28. Nxh8 Qxh8
+29. Qxh8 Rxh8 30. bxc4 Rg8 31. Kc3 Nf5 32. Rdf1 a5 33. Kd3 Ne7 34. Rb1+ Kc7 35. Rh1 Nc6 36. Rh7+ Kc8
+37. Ke4 g3 38. Rg1 g2 39. Kxf3 Ne5+ 40. Ke2 Nxc4 41. Rh2 Na3 42. c3 Kd7 43. Rhxg2 Rb8 44. f4 Rb2
+45. f5 Nc4 46. Kd3 d5 47. e4 Kc6 48. f6 Kd6 49. exd5 Ne5+ 50. Ke4 Nd7 51. f7 Rxa2 52. Rg8 Rxd2
+53. Rd8 Re2+ 54. Kf3 Rc2 55. f8=Q+ Kxd5 56. Qf7+ Kc6 57. Qxd7+ Kb6 58. Rg6# 1-0
+
+[Event "Local match"]
+[Round "69"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pp1npppp/2p5/3p4/4P3/N1P5/PP1P1PPP/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. exd5 cxd5 5. Be2 e5 6. Nc2 Bd6 7. Ne3 Nb6 8. a4 d4 9. a5 O-O 10. axb6 dxe3 11. dxe3 Qxb6 12. Nf3
+Be6 13. O-O h6 14. c4 Bf5 15. Qd5 Rfd8 16. Nxe5 Qc7 17. f4 Bc5 18. Qf3 Rac8 19. Qg3 Qb6 20. Bf3 f6
+21. Ng4 Kh8 22. Nf2 Be6 23. Be2 Qb3 24. Qf3 Bxc4 25. Bxc4 Qxc4 26. Qxb7 Bb6 27. Qf3 f5 28. h3 Qb3
+29. Nd1 Rc2 30. Nc3 a5 31. Rf2 Rxf2 32. Qxf2 Qe6 33. Qe2 Qf6 34. Bd2 Qd6 35. Na4 Qxd2 36. Qxd2 Rxd2
+37. Nxb6 Rxb2 38. Nc4 Rb4 39. Nd6 a4 40. Nxf5 g5 41. fxg5 hxg5 42. Kf2 Kg8 43. Kg3 Kf7 44. Nd4 Kg6
+45. Ra3 Kh5 46. Ra2 Kg6 47. Kg4 Kh6 48. Kf5 Rc4 49. Rc2 Rb4 50. g4 Rb6 51. Ra2 Rb4 52. Ra3 Rc4
+53. Kf6 Rb4 54. Nf5+ Kh7 55. Kxg5 Rc4 56. Nd4 Rb4 57. Kf4 Kg6 58. h4 Rc4 59. Ke4 Rb4 60. Ke5 Rc4
+61. Kd5 Rb4 62. e4 Rb8 63. Rxa4 Rd8+ 64. Ke5 Rh8 65. Ra6+ Kf7 66. h5 Ke7 67. Ra7+ Ke8 68. Kf6 Rh6+
+69. Kg5 Ra6 70. Rb7 Ra5+ 71. Kf6 Ra6+ 72. Ne6 Ra7 73. Rb8+ Kd7 74. g5 Kc6 75. g6 Re7 76. Nd8+ Kc5
+77. Rc8+ Kd4 78. Kxe7 Ke3 79. g7 Kf3 80. g8=Q Kf2 81. Qb3 Ke2 82. Rc2+ Kd1 83. Qb1# 1-0
+
+[Event "Local match"]
+[Round "70"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "r1bqkb1r/pp1npppp/2p5/3p4/4P3/N1P5/PP1P1PPP/R1BQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. exd5 cxd5 5. Be2 e5 6. Nc2 Bd6 7. Ne3 Nb6 8. a4 d4 9. a5 O-O 10. axb6 dxe3 11. dxe3 Qxb6 12. Nf3
+Be6 13. O-O h6 14. c4 Bf5 15. Qd5 Rfd8 16. Nxe5 Qc7 17. f4 Bc5 18. Qf3 Rac8 19. Qg3 Qb6 20. Bf3 f6
+21. Ng4 Kh8 22. Nf2 Be6 23. Be2 Qb3 24. Qf3 Bxc4 25. Bxc4 Qxc4 26. Qxb7 Bb6 27. Qf3 f5 28. h3 Qb3
+29. Nd1 Rc2 30. Nc3 a5 31. Rf2 Rxf2 32. Qxf2 Qe6 33. Qe2 Qf6 34. Bd2 Qd6 35. Na4 Qxd2 36. Qxd2 Rxd2
+37. Nxb6 Rxb2 38. Nc4 Rb4 39. Nd6 a4 40. Nxf5 g5 41. fxg5 hxg5 42. Kf2 Kg8 43. Kg3 Kf7 44. Nd4 Kg6
+45. Ra3 Kh5 46. Ra2 Kg6 47. Kg4 Kh6 48. Kf5 Rc4 49. Rc2 Rb4 50. g4 Rb6 51. Ra2 Rb4 52. Ra3 Rc4
+53. Kf6 Rb4 54. Nf5+ Kh7 55. Kxg5 Rc4 56. Nd4 Rb4 57. Kf4 Kg6 58. h4 Rc4 59. Ke4 Rb4 60. Ke5 Rc4
+61. Kd5 Rb4 62. e4 Rb8 63. Rxa4 Rd8+ 64. Ke5 Rh8 65. Ra6+ Kf7 66. h5 Ke7 67. Ra7+ Ke8 68. Kf6 Rh6+
+69. Kg5 Ra6 70. Rb7 Ra5+ 71. Kf6 Ra6+ 72. Ne6 Ra7 73. Rb8+ Kd7 74. g5 Kc6 75. g6 Re7 76. Nd8+ Kc5
+77. Rc8+ Kd4 78. Kxe7 Ke3 79. g7 Kf3 80. g8=Q Kf2 81. Qb3 Ke2 82. Rc2+ Kd1 83. Qb1# 1-0
+
+[Event "Local match"]
+[Round "77"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pppp2pp/5p2/4p3/3P4/1P5N/P1PQPPPP/RNB1KB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... exd4 5. Qxd4 Nc6 6. Qe3+ Be7 7. g3 d5 8. Bg2 Nb4 9. Na3 Bf5 10. c3 O-O 11. O-O Na6 12. Nf4 c6
+13. Ne6 Bxe6 14. Qxe6+ Kh8 15. Qf5 g6 16. Qc2 f5 17. Bb2 Bf6 18. c4 Nb4 19. Qd2 Bxb2 20. Qxb2+ Qf6
+21. Qxf6+ Rxf6 22. Rfd1 Re8 23. Rd2 f4 24. cxd5 Nxd5 25. Bxd5 cxd5 26. Nb5 Rfe6 27. Kf1 Rf8 28. Nc7
+Re5 29. Nxd5 f3 30. exf3 Rxf3 31. Kg2 Rf7 32. Ne3 Ree7 33. Rd8+ Kg7 34. Rad1 Rf8 35. a3 Rxd8 36. Rxd8
+Kf7 37. Nd5 Re5 38. b4 b6 39. a4 Ke6 40. Nc3 Kf7 41. Rb8 Re8 42. Rxe8 Kxe8 43. Kf3 Kd7 44. Kf4 Kd6
+45. Nb5+ Kd5 46. Nxa7 Kc4 47. Nc6 h6 48. Ke5 h5 49. f4 Kb3 50. a5 Ka4 51. axb6 Ka3 52. Kf6 Kb2 53. b7
+Kc3 54. Kxg6 Kc2 55. b5 Kd1 56. Na5 Ke2 57. Kg5 Kf2 58. h4 Ke2 59. Kh6 Kd3 60. Kg5 Kd2 61. b8=B Kd3
+62. Nb7 Kc3 63. f5 Kc4 64. f6 Kxb5 65. Nd6+ Kb4 66. f7 Kc3 67. Ba7 Kd2 68. Nc8 Kd1 69. Kh6 Kc2
+70. Bc5 Kd2 71. Bd6 Kd3 72. f8=N Ke2 73. Kxh5 Kf3 74. Kg5 Ke2 75. h5 Kd3 76. Ba3 Kc4 77. h6 Kb5
+78. h7 Kc6 79. h8=Q Kd5 80. Qh7 Kd4 81. g4 Ke3 82. Qh3+ Ke2 83. Kh6 Kf2 84. Kh7 Ke1 85. Bc5 Kd2
+86. Qe3+ Kc2 87. g5 Kb2 88. Ba3+ Kc2 89. Bc1 Kb1 90. Qd2 Ka1 91. Qb2# 1-0
+
+[Event "Local match"]
+[Round "78"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rnbqkb1r/pppp2pp/5p2/4p3/3P4/1P5N/P1PQPPPP/RNB1KB1R b KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4... exd4 5. Qxd4 Nc6 6. Qe3+ Be7 7. g3 d5 8. Bg2 Nb4 9. Na3 Bf5 10. c3 O-O 11. O-O Na6 12. Nf4 c6
+13. Ne6 Bxe6 14. Qxe6+ Kh8 15. Qf5 g6 16. Qc2 f5 17. Bb2 Bf6 18. c4 Nb4 19. Qd2 Bxb2 20. Qxb2+ Qf6
+21. Qxf6+ Rxf6 22. Rfd1 Re8 23. Rd2 f4 24. cxd5 Nxd5 25. Bxd5 cxd5 26. Nb5 Rfe6 27. Kf1 Rf8 28. Nc7
+Re5 29. Nxd5 f3 30. exf3 Rxf3 31. Kg2 Rf7 32. Ne3 Ree7 33. Rd8+ Kg7 34. Rad1 Rf8 35. a3 Rxd8 36. Rxd8
+Kf7 37. Nd5 Re5 38. b4 b6 39. a4 Ke6 40. Nc3 Kf7 41. Rb8 Re8 42. Rxe8 Kxe8 43. Kf3 Kd7 44. Kf4 Kd6
+45. Nb5+ Kd5 46. Nxa7 Kc4 47. Nc6 h6 48. Ke5 h5 49. f4 Kb3 50. a5 Ka4 51. axb6 Ka3 52. Kf6 Kb2 53. b7
+Kc3 54. Kxg6 Kc2 55. b5 Kd1 56. Na5 Ke2 57. Kg5 Kf2 58. h4 Ke2 59. Kh6 Kd3 60. Kg5 Kd2 61. b8=B Kd3
+62. Nb7 Kc3 63. f5 Kc4 64. f6 Kxb5 65. Nd6+ Kb4 66. f7 Kc3 67. Ba7 Kd2 68. Nc8 Kd1 69. Kh6 Kc2
+70. Bc5 Kd2 71. Bd6 Kd3 72. f8=N Ke2 73. Kxh5 Kf3 74. Kg5 Ke2 75. h5 Kd3 76. Ba3 Kc4 77. h6 Kb5
+78. h7 Kc6 79. h8=Q Kd5 80. Qh7 Kd4 81. g4 Ke3 82. Qh3+ Ke2 83. Kh6 Kf2 84. Kh7 Ke1 85. Bc5 Kd2
+86. Qe3+ Kc2 87. g5 Kb2 88. Ba3+ Kc2 89. Bc1 Kb1 90. Qd2 Ka1 91. Qb2# 1-0
+
+[Event "Local match"]
+[Round "75"]
+[White "A v2as4.exe"]
+[Black "B v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkb1r/pbpppppp/1p6/8/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Nf3 Bxf3 5. exf3 e6 6. g3 h5 7. Be2 h4 8. g4 c5 9. O-O Nc6 10. c3 Bd6 11. d3 h3 12. Kh1 Qb8
+13. Qd2 Ne7 14. f5 exf5 15. Qg5 Kf8 16. gxf5 Be5 17. f4 Bf6 18. Qg3 Nxf5 19. Qf3 g6 20. Nd2 Kg7
+21. Ne4 Bh4 22. Ng5 Qd6 23. Nxh3 Rae8 24. Qg2 Bf6 25. Ng1 Nh4 26. Qf2 Qd5+ 27. Nf3 Qe6 28. Bd1 Nf5
+29. Ng5 Qd5+ 30. Bf3 Qxd3 31. Rd1 Qc4 32. Kg1 Nh4 33. Bd5 Qe2 34. Qxe2 Rxe2 35. Nxf7 Rhe8 36. Nd6
+R8e7 37. Bd2 Kf8 38. a4 Nf5 39. Nxf5 gxf5 40. a5 Rg7+ 41. Kf1 Rxh2 42. axb6 axb6 43. Re1 Rg4 44. Ra8+
+Kg7 45. Re2 Rg1+ 46. Kxg1 Rxe2 47. Rg8+ Kh7 48. Rg2 Rxg2+ 49. Kxg2 b5 50. Be3 d6 51. Be6 Kg6 52. Kf3
+Bg7 53. Bd7 b4 54. cxb4 cxb4 55. b3 d5 56. Be8+ Kh7 57. Bc5 Bc3 58. Bf7 d4 59. Ke2 Kg7 60. Bc4 Kg6
+61. Kd3 Kh6 62. Bf7 Kg7 63. Be8 Be1 64. Kxd4 Kf6 65. Kd5 Bg3 66. Bd6 Bh2 67. Be5+ Ke7 68. Bg6 Bg1
+69. Bxf5 Bf2 70. Be4 Bg3 71. f5 Be1 72. f6+ Kd7 73. f7 Ke7 74. Bg6 Bd2 75. Bd6+ Kf6 76. f8=Q+ Kxg6
+77. Qd8 Kh5 78. Qg8 Be1 79. Be7 Bh4 80. Bxb4 Bf6 81. Bd2 Bg7 82. b4 Bh6 83. Qh8 Kg4 84. Qg8+ Kf3
+85. Be1 Bf4 86. b5 Bc7 87. Qc8 Ke2 88. Qe8+ Kd1 89. Kc6 Ba5 90. Bg3 Bc7 91. Bf2 Bd8 92. Qe1+ Kc2
+93. Bc5 Ba5 94. Qg1 Bb6 95. Kxb6 Kd3 96. Qe1 Kc4 97. Qd2 Kb3 98. Kc6 Kc4 99. Qc2# 1-0
+
+[Event "Local match"]
+[Round "76"]
+[White "B v2as4.exe"]
+[Black "A v2as4.exe"]
+[Result "1-0"]
+[FEN "rn1qkb1r/pbpppppp/1p6/8/5P2/8/PPPPP1PP/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Termination "checkmate"]
+[TimeControl "10000 nodes"]
+
+4. Nf3 Bxf3 5. exf3 e6 6. g3 h5 7. Be2 h4 8. g4 c5 9. O-O Nc6 10. c3 Bd6 11. d3 h3 12. Kh1 Qb8
+13. Qd2 Ne7 14. f5 exf5 15. Qg5 Kf8 16. gxf5 Be5 17. f4 Bf6 18. Qg3 Nxf5 19. Qf3 g6 20. Nd2 Kg7
+21. Ne4 Bh4 22. Ng5 Qd6 23. Nxh3 Rae8 24. Qg2 Bf6 25. Ng1 Nh4 26. Qf2 Qd5+ 27. Nf3 Qe6 28. Bd1 Nf5
+29. Ng5 Qd5+ 30. Bf3 Qxd3 31. Rd1 Qc4 32. Kg1 Nh4 33. Bd5 Qe2 34. Qxe2 Rxe2 35. Nxf7 Rhe8 36. Nd6
+R8e7 37. Bd2 Kf8 38. a4 Nf5 39. Nxf5 gxf5 40. a5 Rg7+ 41. Kf1 Rxh2 42. axb6 axb6 43. Re1 Rg4 44. Ra8+
+Kg7 45. Re2 Rg1+ 46. Kxg1 Rxe2 47. Rg8+ Kh7 48. Rg2 Rxg2+ 49. Kxg2 b5 50. Be3 d6 51. Be6 Kg6 52. Kf3
+Bg7 53. Bd7 b4 54. cxb4 cxb4 55. b3 d5 56. Be8+ Kh7 57. Bc5 Bc3 58. Bf7 d4 59. Ke2 Kg7 60. Bc4 Kg6
+61. Kd3 Kh6 62. Bf7 Kg7 63. Be8 Be1 64. Kxd4 Kf6 65. Kd5 Bg3 66. Bd6 Bh2 67. Be5+ Ke7 68. Bg6 Bg1
+69. Bxf5 Bf2 70. Be4 Bg3 71. f5 Be1 72. f6+ Kd7 73. f7 Ke7 74. Bg6 Bd2 75. Bd6+ Kf6 76. f8=Q+ Kxg6
+77. Qd8 Kh5 78. Qg8 Be1 79. Be7 Bh4 80. Bxb4 Bf6 81. Bd2 Bg7 82. b4 Bh6 83. Qh8 Kg4 84. Qg8+ Kf3
+85. Be1 Bf4 86. b5 Bc7 87. Qc8 Ke2 88. Qe8+ Kd1 89. Kc6 Ba5 90. Bg3 Bc7 91. Bf2 Bd8 92. Qe1+ Kc2
+93. Bc5 Ba5 94. Qg1 Bb6 95. Kxb6 Kd3 96. Qe1 Kc4 97. Qd2 Kb3 98. Kc6 Kc4 99. Qc2# 1-0
+

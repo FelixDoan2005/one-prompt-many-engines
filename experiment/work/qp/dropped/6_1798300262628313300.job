@@ -1,0 +1,1 @@
+./work/match.sh contmalus work/bin/var_contmalus.exe work/bin/var_b6.exe --nodes 10000 --pairs 600 --concurrency 8 --cpus 0-7 --report 10000

@@ -1,0 +1,1 @@
+./work/train.sh z_d768 work/bin/y_w12.exe -- --data work/data/g0 work/data/g1 --epochs 7 --arch deep --l1 768 --wdl 0.12

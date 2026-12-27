@@ -1,0 +1,59 @@
+15:38:30 y_a50:  900 W/D/L 277/315/308 pairs [45 101 179 90 35] elo -12.0 [-29.1, +5.1] LOS 8.5% faults A 0 B 0 163s 0 
+15:41:10 y_a90:  900 W/D/L 326/284/290 pairs [35 98 168 94 55] elo +13.9 [-3.8, +31.7] LOS 93.8% faults A 0 B 0 159s 0 
+15:44:00 z_s1024:  900 W/D/L 308/298/294 pairs [43 91 164 113 39] elo +5.4 [-12.0, +22.9] LOS 72.8% faults A 0 B 0 169s 0 
+15:49:52 y_a90_long:  2000 W/D/L 673/656/671 pairs [99 231 341 227 102] elo +0.3 [-11.8, +12.4] LOS 52.2% faults A 0 B 0 352s 0 
+15:53:24 z_d768:  900 W/D/L 343/268/289 pairs [43 72 177 104 54] elo +20.9 [+3.0, +38.9] LOS 98.9% faults A 0 B 0 211s 0 
+15:55:39 z_s512k4:  900 W/D/L 278/260/362 pairs [68 99 167 81 35] elo -32.5 [-51.0, -14.3] LOS 0.0% faults A 0 B 0 135s 0 
+15:57:29 y_few4:  900 W/D/L 304/294/302 pairs [39 103 172 89 47] elo +0.8 [-16.8, +18.3] LOS 53.4% faults A 0 B 0 110s 0 
+15:58:51 ttfree8:  1200 W/D/L 404/387/409 pairs [62 112 247 127 52] elo -1.4 [-16.4, +13.5] LOS 42.5% faults A 0 B 0 81s 0 
+16:00:43 search_s2_vs_s1:  2000 W/D/L 658/691/651 pairs [83 236 368 217 96] elo +1.2 [-10.4, +12.9] LOS 58.1% faults A 0 B 0 112s 0 
+16:02:03 v2a:  900 W/D/L 415/243/242 pairs [26 67 148 126 83] elo +67.6 [+49.2, +86.5] LOS 100.0% faults A 0 B 0 79s 0 
+16:07:51 v2b:  900 W/D/L 393/254/253 pairs [35 69 144 125 77] elo +54.5 [+35.7, +73.6] LOS 100.0% faults A 0 B 0 187s 0 
+16:20:19 a_d512:  900 W/D/L 335/253/312 pairs [38 93 177 92 50] elo +8.9 [-8.6, +26.4] LOS 84.0% faults A 0 B 0 198s 0 
+16:23:53 q_n1_50:  900 W/D/L 481/210/209 pairs [22 42 151 112 123] elo +108.4 [+88.8, +128.6] LOS 100.0% faults A 0 B 0 210s 0 
+16:27:23 q_n2_50:  900 W/D/L 358/219/323 pairs [51 74 178 83 64] elo +13.5 [-5.2, +32.4] LOS 92.1% faults A 0 B 0 207s 0 
+16:41:15 s_140:  900 W/D/L 299/269/332 pairs [54 99 165 90 42] elo -12.7 [-30.9, +5.3] LOS 8.4% faults A 0 B 0 218s 0 
+16:46:33 s_pow2:  900 W/D/L 326/252/322 pairs [55 80 175 86 54] elo +1.5 [-17.0, +20.1] LOS 56.5% faults A 0 B 0 222s 0 
+17:00:40 a_sum:  900 W/D/L 331/298/271 pairs [36 83 166 115 50] elo +23.2 [+5.7, +40.8] LOS 99.5% faults A 0 B 0 214s 0 
+17:18:24 a_wide_vs_small:  1200 W/D/L 452/344/404 pairs [75 99 215 125 86] elo +13.9 [-2.8, +30.7] LOS 94.9% faults A 0 B 0 313s 0 
+17:23:23 v3a:  1200 W/D/L 472/331/397 pairs [52 112 222 137 77] elo +21.7 [+6.1, +37.5] LOS 99.7% faults A 0 B 0 294s 0 
+17:32:34 v3w:  0 
+17:48:38 v3w:  1200 W/D/L 591/339/270 pairs [24 70 206 161 139] elo +95.3 [+79.1, +111.8] LOS 100.0% faults A 0 B 0 306s 0 
+17:58:57 x_aside_vs_x_plain:  1200 W/D/L 463/292/445 pairs [76 111 221 103 89] elo +5.2 [-11.6, +22.0] LOS 72.9% faults A 0 B 0 331s 0 
+18:04:28 x_n1000_vs_x_n300:  1200 W/D/L 452/258/490 pairs [82 117 232 95 74] elo -11.0 [-27.4, +5.4] LOS 9.4% faults A 0 B 0 325s 0 
+18:13:23 x_f100_vs_x_f300:  1200 W/D/L 454/257/489 pairs [96 92 239 97 76] elo -10.1 [-27.0, +6.7] LOS 11.8% faults A 0 B 0 311s 0 
+18:19:26 b_l3_vs_b_base:  1600 W/D/L 536/561/503 pairs [64 188 288 171 89] elo +7.2 [-6.1, +20.4] LOS 85.5% faults A 0 B 0 258s 0 
+18:23:17 tiny_fix:  1600 W/D/L 506/605/489 pairs [0 19 746 34 1] elo +3.7 [+0.5, +6.9] LOS 98.8% faults A 0 B 0 231s 0 
+18:35:10 tuned1_vs_old:  2000 W/D/L 900/746/354 pairs [18 104 353 364 161] elo +97.3 [+86.5, +108.4] LOS 100.0% faults A 0 B 0 713s 0 
+18:38:14 b_half_vs_b_base:  1200 W/D/L 346/386/468 pairs [72 151 241 99 37] elo -35.4 [-50.3, -20.8] LOS 0.0% faults A 0 B 0 183s 0 
+18:42:23 v4_vs_v3w2:  1200 W/D/L 517/373/310 pairs [34 85 220 162 99] elo +60.5 [+45.1, +76.2] LOS 100.0% faults A 0 B 0 182s 0 
+18:53:48 m_100_vs_m_300:  1600 W/D/L 444/491/665 pairs [122 193 314 126 45] elo -48.3 [-61.6, -35.2] LOS 0.0% faults A 0 B 0 401s 0 
+19:13:26 v5a_vs_v4:  1200 W/D/L 435/435/330 pairs [31 114 233 163 59] elo +30.5 [+16.3, +44.8] LOS 100.0% faults A 0 B 0 321s 0 
+19:28:19 v5b_vs_v5a:  1200 W/D/L 294/532/374 pairs [64 156 212 132 36] elo -23.2 [-38.1, -8.4] LOS 0.1% faults A 0 B 0 319s 0 
+19:35:01 k1_vs_v5a:  1200 W/D/L 349/519/332 pairs [51 131 223 140 55] elo +4.9 [-10.0, +19.9] LOS 74.1% faults A 0 B 0 318s 0 
+19:42:04 f1_vs_k1:  1200 W/D/L 338/547/315 pairs [39 137 224 162 38] elo +6.7 [-7.3, +20.7] LOS 82.5% faults A 0 B 0 325s 0 
+19:47:29 ft7_vs_k1:  1200 W/D/L 372/537/291 pairs [27 136 216 171 50] elo +23.5 [+9.5, +37.5] LOS 100.0% faults A 0 B 0 321s 0 
+19:48:44 k4_vs_k1:  9 
+19:58:32 w25_vs_k1:  1200 W/D/L 333/573/294 pairs [33 142 221 161 43] elo +11.3 [-2.7, +25.3] LOS 94.4% faults A 0 B 0 315s 0 
+20:04:00 ft8a_vs_ft7:  1200 W/D/L 310/591/299 pairs [37 141 231 156 35] elo +3.2 [-10.5, +16.9] LOS 67.5% faults A 0 B 0 320s 0 
+20:06:58 ft8d_vs_ft8a:  1200 W/D/L 301/600/299 pairs [32 152 229 156 31] elo +0.6 [-12.9, +14.0] LOS 53.4% faults A 0 B 0 175s 0 
+20:17:06 ft9a_vs_ft8a:  1200 W/D/L 327/586/287 pairs [27 151 224 151 47] elo +11.6 [-2.3, +25.5] LOS 94.9% faults A 0 B 0 180s 0 
+20:19:53 ft9b_vs_ft9a:  16 
+20:32:17 avg5_vs_base:  1800 W/D/L 409/1088/303 pairs [20 182 404 260 34] elo +20.5 [+10.9, +30.1] LOS 100.0% faults A 0 B 0 737s 0 lowest clock seen: A 3 ms, B 3 ms
+20:50:13 contempt15_vs_0:  1000 W/D/L 248/482/270 pairs [32 121 210 111 26] elo -7.6 [-22.3, +7.0] LOS 15.3% faults A 0 B 0 150s 0 
+20:51:45 contempt15_vs_v2a:  800 W/D/L 665/98/37 pairs [0 4 35 90 271] elo +367.7 [+338.9, +400.8] LOS 100.0% faults A 0 B 0 92s 0 
+20:53:17 contempt0_vs_v2a:  800 W/D/L 659/111/30 pairs [0 6 29 95 270] elo +368.8 [+339.9, +402.1] LOS 100.0% faults A 0 B 0 92s 0 
+20:58:17 n10c_vs_n10a:  1600 W/D/L 428/750/422 pairs [53 190 311 190 56] elo +1.3 [-10.9, +13.5] LOS 58.3% faults A 0 B 0 197s 0 
+21:27:54 n14b_vs_nft10s:  1600 W/D/L 442/754/404 pairs [41 203 290 209 57] elo +8.3 [-3.8, +20.3] LOS 91.0% faults A 0 B 0 258s 0 
+21:36:02 n15a_vs_nft10s:  1600 W/D/L 419/770/411 pairs [48 200 300 200 52] elo +1.7 [-10.3, +13.8] LOS 61.1% faults A 0 B 0 258s 0 
+21:40:44 navg1_vs_nft10s:  2400 W/D/L 666/1105/629 pairs [69 291 456 302 82] elo +5.4 [-4.5, +15.2] LOS 85.8% faults A 0 B 0 262s 0 
+21:46:40 t8a_vs_cur:  12 
+21:46:40 t8b_vs_cur:  2 
+22:04:23 navg3_vs_navg2:  2400 W/D/L 650/1135/615 pairs [71 295 442 312 80] elo +5.1 [-4.8, +14.9] LOS 84.3% faults A 0 B 0 598s 0 
+22:24:38 adv_steps1:  2000 W/D/L 888/211/901 pairs [0 54 907 37 2] elo -2.3 [-5.6, +1.1] LOS 9.5% faults A 0 B 0 89s endings: checkmate=1789 fifty moves=56 insufficient materia=79 stalemate=13 threefold repetition=63
+22:26:11 adv_div400:  2000 W/D/L 900/200/900 pairs [1 46 905 48 0] elo -0.0 [-3.4, +3.4] LOS 50.0% faults A 0 B 0 97s endings: checkmate=1800 fifty moves=61 insufficient materia=63 stalemate=10 threefold repetition=66
+22:27:42 adv_div150:  2000 W/D/L 895/202/903 pairs [2 47 909 41 1] elo -1.4 [-4.8, +2.0] LOS 21.2% faults A 0 B 0 90s endings: checkmate=1798 fifty moves=50 insufficient materia=80 stalemate=10 threefold repetition=62
+22:41:37 navg5_vs_navg2:  2400 W/D/L 692/1116/592 pairs [67 251 484 311 87] elo +14.5 [+4.8, +24.2] LOS 99.8% faults A 0 B 0 590s
+22:56:09 t11_vs_cur:  15 
+23:00:20 navg7_vs_navg5: FAULT navg7.exe: engine stopped responding in rn1qkb1r/pp3ppp/4p3/1Npn4/8/P4N2/1PPP1PPP/R1BQK2R w KQkq - 0 8 (stopped)
+23:14:31 t12_vs_cur:  18 

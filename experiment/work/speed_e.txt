@@ -1,0 +1,4 @@
+var_base.exe           nodes 861748 best 0.760 median 0.746 Mnps  +0.0%  best +0.0%
+var_skpch.exe          nodes 861748 best 0.799 median 0.792 Mnps  +6.2%  best +5.0%
+cur.exe                nodes 861748 best 0.807 median 0.805 Mnps  +7.8%  best +6.1%
+cur2.exe               nodes 861748 best 0.809 median 0.806 Mnps  +7.9%  best +6.4%

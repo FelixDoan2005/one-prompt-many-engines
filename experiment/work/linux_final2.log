@@ -1,0 +1,21 @@
+clang build 0
+gcc build 0
+san build 0
+bench depth 12: 708847 nodes 1852231 nps 0.383 s
+bench depth 12: 708847 nodes 1720912 nps 0.412 s
+23        2945  d1c2       62
+24        1879  a4a3      276
+bench depth 7: 46303 nodes 105432 nps 0.439 s
+19100 incremental comparisons identical, 0 failures
+PASS attacks        0.02 s
+PASS perft          0.02 s
+PASS random games   0.37 s
+PASS rules          0.00 s
+PASS repetition     0.00 s
+PASS exchange       0.00 s
+PASS hash table     0.00 s
+PASS symmetry       0.36 s
+PASS limits         0.85 s
+PASS corner draws   0.00 s
+PASS basic mates    1.79 s
+18479581 checks, 0 failures
