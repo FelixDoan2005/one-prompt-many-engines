@@ -27,10 +27,6 @@ Estimated costs are calculated using each provider's published
 API pricing at the time of the experiment, excluding cache reads.
 These figures do not represent actual subscription charges.
 
-Token usage includes input, output and reasoning tokens consumed
-during engine development, excluding cache reads and all
-post-experiment activity.
-
 ## Tournament standings
 
 The tournament has yet to start. Only games between the frozen entries count here. [Larkspur’s development matches](#development-matches) are recorded separately.
