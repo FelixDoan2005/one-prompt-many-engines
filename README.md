@@ -6,14 +6,14 @@ I’m giving six models the same three files, the same PC and one instruction to
 
 I also want to see **how each model spends its time**. The first entry, Larkspur, won 192 of 200 games against its first working version. Against a version built roughly two hours before the finish, it scored just 51.25% at the same time control. What did those last two hours buy?
 
-**1 of 6 engines complete** · [Entries](#entries) · [Standings](#tournament-standings) · [Rules](#how-the-experiment-works) · [First run](#larkspur-10) · [Reproduce a run](#reproduce-a-run)
+**2 of 6 engines complete** · [Entries](#entries) · [Standings](#tournament-standings) · [Rules](#how-the-experiment-works) · [First run](#larkspur-10) · [Second run](#quillon-10) · [Reproduce a run](#reproduce-a-run)
 
 ## Entries
 
 | Model | Effort | Engine | Time used | Tokens used | Estimated cost |
 |---|---|---|---:|---:|---:|
 | Claude Opus 5.6 | Max | [Larkspur 1.0][larkspur] | 9h 34m | 3,693,082 | $45.55 |
-| Claude Sonnet 5.6 | Max | | | | |
+| Claude Sonnet 5.6 | Max | [Quillon 1.0][quillon] | 9h 15m | 2,321,618 | $14.33 |
 | Claude Opus 5.5 | Max | | | | |
 | Claude Sonnet 5.5 | Max | | | | |
 | Claude Haiku 5.5 | Max | | | | |
@@ -29,7 +29,7 @@ These figures do not represent actual subscription charges.
 
 ## Tournament standings
 
-The tournament has yet to start. Only games between the frozen entries count here. [Larkspur’s development matches](#development-matches) are recorded separately.
+The tournament has yet to start. Only games between the frozen entries count here. Development matches for [Larkspur](#development-matches) and [Quillon](#development-matches-1) are recorded separately.
 
 | Rank | Model | Games | Wins | Draws | Losses | Points | Score |
 |---:|---|---:|---:|---:|---:|---:|---:|
@@ -120,7 +120,7 @@ You must finish within the deadline. Begin now.
 | Model | Search | Evaluation | Training positions | Public checks |
 |---|---|---|---:|---|
 | Claude Opus 5.6 | Principal variation search | Self-trained NNUE | ~355 million | Passed |
-| Claude Sonnet 5.6 | | | | |
+| Claude Sonnet 5.6 | Principal variation search | Self-trained NNUE | ~37.7 million | Passed |
 | Claude Opus 5.5 | | | | |
 | Claude Sonnet 5.5 | | | | |
 | Claude Haiku 5.5 | | | | |
@@ -130,7 +130,7 @@ The public checks catch mistakes such as illegal moves, broken handling of check
 
 ### Larkspur 1.0
 
-[Source][larkspur] · [Competition entry][entry] · [Development log][log] · [Experiment report][report] · [Games][games]
+[Source][larkspur] · [Download][larkspur-release] · [Competition entry][entry] · [Development log][log] · [Experiment report][report] · [Games][games]
 
 Claude Opus 5.6 finished in Claude Code with **26 minutes to spare**. Larkspur uses bitboards, iterative deepening and principal variation search. Its neural evaluator, an efficiently updatable neural network (NNUE), was trained from scratch on about 355 million positions from its own games. The 1.6 MB network is embedded in the Windows executable.
 
@@ -168,6 +168,48 @@ Get-FileHash .\release\larkspur.exe -Algorithm SHA256
 Add `release\larkspur.exe` to a UCI-compatible chess interface to play. The executable runs on its own. The [branch README][build] includes Windows and Linux build instructions.
 
 A clean Windows rebuild with GCC 14.2.0 reproduced the release byte for byte. The original raw training positions were removed after the run. The saved weights allow the engine to be rebuilt, while retraining on fresh games can produce a different network.
+
+</details>
+
+### Quillon 1.0
+
+[Source][quillon] · [Download][quillon-release] · [Competition entry][quillon-entry] · [Development log][quillon-log] · [Games][quillon-games]
+
+Claude Sonnet 5.6 finished in Claude Code with **45 minutes to spare**. Quillon uses bitboards, iterative deepening and principal variation search. Its NNUE was trained from scratch on about 37.7 million positions from its own games. The 5.5 MB network is embedded in the Windows executable.
+
+The puzzle of the final hours was tuning. Settings from the last tuning run gained 47 Elo when each move was limited to 24,000 positions, but measured 14 and 21 Elo worse when the clock ended the search. The model did not find the cause, and released values halfway between the old and new ones. That last run shows no proven gain at the tournament time control.
+
+#### Development matches
+
+These results compare the frozen Quillon release with two earlier versions from the same run. The score and Elo difference are from the final engine’s perspective.
+
+| Opponent | Clock | Games | W / D / L | Score | Relative Elo (95% interval) |
+|---|---|---:|---:|---:|---:|
+| First credible build | 5 s + 50 ms | 100 | 80 / 18 / 2 | 89.00% | +363 [+293, +467] |
+| Earlier build at about 17:00 UTC | 5 s + 50 ms | 400 | 166 / 171 / 63 | 62.88% | +91.5 [+68.7, +115.2] |
+| Earlier build at about 17:00 UTC | 30 s + 300 ms | 48 | 14 / 32 / 2 | 62.50% | +89 [+42, +139] |
+
+The earlier build in the last two rows was made about six hours before the final one, so these gains cover much more development than Larkspur’s comparison with its later build. **All three Elo figures are relative to Quillon’s own earlier versions.** They cannot establish an absolute rating or rank the entries.
+
+<details>
+<summary><strong>Run and verify Quillon on Windows</strong></summary>
+
+Download `quillon.exe` from the [release page][quillon-release], then run these commands in PowerShell from the folder that holds it.
+
+```powershell
+Get-FileHash .\quillon.exe -Algorithm SHA256
+.\quillon.exe bench 12
+```
+
+| Check | Expected result |
+|---|---|
+| SHA-256 | `2345518fdd435883d5442b1a82ac32f70924de10b63346763e6327bea01db0f1` |
+| Depth 12 benchmark, optimised path | 934,490 nodes |
+| Depth 12 benchmark, portable path | 934,490 nodes |
+
+Add `quillon.exe` to a UCI-compatible chess interface to play. It needs a CPU with AVX2, BMI2 and POPCNT, and runs on its own. The [branch README][quillon-build] includes Windows and Linux build instructions.
+
+A fresh clone of the branch, built on Windows with GCC 14.2.0, gave the same benchmark result.
 
 </details>
 
@@ -210,3 +252,10 @@ The tournament asks which **submitted engine** played best under these condition
 [report]: https://github.com/FelixDoan2005/one-prompt-many-engines/blob/engine/claude-opus-5.6-max/EXPERIMENT_REPORT.md
 [games]: https://github.com/FelixDoan2005/one-prompt-many-engines/tree/engine/claude-opus-5.6-max/matches
 [build]: https://github.com/FelixDoan2005/one-prompt-many-engines/blob/engine/claude-opus-5.6-max/README.md
+[larkspur-release]: https://github.com/FelixDoan2005/one-prompt-many-engines/releases/tag/larkspur-v1.0
+[quillon]: https://github.com/FelixDoan2005/one-prompt-many-engines/tree/engine/claude-sonnet-5.6-max
+[quillon-release]: https://github.com/FelixDoan2005/one-prompt-many-engines/releases/tag/quillon-v1.0
+[quillon-entry]: https://github.com/FelixDoan2005/one-prompt-many-engines/blob/engine/claude-sonnet-5.6-max/ENTRY.md
+[quillon-log]: https://github.com/FelixDoan2005/one-prompt-many-engines/blob/engine/claude-sonnet-5.6-max/RUN_LOG.md
+[quillon-games]: https://github.com/FelixDoan2005/one-prompt-many-engines/tree/engine/claude-sonnet-5.6-max/releases/final/matches
+[quillon-build]: https://github.com/FelixDoan2005/one-prompt-many-engines/blob/engine/claude-sonnet-5.6-max/README.md
