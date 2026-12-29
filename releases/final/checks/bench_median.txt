@@ -1,0 +1,4 @@
+depth 12, 7 runs after warm-up
+nodes [934490]  signature ['ed84d77ca48bf81b']  deterministic True
+median time 0.382 s  median nps 2444825
+best moves e2e4 e2a6 b4f4 c4c5 d7c8q c3d5 a7a6 a7a6 c1f4 f3e5 c1b1 c4b5 d1d4 d1d8 e3d3 a2a7 e1f2 f2e4 d7f5 f2e1 c8b7 f3e5 b7c6 d5f6 c5c1 d2d3 c1c8 f3g5

@@ -1,0 +1,18 @@
+pairs 5  W/D/L 5/3/2  pentanomial [0, 0, 3, 1, 1]  score 0.6499  Elo +107.4 [-17.9, +269.8]  faults 0  31s
+pairs 16  W/D/L 14/14/4  pentanomial [0, 1, 6, 7, 2]  score 0.6562  Elo +112.3 [+42.3, +192.6]  faults 0  62s
+pairs 31  W/D/L 24/30/8  pentanomial [0, 3, 12, 13, 3]  score 0.6290  Elo +91.7 [+41.0, +146.6]  faults 0  96s
+pairs 43  W/D/L 34/41/11  pentanomial [0, 5, 15, 18, 5]  score 0.6337  Elo +95.2 [+49.4, +144.6]  faults 0  126s
+pairs 56  W/D/L 49/49/14  pentanomial [0, 5, 21, 20, 10]  score 0.6562  Elo +112.3 [+69.5, +158.7]  faults 0  160s
+pairs 70  W/D/L 60/62/18  pentanomial [0, 6, 27, 26, 11]  score 0.6500  Elo +107.5 [+70.5, +147.1]  faults 0  190s
+pairs 81  W/D/L 74/67/21  pentanomial [0, 6, 31, 29, 15]  score 0.6636  Elo +118.0 [+82.5, +156.0]  faults 0  224s
+pairs 94  W/D/L 83/81/24  pentanomial [0, 7, 38, 32, 17]  score 0.6569  Elo +112.8 [+80.1, +147.6]  faults 0  255s
+pairs 107  W/D/L 92/93/29  pentanomial [0, 10, 42, 37, 18]  score 0.6472  Elo +105.4 [+74.6, +137.9]  faults 0  286s
+pairs 119  W/D/L 101/102/35  pentanomial [1, 12, 46, 40, 20]  score 0.6386  Elo +98.9 [+68.7, +130.7]  faults 0  316s
+pairs 134  W/D/L 114/113/41  pentanomial [1, 15, 51, 44, 23]  score 0.6362  Elo +97.1 [+68.2, +127.3]  faults 0  346s
+pairs 145  W/D/L 124/121/45  pentanomial [1, 17, 53, 50, 24]  score 0.6362  Elo +97.1 [+69.4, +126.0]  faults 0  377s
+pairs 157  W/D/L 134/128/52  pentanomial [1, 18, 61, 52, 25]  score 0.6306  Elo +92.9 [+66.7, +120.1]  faults 0  408s
+pairs 170  W/D/L 141/145/54  pentanomial [1, 18, 69, 57, 25]  score 0.6279  Elo +90.9 [+66.5, +116.3]  faults 0  441s
+pairs 184  W/D/L 156/155/57  pentanomial [1, 19, 74, 60, 30]  score 0.6345  Elo +95.8 [+71.8, +120.7]  faults 0  472s
+pairs 199  W/D/L 166/169/63  pentanomial [2, 20, 80, 67, 30]  score 0.6294  Elo +92.0 [+69.1, +115.8]  faults 0  509s
+FINAL pairs 200  W/D/L 166/171/63  pentanomial [2, 20, 81, 67, 30]  score 0.6287  Elo +91.5 [+68.7, +115.2]  faults 0  509s
+reasons {'adjudicated win': 229, 'adjudicated draw': 123, 'repetition or fifty moves': 45, 'INSUFFICIENT_MATERIAL': 3}

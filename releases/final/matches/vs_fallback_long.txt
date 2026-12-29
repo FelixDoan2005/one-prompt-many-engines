@@ -1,0 +1,7 @@
+pairs 1  W/D/L 1/1/0  pentanomial [0, 0, 0, 1, 0]  score 0.7488  Elo +189.7 [+138.1, +250.3]  faults 0  133s
+pairs 7  W/D/L 4/10/0  pentanomial [0, 0, 3, 4, 0]  score 0.6428  Elo +102.0 [+35.4, +176.9]  faults 0  163s
+pairs 13  W/D/L 8/17/1  pentanomial [0, 0, 6, 7, 0]  score 0.6346  Elo +95.9 [+46.6, +149.2]  faults 0  314s
+pairs 17  W/D/L 10/23/1  pentanomial [0, 0, 8, 9, 0]  score 0.6323  Elo +94.2 [+51.0, +140.4]  faults 0  346s
+pairs 22  W/D/L 14/28/2  pentanomial [0, 1, 9, 11, 1]  score 0.6363  Elo +97.2 [+47.4, +151.2]  faults 0  378s
+FINAL pairs 24  W/D/L 14/32/2  pentanomial [0, 1, 11, 11, 1]  score 0.6250  Elo +88.7 [+42.2, +138.6]  faults 0  404s
+reasons {'adjudicated win': 16, 'repetition or fifty moves': 10, 'adjudicated draw': 22}

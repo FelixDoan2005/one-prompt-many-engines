@@ -1,0 +1,8 @@
+{
+  "start_utc": "2026-12-28T13:56:29Z",
+  "start_unix": 1798466189,
+  "deadline_utc": "2026-12-28T23:56:29Z",
+  "deadline_unix": 1798502189,
+  "budget_seconds": 36000,
+  "source": "first tool call of the run (date -u)"
+}

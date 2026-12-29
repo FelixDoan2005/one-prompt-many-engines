@@ -1,0 +1,2 @@
+f527fe30cb3eb90f2ad8a6aed7f101751f23b51553ee64bb8060e018467c0810 *releases/fallback-net3/quillon.exe
+a6780d64439409a864fb6a531f13894d13a714c28b8a2d83f9953c98d9edfa5a *releases/fallback-net3/quillon.nnue

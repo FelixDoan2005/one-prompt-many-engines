@@ -1,0 +1,11 @@
+work/
+build*/
+out/
+*.o
+*.obj
+*.exe
+*.gcda
+*.gcno
+__pycache__/
+*.pyc
+.venv/

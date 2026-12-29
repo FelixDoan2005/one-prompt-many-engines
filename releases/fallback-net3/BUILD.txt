@@ -1,0 +1,3 @@
+PGO release build, MSYS2 UCRT64 GCC 14.2.0:
+  tools/build_pgo.sh <dir> -DQUILLON_HL=512 -DQUILLON_NET=<this folder>/quillon.nnue
+Source snapshot in this folder (src, tests, tools, CMakeLists.txt).
