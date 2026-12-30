@@ -1,0 +1,5 @@
+build*/
+work/
+*.pgn
+__pycache__/
+baseline/*.exe
